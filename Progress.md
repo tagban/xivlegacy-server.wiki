@@ -1,6 +1,6 @@
 # Progress
 
-What works, what's being worked on and what comes next, as of **2026-10-28**. The origin tags
+What works, what's being worked on and what comes next, as of **2026-11-03**. The origin tags
 are explained on the [[Timeline]].
 
 ## Done
@@ -32,6 +32,22 @@ are explained on the [[Timeline]].
 | Camp Black Brush | NPCs on the ground, and the camp's residents | XIVLegacy, Kodama | [#19](https://github.com/tagban/xivlegacy-server/pull/19) |
 | Other players | Seeing each other, nameplates, targeting, female flag, grand company, mounts | XIVLegacy | [#21](https://github.com/tagban/xivlegacy-server/pull/21), [#22](https://github.com/tagban/xivlegacy-server/pull/22) |
 | Parties | Invite, accept, party list, party chat, logout handling; linkshell invite and disband fixed along the way | XIVLegacy | [#23](https://github.com/tagban/xivlegacy-server/pull/23) |
+| Terrain heights | Monsters and NPCs stand on the ground, read from the client's own collision data | XIVLegacy | [#114](https://github.com/tagban/xivlegacy-server/pull/114) |
+
+### Combat
+
+How each formula works and where its numbers came from: [Combat formulas](https://github.com/tagban/xivlegacy-server/blob/develop/docs/combat.md).
+
+| Piece | What it does | Origin | Where |
+| --- | --- | --- | --- |
+| Battle commands | Every class's commands resolve; trait-gated statuses, refusal texts | XIVLegacy | [#95](https://github.com/tagban/xivlegacy-server/pull/95), [#115](https://github.com/tagban/xivlegacy-server/pull/115) |
+| Skill power | Spells and weaponskills hit and heal by potency, level and stats, fitted to retail captures | XIVLegacy, xivl-captures | [#111](https://github.com/tagban/xivlegacy-server/pull/111) |
+| Area, multi-hit and class fixes | Cone and box attacks hit their target, multi-hit weaponskills, usable MP for physical classes, enhancing potency from MND, archers auto-attack from range | XIVLegacy | [#116](https://github.com/tagban/xivlegacy-server/pull/116), [#117](https://github.com/tagban/xivlegacy-server/pull/117), [#118](https://github.com/tagban/xivlegacy-server/pull/118), [#123](https://github.com/tagban/xivlegacy-server/pull/123) |
+| Status effects change stats | An effect's stat changes go on when it lands and come off when it ends | XIVLegacy | [#112](https://github.com/tagban/xivlegacy-server/pull/112) |
+| Combat hooks | Effects react to hits, crits, misses, blocks, damage taken and commands (Life Surge, Blood for Blood, Barrage…) | XIVLegacy | [#119](https://github.com/tagban/xivlegacy-server/pull/119) |
+| Fists and hit rate | Pugilist fists toggle; hit rate follows the level gap (2% a level, 20–95%) | XIVLegacy | [#120](https://github.com/tagban/xivlegacy-server/pull/120), [#121](https://github.com/tagban/xivlegacy-server/pull/121) |
+| Status effects end to end | Ticks, your own Sleep/Stun/Silence/Bind stop you, speed effects, toggles, stacking rules; all 103 effects audited | XIVLegacy | [#126](https://github.com/tagban/xivlegacy-server/pull/126) |
+| Accuracy, evasion, potency, resistances | Blind, Hawk's Eye, Minuet, Cleric Stance, Magic Evasion Down and elemental resistances count in combat | XIVLegacy | [#128](https://github.com/tagban/xivlegacy-server/pull/128) |
 
 ### Client and launcher
 
@@ -64,7 +80,17 @@ are explained on the [[Timeline]].
 | Phase 4: MariaDB and `dbtool` | The same tests on SQLite and MariaDB | Design |
 | Phase 5: load test | 100 bots at a steady tick | Design |
 | Phase 6: operations | Docker, CI, backups | Design |
-| Known gaps | Crafters and gatherers skip the combat tutorial; placeholder monster stats; no terrain heights | [Server docs](https://github.com/tagban/xivlegacy-server-docs/blob/main/docs/known-gaps.md) |
+| Known gaps | Crafters and gatherers skip the combat tutorial; placeholder monster stats | [Server docs](https://github.com/tagban/xivlegacy-server-docs/blob/main/docs/known-gaps.md) |
+
+### Combat
+
+| Piece | State | Where |
+| --- | --- | --- |
+| Effects kept across a relog | They come back at login but restart their full duration; storing when they started is being worked on | — |
+| Stats and gear in combat | Accuracy, evasion and potency count only what status effects add; reading DEX, MND, PIE and gear needs the hit and resist rates retuned | [Combat formulas](https://github.com/tagban/xivlegacy-server/blob/develop/docs/combat.md#not-modeled-yet) |
+| Monster stats | Monsters have no accuracy, evasion or potency of their own | — |
+| Knockback, ammo | No knockback (Tempered Will does nothing); arrows are never used up, so Refill has nothing to do | — |
+| Party effects | Cover, Collusion and Divine Veil's party Regen need party and enmity support in effect scripts | — |
 
 ### Client and launcher
 
