@@ -48,6 +48,7 @@ How each formula works and where its numbers came from: [Combat formulas](https:
 | Fists and hit rate | Pugilist fists toggle; hit rate follows the level gap (2% a level, 20–95%) | XIVLegacy | [#120](https://github.com/tagban/xivlegacy-server/pull/120), [#121](https://github.com/tagban/xivlegacy-server/pull/121) |
 | Status effects end to end | Ticks, your own Sleep/Stun/Silence/Bind stop you, speed effects, toggles, stacking rules; all 103 effects audited | XIVLegacy | [#126](https://github.com/tagban/xivlegacy-server/pull/126) |
 | Accuracy, evasion, potency, resistances | Blind, Hawk's Eye, Minuet, Cleric Stance, Magic Evasion Down and elemental resistances count in combat | XIVLegacy | [#128](https://github.com/tagban/xivlegacy-server/pull/128) |
+| Effects kept across a relog | Saved with when they started; at login they resume with the time they had left, and ended ones stay gone | XIVLegacy, after LandSandBoat | [#130](https://github.com/tagban/xivlegacy-server/pull/130) |
 
 ### Client and launcher
 
@@ -86,7 +87,6 @@ How each formula works and where its numbers came from: [Combat formulas](https:
 
 | Piece | State | Where |
 | --- | --- | --- |
-| Effects kept across a relog | They come back at login but restart their full duration; storing when they started is being worked on | — |
 | Stats and gear in combat | Accuracy, evasion and potency count only what status effects add; reading DEX, MND, PIE and gear needs the hit and resist rates retuned | [Combat formulas](https://github.com/tagban/xivlegacy-server/blob/develop/docs/combat.md#not-modeled-yet) |
 | Monster stats | Monsters have no accuracy, evasion or potency of their own | — |
 | Knockback, ammo | No knockback (Tempered Will does nothing); arrows are never used up, so Refill has nothing to do | — |
