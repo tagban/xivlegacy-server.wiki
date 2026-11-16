@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1384 of 2118 working.
+1573 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1181,17 +1181,33 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Cotton Sugarloaf Hat (Blue) | 4 | Dated Cotton Sugarloaf Hat (Blue) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Green) | 4 | Dated Cotton Sugarloaf Hat (Green) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Red) | 4 | Dated Cotton Sugarloaf Hat (Red) | Client-crafted at level 25 |
+| ✅ | Dated Dodotail Pickaxe | 4 | Dated Dodotail Pickaxe | Client-crafted at level 38 |
 | ✅ | Dated Fishing Hat | 4 | Dated Fishing Hat | Client-crafted at level 31 |
 | ✅ | Dated Fishing Hat (Blue) | 4 | Dated Fishing Hat (Blue) | Client-crafted at level 31 |
 | ✅ | Dated Fishing Hat (Green) | 4 | Dated Fishing Hat (Green) | Client-crafted at level 31 |
 | ✅ | Dated Fishing Hat (Red) | 4 | Dated Fishing Hat (Red) | Client-crafted at level 31 |
 | ✅ | Dated Fishing Hat (Yellow) | 4 | Dated Fishing Hat (Yellow) | Client-crafted at level 31 |
+| ✅ | Dated Padded Leather Workboots | 4 | Dated Padded Leather Workboots | Client-crafted at level 38 |
+| ✅ | Dated Padded Leather Workboots (Black) | 4 | Dated Padded Leather Workboots (Black) | Client-crafted at level 38 |
+| ✅ | Dated Padded Leather Workboots (Green) | 4 | Dated Padded Leather Workboots (Green) | Client-crafted at level 38 |
+| ✅ | Dated Padded Leather Workboots (Ochre) | 4 | Dated Padded Leather Workboots (Ochre) | Client-crafted at level 38 |
+| ✅ | Dated Padded Leather Workboots (Red) | 4 | Dated Padded Leather Workboots (Red) | Client-crafted at level 38 |
 | ✅ | Dated Tarred Canvas Sash | 4 | Dated Tarred Canvas Sash | Client-crafted at level 34 |
 | ✅ | Dated Tracker's Tunic | 4 | Dated Tracker's Tunic | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Auburn) | 4 | Dated Tracker's Tunic (Auburn) | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Blue) | 4 | Dated Tracker's Tunic (Blue) | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Brown) | 4 | Dated Tracker's Tunic (Brown) | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Pink) | 4 | Dated Tracker's Tunic (Pink) | Client-crafted at level 32 |
+| ✅ | Dated Velveteen Bottom | 4 | Dated Velveteen Bottom | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Bottom (Black) | 4 | Dated Velveteen Bottom (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Bottom (Green) | 4 | Dated Velveteen Bottom (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Bottom (Red) | 4 | Dated Velveteen Bottom (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Bottom (Yellow) | 4 | Dated Velveteen Bottom (Yellow) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Coatee | 4 | Dated Velveteen Coatee | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Coatee (Black) | 4 | Dated Velveteen Coatee (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Coatee (Green) | 4 | Dated Velveteen Coatee (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Coatee (Red) | 4 | Dated Velveteen Coatee (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Coatee (Yellow) | 4 | Dated Velveteen Coatee (Yellow) | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Coif | 4 | Dated Velveteen Coif | Client-crafted at level 34 |
 | ✅ | Dated Velveteen Coif (Black) | 4 | Dated Velveteen Coif (Black) | Client-crafted at level 34 |
 | ✅ | Dated Velveteen Coif (Green) | 4 | Dated Velveteen Coif (Green) | Client-crafted at level 34 |
@@ -1202,22 +1218,65 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Doublet Vest (Green) | 4 | Dated Velveteen Doublet Vest (Green) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Doublet Vest (Red) | 4 | Dated Velveteen Doublet Vest (Red) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Doublet Vest (Yellow) | 4 | Dated Velveteen Doublet Vest (Yellow) | Client-crafted at level 35 |
+| ✅ | Dated Velveteen Gaiters | 4 | Dated Velveteen Gaiters | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Gaiters (Black) | 4 | Dated Velveteen Gaiters (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Gaiters (Green) | 4 | Dated Velveteen Gaiters (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Gaiters (Red) | 4 | Dated Velveteen Gaiters (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Gaiters (Yellow) | 4 | Dated Velveteen Gaiters (Yellow) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Half Apron (Black) | 4 | Dated Velveteen Half Apron (Black) | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Halfgloves | 4 | Dated Velveteen Halfgloves | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Halfgloves (Black) | 4 | Dated Velveteen Halfgloves (Black) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Halfgloves (Green) | 4 | Dated Velveteen Halfgloves (Green) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Halfgloves (Red) | 4 | Dated Velveteen Halfgloves (Red) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Halfgloves (Yellow) | 4 | Dated Velveteen Halfgloves (Yellow) | Client-crafted at level 35 |
+| ✅ | Dated Velveteen Kecks | 4 | Dated Velveteen Kecks | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Kecks (Black) | 4 | Dated Velveteen Kecks (Black) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Longsash (Red) | 4 | Dated Velveteen Longsash (Red) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Longsash (Yellow) | 4 | Dated Velveteen Longsash (Yellow) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Robe | 4 | Dated Velveteen Robe | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Robe (Black) | 4 | Dated Velveteen Robe (Black) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Robe (Green) | 4 | Dated Velveteen Robe (Green) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Robe (Red) | 4 | Dated Velveteen Robe (Red) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Robe (Yellow) | 4 | Dated Velveteen Robe (Yellow) | Client-crafted at level 37 |
 | ✅ | Dated Velveteen Rope Belt | 4 | Dated Velveteen Rope Belt | Client-crafted at level 37 |
 | ✅ | Dated Velveteen Rope Belt (Black) | 4 | Dated Velveteen Rope Belt (Black) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Shortgloves | 4 | Dated Velveteen Shortgloves | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Shortgloves (Black) | 4 | Dated Velveteen Shortgloves (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Shortgloves (Green) | 4 | Dated Velveteen Shortgloves (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Shortgloves (Red) | 4 | Dated Velveteen Shortgloves (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Shortgloves (Yellow) | 4 | Dated Velveteen Shortgloves (Yellow) | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Tabard | 4 | Dated Velveteen Tabard | Client-crafted at level 36 |
 | ✅ | Dated Velveteen Tabard (Black) | 4 | Dated Velveteen Tabard (Black) | Client-crafted at level 37 |
 | ✅ | Dated Velveteen Tabard (Green) | 4 | Dated Velveteen Tabard (Green) | Client-crafted at level 36 |
 | ✅ | Dated Velveteen Tabard (Red) | 4 | Dated Velveteen Tabard (Red) | Client-crafted at level 36 |
 | ✅ | Dated Velveteen Tabard (Yellow) | 4 | Dated Velveteen Tabard (Yellow) | Client-crafted at level 36 |
+| ✅ | Dated Velveteen Wedge Cap | 4 | Dated Velveteen Wedge Cap | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Wedge Cap (Black) | 4 | Dated Velveteen Wedge Cap (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Wedge Cap (Green) | 4 | Dated Velveteen Wedge Cap (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Wedge Cap (Red) | 4 | Dated Velveteen Wedge Cap (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Wedge Cap (Yellow) | 4 | Dated Velveteen Wedge Cap (Yellow) | Client-crafted at level 40 |
 | ✅ | Hunter Green Velveteen | 4 | Hunter Green Velveteen ×3 | Client-crafted at level 33 |
+| ✅ | Linen Cowl | 4 | Linen Cowl | Client-crafted at level 38 |
+| ✅ | Linen Cowl (Brown) | 4 | Linen Cowl (Brown) | Client-crafted at level 38 |
+| ✅ | Linen Cowl (Yellow) | 4 | Linen Cowl (Yellow) | Client-crafted at level 38 |
 | ✅ | Linen Hat | 4 | Linen Hat | Client-crafted at level 37 |
 | ✅ | Linen Hat (Blue) | 4 | Linen Hat (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Hat (Red) | 4 | Linen Hat (Red) | Client-crafted at level 37 |
 | ✅ | Linen Hat of Intelligence | 4 | Linen Hat of Intelligence | Client-crafted at level 37 |
+| ✅ | Linen Hat of Intelligence (Blue) | 4 | Linen Hat of Intelligence (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Hat of Intelligence (Red) | 4 | Linen Hat of Intelligence (Red) | Client-crafted at level 37 |
+| ✅ | Linen Hat of the Mind | 4 | Linen Hat of the Mind | Client-crafted at level 37 |
+| ✅ | Linen Hat of the Mind (Blue) | 4 | Linen Hat of the Mind (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Hat of the Mind (Red) | 4 | Linen Hat of the Mind (Red) | Client-crafted at level 37 |
+| ✅ | Linen Robe | 4 | Linen Robe | Client-crafted at level 37 |
+| ✅ | Linen Robe (Blue) | 4 | Linen Robe (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Robe (Red) | 4 | Linen Robe (Red) | Client-crafted at level 37 |
+| ✅ | Linen Robe of Casting | 4 | Linen Robe of Casting | Client-crafted at level 37 |
+| ✅ | Linen Robe of Casting (Blue) | 4 | Linen Robe of Casting (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Robe of Casting (Red) | 4 | Linen Robe of Casting (Red) | Client-crafted at level 37 |
+| ✅ | Linen Robe of the Mind | 4 | Linen Robe of the Mind | Client-crafted at level 37 |
+| ✅ | Linen Robe of the Mind (Blue) | 4 | Linen Robe of the Mind (Blue) | Client-crafted at level 37 |
+| ✅ | Linen Robe of the Mind (Red) | 4 | Linen Robe of the Mind (Red) | Client-crafted at level 37 |
 | ✅ | Linen Sarouel | 4 | Linen Sarouel | Client-crafted at level 36 |
 | ✅ | Linen Sarouel (Blue) | 4 | Linen Sarouel (Blue) | Client-crafted at level 36 |
 | ✅ | Linen Sarouel (Brown) | 4 | Linen Sarouel (Brown) | Client-crafted at level 36 |
@@ -1254,8 +1313,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Turban of Slaying | 4 | Linen Turban of Slaying | Client-crafted at level 36 |
 | ✅ | Linen Turban of Slaying (Blue) | 4 | Linen Turban of Slaying (Blue) | Client-crafted at level 36 |
 | ✅ | Linen Turban of Slaying (Yellow) | 4 | Linen Turban of Slaying (Yellow) | Client-crafted at level 36 |
+| ✅ | Linen Yarn | 4 | Linen Yarn | Client-crafted at level 38 |
+| ✅ | Linen Yarn | 4 | Linen Yarn ×3 | Client-crafted at level 38 |
 | ✅ | Raven-black Velveteen | 4 | Raven-black Velveteen ×3 | Client-crafted at level 33 |
 | ✅ | Twinthread | 4 | Twinthread | Client-tested (Weaver 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Undyed Linen | 4 | Undyed Linen | Client-crafted at level 40 |
+| ✅ | Undyed Linen | 4 | Undyed Linen ×3 | Client-crafted at level 40 |
 | ✅ | Velveteen Acton Body | 4 | Velveteen Acton Body | Client-crafted at level 35 |
 | ✅ | Velveteen Acton Body (Black) | 4 | Velveteen Acton Body (Black) | Client-crafted at level 35 |
 | ✅ | Velveteen Acton Body (Green) | 4 | Velveteen Acton Body (Green) | Client-crafted at level 35 |
@@ -1264,6 +1327,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Velveteen Acton Sleeves (Black) | 4 | Velveteen Acton Sleeves (Black) | Client-crafted at level 33 |
 | ✅ | Velveteen Acton Sleeves (Green) | 4 | Velveteen Acton Sleeves (Green) | Client-crafted at level 33 |
 | ✅ | Velveteen Acton Sleeves (Yellow) | 4 | Velveteen Acton Sleeves (Yellow) | Client-crafted at level 33 |
+| ✅ | Velveteen Coatee Body | 4 | Velveteen Coatee Body | Client-crafted at level 39 |
+| ✅ | Velveteen Coatee Body (Black) | 4 | Velveteen Coatee Body (Black) | Client-crafted at level 39 |
+| ✅ | Velveteen Coatee Body (Green) | 4 | Velveteen Coatee Body (Green) | Client-crafted at level 39 |
+| ✅ | Velveteen Coatee Body (Red) | 4 | Velveteen Coatee Body (Red) | Client-crafted at level 39 |
+| ✅ | Velveteen Coatee Body (Yellow) | 4 | Velveteen Coatee Body (Yellow) | Client-crafted at level 39 |
 | ✅ | Velveteen Doublet Back | 4 | Velveteen Doublet Back | Client-crafted at level 34 |
 | ✅ | Velveteen Doublet Back (Black) | 4 | Velveteen Doublet Back (Black) | Client-crafted at level 34 |
 | ✅ | Velveteen Doublet Back (Green) | 4 | Velveteen Doublet Back (Green) | Client-crafted at level 34 |
@@ -1362,9 +1430,21 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Velveteen Tunic Front (Green) | 4 | Velveteen Tunic Front (Green) | Client-crafted at level 33 |
 | ✅ | Velveteen Tunic Front (Red) | 4 | Velveteen Tunic Front (Red) | Client-crafted at level 33 |
 | ✅ | Velveteen Tunic Front (Yellow) | 4 | Velveteen Tunic Front (Yellow) | Client-crafted at level 33 |
+| ✅ | Vintage Chef's Apron | 4 | Vintage Chef's Apron | Client-crafted at level 37 |
+| ✅ | Vintage Chef's Apron | 4 | Vintage Chef's Apron | Client-crafted at level 37 |
+| ✅ | Vulture Fly | 4 | Vulture Fly ×3 | Client-crafted at level 38 |
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
 | ✅ | Wine-red Velveteen | 4 | Wine-red Velveteen ×3 | Client-crafted at level 33 |
+| ✅ | Dated Bowman's Tunic | 5 | Dated Bowman's Tunic | Client-crafted at level 39 |
+| ✅ | Dated Bowman's Tunic (Black) | 5 | Dated Bowman's Tunic (Black) | Client-crafted at level 40 |
+| ✅ | Dated Bowman's Tunic (Green) | 5 | Dated Bowman's Tunic (Green) | Client-crafted at level 39 |
+| ✅ | Dated Bowman's Tunic (Red) | 5 | Dated Bowman's Tunic (Red) | Client-crafted at level 39 |
+| ✅ | Dated Bowman's Tunic (Yellow) | 5 | Dated Bowman's Tunic (Yellow) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Acton | 5 | Dated Velveteen Acton | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Acton (Black) | 5 | Dated Velveteen Acton (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Acton (Green) | 5 | Dated Velveteen Acton (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Acton (Yellow) | 5 | Dated Velveteen Acton (Yellow) | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Beret | 5 | Dated Velveteen Beret | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Beret (Black) | 5 | Dated Velveteen Beret (Black) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Beret (Green) | 5 | Dated Velveteen Beret (Green) | Client-crafted at level 35 |
@@ -1380,7 +1460,93 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Gown (Green) | 5 | Dated Velveteen Gown (Green) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Gown (Red) | 5 | Dated Velveteen Gown (Red) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Gown (Yellow) | 5 | Dated Velveteen Gown (Yellow) | Client-crafted at level 35 |
-| ✅ | Linen Fent | 5 | Linen Fent ×12 | Client-tested (Weaver 31-40, recipe level 40): materials and crystals used, item received, exp granted. |
+| ✅ | Dated Velveteen Hat | 5 | Dated Velveteen Hat | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Hat (Black) | 5 | Dated Velveteen Hat (Black) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Hat (Green) | 5 | Dated Velveteen Hat (Green) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Hat (Red) | 5 | Dated Velveteen Hat (Red) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Hat (Yellow) | 5 | Dated Velveteen Hat (Yellow) | Client-crafted at level 37 |
+| ✅ | Dated Velveteen Sarouel (Black) | 5 | Dated Velveteen Sarouel (Black) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Sarouel (Green) | 5 | Dated Velveteen Sarouel (Green) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Sarouel (Red) | 5 | Dated Velveteen Sarouel (Red) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Sarouel (Yellow) | 5 | Dated Velveteen Sarouel (Yellow) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Shirt | 5 | Dated Velveteen Shirt | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Shirt (Black) | 5 | Dated Velveteen Shirt (Black) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Shirt (Green) | 5 | Dated Velveteen Shirt (Green) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Shirt (Red) | 5 | Dated Velveteen Shirt (Red) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Shirt (Yellow) | 5 | Dated Velveteen Shirt (Yellow) | Client-crafted at level 39 |
+| ✅ | Dated Velveteen Sugarloaf Hat (Black) | 5 | Dated Velveteen Sugarloaf Hat (Black) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Sugarloaf Hat (Green) | 5 | Dated Velveteen Sugarloaf Hat (Green) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Sugarloaf Hat (Red) | 5 | Dated Velveteen Sugarloaf Hat (Red) | Client-crafted at level 40 |
+| ✅ | Dated Velveteen Tights | 5 | Dated Velveteen Tights | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Tights (Black) | 5 | Dated Velveteen Tights (Black) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Tights (Green) | 5 | Dated Velveteen Tights (Green) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Tights (Red) | 5 | Dated Velveteen Tights (Red) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Tights (Yellow) | 5 | Dated Velveteen Tights (Yellow) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Turban | 5 | Dated Velveteen Turban | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Turban (Black) | 5 | Dated Velveteen Turban (Black) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Turban (Green) | 5 | Dated Velveteen Turban (Green) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Turban (Red) | 5 | Dated Velveteen Turban (Red) | Client-crafted at level 38 |
+| ✅ | Dated Velveteen Turban (Yellow) | 5 | Dated Velveteen Turban (Yellow) | Client-crafted at level 38 |
+| ✅ | Deepsea-blue Linen | 5 | Deepsea-blue Linen ×3 | Client-crafted at level 40 |
+| ✅ | Floral Pink Linen | 5 | Floral Pink Linen ×3 | Client-crafted at level 40 |
+| ✅ | Linen Bottom | 5 | Linen Bottom | Client-crafted at level 39 |
+| ✅ | Linen Bottom (Blue) | 5 | Linen Bottom (Blue) | Client-crafted at level 39 |
+| ✅ | Linen Bottom (Brown) | 5 | Linen Bottom (Brown) | Client-crafted at level 39 |
+| ✅ | Linen Bottom (Red) | 5 | Linen Bottom (Red) | Client-crafted at level 39 |
+| ✅ | Linen Bottom (Yellow) | 5 | Linen Bottom (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Bowstring | 5 | Linen Bowstring ×3 | Client-crafted at level 39 |
+| ✅ | Linen Coatee | 5 | Linen Coatee | Client-crafted at level 39 |
+| ✅ | Linen Coatee (Blue) | 5 | Linen Coatee (Blue) | Client-crafted at level 39 |
+| ✅ | Linen Coatee (Brown) | 5 | Linen Coatee (Brown) | Client-crafted at level 39 |
+| ✅ | Linen Coatee (Red) | 5 | Linen Coatee (Red) | Client-crafted at level 39 |
+| ✅ | Linen Coatee (Yellow) | 5 | Linen Coatee (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Crafting | 5 | Linen Coatee of Crafting | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Crafting (Blue) | 5 | Linen Coatee of Crafting (Blue) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Crafting (Brown) | 5 | Linen Coatee of Crafting (Brown) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Crafting (Red) | 5 | Linen Coatee of Crafting (Red) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Crafting (Yellow) | 5 | Linen Coatee of Crafting (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Gathering | 5 | Linen Coatee of Gathering | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Gathering (Blue) | 5 | Linen Coatee of Gathering (Blue) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Gathering (Brown) | 5 | Linen Coatee of Gathering (Brown) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Gathering (Red) | 5 | Linen Coatee of Gathering (Red) | Client-crafted at level 39 |
+| ✅ | Linen Coatee of Gathering (Yellow) | 5 | Linen Coatee of Gathering (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Fent | 5 | Linen Fent ×12 | Client-crafted at level 40 |
+| ✅ | Linen Gaiters | 5 | Linen Gaiters | Client-crafted at level 38 |
+| ✅ | Linen Gaiters (Blue) | 5 | Linen Gaiters (Blue) | Client-crafted at level 38 |
+| ✅ | Linen Gaiters (Brown) | 5 | Linen Gaiters (Brown) | Client-crafted at level 38 |
+| ✅ | Linen Gaiters (Red) | 5 | Linen Gaiters (Red) | Client-crafted at level 38 |
+| ✅ | Linen Gaiters (Yellow) | 5 | Linen Gaiters (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Half Apron | 5 | Linen Half Apron | Client-crafted at level 38 |
+| ✅ | Linen Shortgloves | 5 | Linen Shortgloves | Client-crafted at level 39 |
+| ✅ | Linen Shortgloves (Blue) | 5 | Linen Shortgloves (Blue) | Client-crafted at level 39 |
+| ✅ | Linen Shortgloves (Brown) | 5 | Linen Shortgloves (Brown) | Client-crafted at level 39 |
+| ✅ | Linen Shortgloves (Red) | 5 | Linen Shortgloves (Red) | Client-crafted at level 39 |
+| ✅ | Linen Shortgloves (Yellow) | 5 | Linen Shortgloves (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Sleeves | 5 | Linen Sleeves | Client-crafted at level 41 |
+| ✅ | Linen Sleeves (Blue) | 5 | Linen Sleeves (Blue) | Client-crafted at level 41 |
+| ✅ | Linen Sleeves (Brown) | 5 | Linen Sleeves (Brown) | Client-crafted at level 41 |
+| ✅ | Linen Sleeves (Pink) | 5 | Linen Sleeves (Pink) | Client-crafted at level 41 |
+| ✅ | Linen Sleeves (Yellow) | 5 | Linen Sleeves (Yellow) | Client-crafted at level 40 |
+| ✅ | Linen Trousers | 5 | Linen Trousers | Client-crafted at level 40 |
+| ✅ | Linen Trousers (Blue) | 5 | Linen Trousers (Blue) | Client-crafted at level 40 |
+| ✅ | Linen Wedge Cap | 5 | Linen Wedge Cap | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap (Blue) | 5 | Linen Wedge Cap (Blue) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap (Brown) | 5 | Linen Wedge Cap (Brown) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap (Red) | 5 | Linen Wedge Cap (Red) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap (Yellow) | 5 | Linen Wedge Cap (Yellow) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Crafting | 5 | Linen Wedge Cap of Crafting | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Crafting (Blue) | 5 | Linen Wedge Cap of Crafting (Blue) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Crafting (Brown) | 5 | Linen Wedge Cap of Crafting (Brown) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Crafting (Red) | 5 | Linen Wedge Cap of Crafting (Red) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Crafting (Yellow) | 5 | Linen Wedge Cap of Crafting (Yellow) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Gathering | 5 | Linen Wedge Cap of Gathering | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Gathering (Blue) | 5 | Linen Wedge Cap of Gathering (Blue) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Gathering (Brown) | 5 | Linen Wedge Cap of Gathering (Brown) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Gathering (Red) | 5 | Linen Wedge Cap of Gathering (Red) | Client-crafted at level 38 |
+| ✅ | Linen Wedge Cap of Gathering (Yellow) | 5 | Linen Wedge Cap of Gathering (Yellow) | Client-crafted at level 38 |
+| ✅ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 | Client-crafted at level 40 |
+| ✅ | Shale-brown Linen | 5 | Shale-brown Linen ×3 | Client-crafted at level 40 |
+| ✅ | Swan Fletchings | 5 | Swan Fletchings ×12 | Client-crafted at level 40 |
 | ✅ | Velveteen Shirt Back | 5 | Velveteen Shirt Back | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Black) | 5 | Velveteen Shirt Back (Black) | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Green) | 5 | Velveteen Shirt Back (Green) | Client-crafted at level 34 |
@@ -1391,106 +1557,53 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Velveteen Shirt Front (Green) | 5 | Velveteen Shirt Front (Green) | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Front (Red) | 5 | Velveteen Shirt Front (Red) | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Front (Yellow) | 5 | Velveteen Shirt Front (Yellow) | Client-crafted at level 34 |
+| ✅ | Vintage Chef's Hat | 5 | Vintage Chef's Hat | Client-crafted at level 37 |
+| ✅ | Vintage Chef's Hat | 5 | Vintage Chef's Hat | Client-crafted at level 37 |
 | ✅ | Vulture Fletchings | 5 | Vulture Fletchings ×12 | Client-crafted at level 37 |
+| ✅ | Vulture Fly | 5 | Vulture Fly ×3 | Client-crafted at level 38 |
+| ✅ | Woolen Coif | 5 | Woolen Coif | Client-crafted at level 41 |
+| ✅ | Woolen Coif (Blue) | 5 | Woolen Coif (Blue) | Client-crafted at level 41 |
+| ✅ | Woolen Coif (Yellow) | 5 | Woolen Coif (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Casting | 5 | Woolen Coif of Casting | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Casting (Blue) | 5 | Woolen Coif of Casting (Blue) | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Casting (Yellow) | 5 | Woolen Coif of Casting (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Toiling | 5 | Woolen Coif of Toiling | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) | Client-crafted at level 41 |
+| ✅ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel | 5 | Woolen Sarouel | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel (Black) | 5 | Woolen Sarouel (Black) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel (Grey) | 5 | Woolen Sarouel (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel (Purple) | 5 | Woolen Sarouel (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel (Red) | 5 | Woolen Sarouel (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Invoking | 5 | Woolen Sarouel of Invoking | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Slaying | 5 | Woolen Sarouel of Slaying | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Slaying (Black) | 5 | Woolen Sarouel of Slaying (Black) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Slaying (Grey) | 5 | Woolen Sarouel of Slaying (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Slaying (Purple) | 5 | Woolen Sarouel of Slaying (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Slaying (Red) | 5 | Woolen Sarouel of Slaying (Red) | Client-crafted at level 41 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
 | ⬜ | Dated Chef's Apron | 4 | Dated Chef's Apron |  |
 | ⬜ | Dated Chef's Apron (Black) | 4 | Dated Chef's Apron (Black) |  |
 | ⬜ | Dated Chef's Apron (Green) | 4 | Dated Chef's Apron (Green) |  |
 | ⬜ | Dated Chef's Apron (Red) | 4 | Dated Chef's Apron (Red) |  |
 | ⬜ | Dated Chef's Apron (Yellow) | 4 | Dated Chef's Apron (Yellow) |  |
-| ⬜ | Dated Dodotail Pickaxe | 4 | Dated Dodotail Pickaxe |  |
-| ⬜ | Dated Padded Leather Workboots | 4 | Dated Padded Leather Workboots |  |
-| ⬜ | Dated Padded Leather Workboots (Black) | 4 | Dated Padded Leather Workboots (Black) |  |
-| ⬜ | Dated Padded Leather Workboots (Green) | 4 | Dated Padded Leather Workboots (Green) |  |
-| ⬜ | Dated Padded Leather Workboots (Ochre) | 4 | Dated Padded Leather Workboots (Ochre) |  |
-| ⬜ | Dated Padded Leather Workboots (Red) | 4 | Dated Padded Leather Workboots (Red) |  |
 | ⬜ | Dated Tarred Leather Trousers | 4 | Dated Tarred Leather Trousers |  |
 | ⬜ | Dated Tarred Leather Trousers (Auburn) | 4 | Dated Tarred Leather Trousers (Auburn) |  |
 | ⬜ | Dated Tarred Leather Trousers (Blue) | 4 | Dated Tarred Leather Trousers (Blue) |  |
 | ⬜ | Dated Tarred Leather Trousers (Brown) | 4 | Dated Tarred Leather Trousers (Brown) |  |
 | ⬜ | Dated Tarred Leather Trousers (Pink) | 4 | Dated Tarred Leather Trousers (Pink) |  |
-| ⬜ | Dated Velveteen Bottom | 4 | Dated Velveteen Bottom |  |
-| ⬜ | Dated Velveteen Bottom (Black) | 4 | Dated Velveteen Bottom (Black) |  |
-| ⬜ | Dated Velveteen Bottom (Green) | 4 | Dated Velveteen Bottom (Green) |  |
-| ⬜ | Dated Velveteen Bottom (Red) | 4 | Dated Velveteen Bottom (Red) |  |
-| ⬜ | Dated Velveteen Bottom (Yellow) | 4 | Dated Velveteen Bottom (Yellow) |  |
-| ⬜ | Dated Velveteen Coatee | 4 | Dated Velveteen Coatee |  |
-| ⬜ | Dated Velveteen Coatee (Black) | 4 | Dated Velveteen Coatee (Black) |  |
-| ⬜ | Dated Velveteen Coatee (Green) | 4 | Dated Velveteen Coatee (Green) |  |
-| ⬜ | Dated Velveteen Coatee (Red) | 4 | Dated Velveteen Coatee (Red) |  |
-| ⬜ | Dated Velveteen Coatee (Yellow) | 4 | Dated Velveteen Coatee (Yellow) |  |
 | ⬜ | Dated Velveteen Cowl | 4 | Dated Velveteen Cowl |  |
 | ⬜ | Dated Velveteen Cowl (Black) | 4 | Dated Velveteen Cowl (Black) |  |
 | ⬜ | Dated Velveteen Cowl (Green) | 4 | Dated Velveteen Cowl (Green) |  |
 | ⬜ | Dated Velveteen Cowl (Red) | 4 | Dated Velveteen Cowl (Red) |  |
 | ⬜ | Dated Velveteen Cowl (Yellow) | 4 | Dated Velveteen Cowl (Yellow) |  |
-| ⬜ | Dated Velveteen Gaiters | 4 | Dated Velveteen Gaiters |  |
-| ⬜ | Dated Velveteen Gaiters (Black) | 4 | Dated Velveteen Gaiters (Black) |  |
-| ⬜ | Dated Velveteen Gaiters (Green) | 4 | Dated Velveteen Gaiters (Green) |  |
-| ⬜ | Dated Velveteen Gaiters (Red) | 4 | Dated Velveteen Gaiters (Red) |  |
-| ⬜ | Dated Velveteen Gaiters (Yellow) | 4 | Dated Velveteen Gaiters (Yellow) |  |
-| ⬜ | Dated Velveteen Half Apron (Black) | 4 | Dated Velveteen Half Apron (Black) |  |
-| ⬜ | Dated Velveteen Kecks | 4 | Dated Velveteen Kecks |  |
-| ⬜ | Dated Velveteen Kecks (Black) | 4 | Dated Velveteen Kecks (Black) |  |
-| ⬜ | Dated Velveteen Longsash (Red) | 4 | Dated Velveteen Longsash (Red) |  |
-| ⬜ | Dated Velveteen Longsash (Yellow) | 4 | Dated Velveteen Longsash (Yellow) |  |
-| ⬜ | Dated Velveteen Robe | 4 | Dated Velveteen Robe |  |
-| ⬜ | Dated Velveteen Robe (Black) | 4 | Dated Velveteen Robe (Black) |  |
-| ⬜ | Dated Velveteen Robe (Green) | 4 | Dated Velveteen Robe (Green) |  |
-| ⬜ | Dated Velveteen Robe (Red) | 4 | Dated Velveteen Robe (Red) |  |
-| ⬜ | Dated Velveteen Robe (Yellow) | 4 | Dated Velveteen Robe (Yellow) |  |
-| ⬜ | Dated Velveteen Shortgloves | 4 | Dated Velveteen Shortgloves |  |
-| ⬜ | Dated Velveteen Shortgloves (Black) | 4 | Dated Velveteen Shortgloves (Black) |  |
-| ⬜ | Dated Velveteen Shortgloves (Green) | 4 | Dated Velveteen Shortgloves (Green) |  |
-| ⬜ | Dated Velveteen Shortgloves (Red) | 4 | Dated Velveteen Shortgloves (Red) |  |
-| ⬜ | Dated Velveteen Shortgloves (Yellow) | 4 | Dated Velveteen Shortgloves (Yellow) |  |
-| ⬜ | Dated Velveteen Wedge Cap | 4 | Dated Velveteen Wedge Cap |  |
-| ⬜ | Dated Velveteen Wedge Cap (Black) | 4 | Dated Velveteen Wedge Cap (Black) |  |
-| ⬜ | Dated Velveteen Wedge Cap (Green) | 4 | Dated Velveteen Wedge Cap (Green) |  |
-| ⬜ | Dated Velveteen Wedge Cap (Red) | 4 | Dated Velveteen Wedge Cap (Red) |  |
-| ⬜ | Dated Velveteen Wedge Cap (Yellow) | 4 | Dated Velveteen Wedge Cap (Yellow) |  |
-| ⬜ | Linen Cowl | 4 | Linen Cowl |  |
-| ⬜ | Linen Cowl (Brown) | 4 | Linen Cowl (Brown) |  |
-| ⬜ | Linen Cowl (Yellow) | 4 | Linen Cowl (Yellow) |  |
-| ⬜ | Linen Hat (Red) | 4 | Linen Hat (Red) |  |
-| ⬜ | Linen Hat of Intelligence (Blue) | 4 | Linen Hat of Intelligence (Blue) |  |
-| ⬜ | Linen Hat of Intelligence (Red) | 4 | Linen Hat of Intelligence (Red) |  |
-| ⬜ | Linen Hat of the Mind | 4 | Linen Hat of the Mind |  |
-| ⬜ | Linen Hat of the Mind (Blue) | 4 | Linen Hat of the Mind (Blue) |  |
-| ⬜ | Linen Hat of the Mind (Red) | 4 | Linen Hat of the Mind (Red) |  |
-| ⬜ | Linen Robe | 4 | Linen Robe |  |
-| ⬜ | Linen Robe (Blue) | 4 | Linen Robe (Blue) |  |
-| ⬜ | Linen Robe (Red) | 4 | Linen Robe (Red) |  |
-| ⬜ | Linen Robe of Casting | 4 | Linen Robe of Casting |  |
-| ⬜ | Linen Robe of Casting (Blue) | 4 | Linen Robe of Casting (Blue) |  |
-| ⬜ | Linen Robe of Casting (Red) | 4 | Linen Robe of Casting (Red) |  |
-| ⬜ | Linen Robe of the Mind | 4 | Linen Robe of the Mind |  |
-| ⬜ | Linen Robe of the Mind (Blue) | 4 | Linen Robe of the Mind (Blue) |  |
-| ⬜ | Linen Robe of the Mind (Red) | 4 | Linen Robe of the Mind (Red) |  |
-| ⬜ | Linen Yarn | 4 | Linen Yarn |  |
-| ⬜ | Linen Yarn | 4 | Linen Yarn ×3 |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
-| ⬜ | Undyed Linen | 4 | Undyed Linen |  |
-| ⬜ | Undyed Linen | 4 | Undyed Linen ×3 |  |
-| ⬜ | Velveteen Coatee Body | 4 | Velveteen Coatee Body |  |
-| ⬜ | Velveteen Coatee Body (Black) | 4 | Velveteen Coatee Body (Black) |  |
-| ⬜ | Velveteen Coatee Body (Green) | 4 | Velveteen Coatee Body (Green) |  |
-| ⬜ | Velveteen Coatee Body (Red) | 4 | Velveteen Coatee Body (Red) |  |
-| ⬜ | Velveteen Coatee Body (Yellow) | 4 | Velveteen Coatee Body (Yellow) |  |
-| ⬜ | Vintage Chef's Apron | 4 | Vintage Chef's Apron |  |
-| ⬜ | Vintage Chef's Apron | 4 | Vintage Chef's Apron |  |
 | ⬜ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee |  |
 | ⬜ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee |  |
-| ⬜ | Vulture Fly | 4 | Vulture Fly ×3 |  |
 | ⬜ | Woolen Yarn | 4 | Woolen Yarn |  |
 | ⬜ | Woolen Yarn | 4 | Woolen Yarn ×3 |  |
-| ⬜ | Dated Bowman's Tunic | 5 | Dated Bowman's Tunic |  |
-| ⬜ | Dated Bowman's Tunic (Black) | 5 | Dated Bowman's Tunic (Black) |  |
-| ⬜ | Dated Bowman's Tunic (Green) | 5 | Dated Bowman's Tunic (Green) |  |
-| ⬜ | Dated Bowman's Tunic (Red) | 5 | Dated Bowman's Tunic (Red) |  |
-| ⬜ | Dated Bowman's Tunic (Yellow) | 5 | Dated Bowman's Tunic (Yellow) |  |
 | ⬜ | Dated Chef's Hat | 5 | Dated Chef's Hat |  |
 | ⬜ | Dated Chef's Hat (Black) | 5 | Dated Chef's Hat (Black) |  |
 | ⬜ | Dated Chef's Hat (Green) | 5 | Dated Chef's Hat (Green) |  |
@@ -1522,38 +1635,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
 | ⬜ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash |  |
-| ⬜ | Dated Velveteen Acton | 5 | Dated Velveteen Acton |  |
-| ⬜ | Dated Velveteen Acton (Black) | 5 | Dated Velveteen Acton (Black) |  |
-| ⬜ | Dated Velveteen Acton (Green) | 5 | Dated Velveteen Acton (Green) |  |
-| ⬜ | Dated Velveteen Acton (Yellow) | 5 | Dated Velveteen Acton (Yellow) |  |
-| ⬜ | Dated Velveteen Hat | 5 | Dated Velveteen Hat |  |
-| ⬜ | Dated Velveteen Hat (Black) | 5 | Dated Velveteen Hat (Black) |  |
-| ⬜ | Dated Velveteen Hat (Green) | 5 | Dated Velveteen Hat (Green) |  |
-| ⬜ | Dated Velveteen Hat (Red) | 5 | Dated Velveteen Hat (Red) |  |
-| ⬜ | Dated Velveteen Hat (Yellow) | 5 | Dated Velveteen Hat (Yellow) |  |
-| ⬜ | Dated Velveteen Sarouel (Black) | 5 | Dated Velveteen Sarouel (Black) |  |
-| ⬜ | Dated Velveteen Sarouel (Green) | 5 | Dated Velveteen Sarouel (Green) |  |
-| ⬜ | Dated Velveteen Sarouel (Red) | 5 | Dated Velveteen Sarouel (Red) |  |
-| ⬜ | Dated Velveteen Sarouel (Yellow) | 5 | Dated Velveteen Sarouel (Yellow) |  |
-| ⬜ | Dated Velveteen Shirt | 5 | Dated Velveteen Shirt |  |
-| ⬜ | Dated Velveteen Shirt (Black) | 5 | Dated Velveteen Shirt (Black) |  |
-| ⬜ | Dated Velveteen Shirt (Green) | 5 | Dated Velveteen Shirt (Green) |  |
-| ⬜ | Dated Velveteen Shirt (Red) | 5 | Dated Velveteen Shirt (Red) |  |
-| ⬜ | Dated Velveteen Shirt (Yellow) | 5 | Dated Velveteen Shirt (Yellow) |  |
-| ⬜ | Dated Velveteen Sugarloaf Hat (Black) | 5 | Dated Velveteen Sugarloaf Hat (Black) |  |
-| ⬜ | Dated Velveteen Sugarloaf Hat (Green) | 5 | Dated Velveteen Sugarloaf Hat (Green) |  |
-| ⬜ | Dated Velveteen Sugarloaf Hat (Red) | 5 | Dated Velveteen Sugarloaf Hat (Red) |  |
-| ⬜ | Dated Velveteen Tights | 5 | Dated Velveteen Tights |  |
-| ⬜ | Dated Velveteen Tights (Black) | 5 | Dated Velveteen Tights (Black) |  |
-| ⬜ | Dated Velveteen Tights (Green) | 5 | Dated Velveteen Tights (Green) |  |
-| ⬜ | Dated Velveteen Tights (Red) | 5 | Dated Velveteen Tights (Red) |  |
-| ⬜ | Dated Velveteen Tights (Yellow) | 5 | Dated Velveteen Tights (Yellow) |  |
-| ⬜ | Dated Velveteen Turban | 5 | Dated Velveteen Turban |  |
-| ⬜ | Dated Velveteen Turban (Black) | 5 | Dated Velveteen Turban (Black) |  |
-| ⬜ | Dated Velveteen Turban (Green) | 5 | Dated Velveteen Turban (Green) |  |
-| ⬜ | Dated Velveteen Turban (Red) | 5 | Dated Velveteen Turban (Red) |  |
-| ⬜ | Dated Velveteen Turban (Yellow) | 5 | Dated Velveteen Turban (Yellow) |  |
-| ⬜ | Deepsea-blue Linen | 5 | Deepsea-blue Linen ×3 |  |
 | ⬜ | Eagle Fletchings | 5 | Eagle Fletchings ×12 |  |
 | ⬜ | Felt Coif | 5 | Felt Coif |  |
 | ⬜ | Felt Coif (Black) | 5 | Felt Coif (Black) |  |
@@ -1600,34 +1681,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Robe of the Mind (Brown) | 5 | Felt Robe of the Mind (Brown) |  |
 | ⬜ | Felt Robe of the Mind (Green) | 5 | Felt Robe of the Mind (Green) |  |
 | ⬜ | Felt Robe of the Mind (Red) | 5 | Felt Robe of the Mind (Red) |  |
-| ⬜ | Floral Pink Linen | 5 | Floral Pink Linen ×3 |  |
 | ⬜ | Karakul Yarn | 5 | Karakul Yarn ×12 |  |
-| ⬜ | Linen Bottom | 5 | Linen Bottom |  |
-| ⬜ | Linen Bottom (Blue) | 5 | Linen Bottom (Blue) |  |
-| ⬜ | Linen Bottom (Brown) | 5 | Linen Bottom (Brown) |  |
-| ⬜ | Linen Bottom (Red) | 5 | Linen Bottom (Red) |  |
-| ⬜ | Linen Bottom (Yellow) | 5 | Linen Bottom (Yellow) |  |
-| ⬜ | Linen Bowstring | 5 | Linen Bowstring ×3 |  |
-| ⬜ | Linen Coatee | 5 | Linen Coatee |  |
-| ⬜ | Linen Coatee (Blue) | 5 | Linen Coatee (Blue) |  |
-| ⬜ | Linen Coatee (Brown) | 5 | Linen Coatee (Brown) |  |
-| ⬜ | Linen Coatee (Red) | 5 | Linen Coatee (Red) |  |
-| ⬜ | Linen Coatee (Yellow) | 5 | Linen Coatee (Yellow) |  |
 | ⬜ | Linen Coatee Body | 5 | Linen Coatee Body |  |
 | ⬜ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) |  |
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
-| ⬜ | Linen Coatee of Crafting | 5 | Linen Coatee of Crafting |  |
-| ⬜ | Linen Coatee of Crafting (Blue) | 5 | Linen Coatee of Crafting (Blue) |  |
-| ⬜ | Linen Coatee of Crafting (Brown) | 5 | Linen Coatee of Crafting (Brown) |  |
-| ⬜ | Linen Coatee of Crafting (Red) | 5 | Linen Coatee of Crafting (Red) |  |
-| ⬜ | Linen Coatee of Crafting (Yellow) | 5 | Linen Coatee of Crafting (Yellow) |  |
-| ⬜ | Linen Coatee of Gathering | 5 | Linen Coatee of Gathering |  |
-| ⬜ | Linen Coatee of Gathering (Blue) | 5 | Linen Coatee of Gathering (Blue) |  |
-| ⬜ | Linen Coatee of Gathering (Brown) | 5 | Linen Coatee of Gathering (Brown) |  |
-| ⬜ | Linen Coatee of Gathering (Red) | 5 | Linen Coatee of Gathering (Red) |  |
-| ⬜ | Linen Coatee of Gathering (Yellow) | 5 | Linen Coatee of Gathering (Yellow) |  |
 | ⬜ | Linen Deerstalker | 5 | Linen Deerstalker |  |
 | ⬜ | Linen Deerstalker (Blue) | 5 | Linen Deerstalker (Blue) |  |
 | ⬜ | Linen Deerstalker (Brown) | 5 | Linen Deerstalker (Brown) |  |
@@ -1660,22 +1719,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Linen Doublet of Vitality (Blue) | 5 | Linen Doublet of Vitality (Blue) |  |
 | ⬜ | Linen Doublet of Vitality (Brown) | 5 | Linen Doublet of Vitality (Brown) |  |
 | ⬜ | Linen Doublet of Vitality (Yellow) | 5 | Linen Doublet of Vitality (Yellow) |  |
-| ⬜ | Linen Gaiters | 5 | Linen Gaiters |  |
-| ⬜ | Linen Gaiters (Blue) | 5 | Linen Gaiters (Blue) |  |
-| ⬜ | Linen Gaiters (Brown) | 5 | Linen Gaiters (Brown) |  |
-| ⬜ | Linen Gaiters (Red) | 5 | Linen Gaiters (Red) |  |
-| ⬜ | Linen Gaiters (Yellow) | 5 | Linen Gaiters (Yellow) |  |
-| ⬜ | Linen Half Apron | 5 | Linen Half Apron |  |
-| ⬜ | Linen Shortgloves | 5 | Linen Shortgloves |  |
-| ⬜ | Linen Shortgloves (Blue) | 5 | Linen Shortgloves (Blue) |  |
-| ⬜ | Linen Shortgloves (Brown) | 5 | Linen Shortgloves (Brown) |  |
-| ⬜ | Linen Shortgloves (Red) | 5 | Linen Shortgloves (Red) |  |
-| ⬜ | Linen Shortgloves (Yellow) | 5 | Linen Shortgloves (Yellow) |  |
-| ⬜ | Linen Sleeves | 5 | Linen Sleeves |  |
-| ⬜ | Linen Sleeves (Blue) | 5 | Linen Sleeves (Blue) |  |
-| ⬜ | Linen Sleeves (Brown) | 5 | Linen Sleeves (Brown) |  |
-| ⬜ | Linen Sleeves (Pink) | 5 | Linen Sleeves (Pink) |  |
-| ⬜ | Linen Sleeves (Yellow) | 5 | Linen Sleeves (Yellow) |  |
 | ⬜ | Linen Slops | 5 | Linen Slops |  |
 | ⬜ | Linen Slops (Blue) | 5 | Linen Slops (Blue) |  |
 | ⬜ | Linen Slops (Brown) | 5 | Linen Slops (Brown) |  |
@@ -1704,31 +1747,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Linen Smock of the Mind (Blue) | 5 | Linen Smock of the Mind (Blue) |  |
 | ⬜ | Linen Smock of the Mind (Brown) | 5 | Linen Smock of the Mind (Brown) |  |
 | ⬜ | Linen Smock of the Mind (Yellow) | 5 | Linen Smock of the Mind (Yellow) |  |
-| ⬜ | Linen Trousers | 5 | Linen Trousers |  |
-| ⬜ | Linen Trousers (Blue) | 5 | Linen Trousers (Blue) |  |
-| ⬜ | Linen Wedge Cap | 5 | Linen Wedge Cap |  |
-| ⬜ | Linen Wedge Cap (Blue) | 5 | Linen Wedge Cap (Blue) |  |
-| ⬜ | Linen Wedge Cap (Brown) | 5 | Linen Wedge Cap (Brown) |  |
-| ⬜ | Linen Wedge Cap (Red) | 5 | Linen Wedge Cap (Red) |  |
-| ⬜ | Linen Wedge Cap (Yellow) | 5 | Linen Wedge Cap (Yellow) |  |
-| ⬜ | Linen Wedge Cap of Crafting | 5 | Linen Wedge Cap of Crafting |  |
-| ⬜ | Linen Wedge Cap of Crafting (Blue) | 5 | Linen Wedge Cap of Crafting (Blue) |  |
-| ⬜ | Linen Wedge Cap of Crafting (Brown) | 5 | Linen Wedge Cap of Crafting (Brown) |  |
-| ⬜ | Linen Wedge Cap of Crafting (Red) | 5 | Linen Wedge Cap of Crafting (Red) |  |
-| ⬜ | Linen Wedge Cap of Crafting (Yellow) | 5 | Linen Wedge Cap of Crafting (Yellow) |  |
-| ⬜ | Linen Wedge Cap of Gathering | 5 | Linen Wedge Cap of Gathering |  |
-| ⬜ | Linen Wedge Cap of Gathering (Blue) | 5 | Linen Wedge Cap of Gathering (Blue) |  |
-| ⬜ | Linen Wedge Cap of Gathering (Brown) | 5 | Linen Wedge Cap of Gathering (Brown) |  |
-| ⬜ | Linen Wedge Cap of Gathering (Red) | 5 | Linen Wedge Cap of Gathering (Red) |  |
-| ⬜ | Linen Wedge Cap of Gathering (Yellow) | 5 | Linen Wedge Cap of Gathering (Yellow) |  |
 | ⬜ | Militia Leggings | 5 | Militia Leggings |  |
 | ⬜ | Ranger's Hat | 5 | Ranger's Hat |  |
 | ⬜ | Ranger's Hat (Red) | 5 | Ranger's Hat (Red) |  |
 | ⬜ | Ranger's Tunic | 5 | Ranger's Tunic |  |
 | ⬜ | Ranger's Tunic (Red) | 5 | Ranger's Tunic (Red) |  |
-| ⬜ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 |  |
-| ⬜ | Shale-brown Linen | 5 | Shale-brown Linen ×3 |  |
-| ⬜ | Swan Fletchings | 5 | Swan Fletchings ×12 |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt ×3 |  |
@@ -1737,13 +1760,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
 | ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
 | ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
-| ⬜ | Vintage Chef's Hat | 5 | Vintage Chef's Hat |  |
-| ⬜ | Vintage Chef's Hat | 5 | Vintage Chef's Hat |  |
 | ⬜ | Vintage Coif | 5 | Vintage Coif |  |
 | ⬜ | Vintage Coif | 5 | Vintage Coif |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
-| ⬜ | Vulture Fly | 5 | Vulture Fly ×3 |  |
 | ⬜ | Woolen Beret | 5 | Woolen Beret |  |
 | ⬜ | Woolen Beret (Black) | 5 | Woolen Beret (Black) |  |
 | ⬜ | Woolen Beret (Grey) | 5 | Woolen Beret (Grey) |  |
@@ -1780,15 +1800,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Chausses of Vitality (Black) | 5 | Woolen Chausses of Vitality (Black) |  |
 | ⬜ | Woolen Chausses of Vitality (Grey) | 5 | Woolen Chausses of Vitality (Grey) |  |
 | ⬜ | Woolen Chausses of Vitality (Purple) | 5 | Woolen Chausses of Vitality (Purple) |  |
-| ⬜ | Woolen Coif | 5 | Woolen Coif |  |
-| ⬜ | Woolen Coif (Blue) | 5 | Woolen Coif (Blue) |  |
-| ⬜ | Woolen Coif (Yellow) | 5 | Woolen Coif (Yellow) |  |
-| ⬜ | Woolen Coif of Casting | 5 | Woolen Coif of Casting |  |
-| ⬜ | Woolen Coif of Casting (Blue) | 5 | Woolen Coif of Casting (Blue) |  |
-| ⬜ | Woolen Coif of Casting (Yellow) | 5 | Woolen Coif of Casting (Yellow) |  |
-| ⬜ | Woolen Coif of Toiling | 5 | Woolen Coif of Toiling |  |
-| ⬜ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) |  |
-| ⬜ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) |  |
 | ⬜ | Woolen Deerstalker | 5 | Woolen Deerstalker |  |
 | ⬜ | Woolen Deerstalker (Black) | 5 | Woolen Deerstalker (Black) |  |
 | ⬜ | Woolen Deerstalker (Grey) | 5 | Woolen Deerstalker (Grey) |  |
@@ -1863,21 +1874,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Robe of the Mind | 5 | Woolen Robe of the Mind |  |
 | ⬜ | Woolen Robe of the Mind (Grey) | 5 | Woolen Robe of the Mind (Grey) |  |
 | ⬜ | Woolen Robe of the Mind (Purple) | 5 | Woolen Robe of the Mind (Purple) |  |
-| ⬜ | Woolen Sarouel | 5 | Woolen Sarouel |  |
-| ⬜ | Woolen Sarouel (Black) | 5 | Woolen Sarouel (Black) |  |
-| ⬜ | Woolen Sarouel (Grey) | 5 | Woolen Sarouel (Grey) |  |
-| ⬜ | Woolen Sarouel (Purple) | 5 | Woolen Sarouel (Purple) |  |
-| ⬜ | Woolen Sarouel (Red) | 5 | Woolen Sarouel (Red) |  |
-| ⬜ | Woolen Sarouel of Invoking | 5 | Woolen Sarouel of Invoking |  |
 | ⬜ | Woolen Sarouel of Invoking (Black) | 5 | Woolen Sarouel of Invoking (Black) |  |
 | ⬜ | Woolen Sarouel of Invoking (Grey) | 5 | Woolen Sarouel of Invoking (Grey) |  |
 | ⬜ | Woolen Sarouel of Invoking (Purple) | 5 | Woolen Sarouel of Invoking (Purple) |  |
 | ⬜ | Woolen Sarouel of Invoking (Red) | 5 | Woolen Sarouel of Invoking (Red) |  |
-| ⬜ | Woolen Sarouel of Slaying | 5 | Woolen Sarouel of Slaying |  |
-| ⬜ | Woolen Sarouel of Slaying (Black) | 5 | Woolen Sarouel of Slaying (Black) |  |
-| ⬜ | Woolen Sarouel of Slaying (Grey) | 5 | Woolen Sarouel of Slaying (Grey) |  |
-| ⬜ | Woolen Sarouel of Slaying (Purple) | 5 | Woolen Sarouel of Slaying (Purple) |  |
-| ⬜ | Woolen Sarouel of Slaying (Red) | 5 | Woolen Sarouel of Slaying (Red) |  |
 | ⬜ | Woolen Sarouel of Toiling | 5 | Woolen Sarouel of Toiling |  |
 | ⬜ | Woolen Sarouel of Toiling (Black) | 5 | Woolen Sarouel of Toiling (Black) |  |
 | ⬜ | Woolen Sarouel of Toiling (Grey) | 5 | Woolen Sarouel of Toiling (Grey) |  |

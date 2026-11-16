@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-299 of 401 working.
+400 of 401 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -252,17 +252,54 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Scutum | 4 | Vintage Scutum | Client-crafted at level 40 |
 | ✅ | White Skillet | 4 | White Skillet | Client-crafted at level 34 |
 | ✅ | Bladed Lantern Shield | 5 | Bladed Lantern Shield | Client-crafted at level 37 |
+| ✅ | Cobalt Elmo | 5 | Cobalt Elmo | Client-crafted at level 44 |
+| ✅ | Cobalt Elmo (Red) | 5 | Cobalt Elmo (Red) | Client-crafted at level 44 |
+| ✅ | Cobalt Plate | 5 | Cobalt Plate | Client-crafted at level 43 |
+| ✅ | Cobalt Plate | 5 | Cobalt Plate ×3 | Client-crafted at level 43 |
+| ✅ | Cobalt Rings | 5 | Cobalt Rings | Client-crafted at level 43 |
+| ✅ | Cobalt Rings | 5 | Cobalt Rings ×3 | Client-crafted at level 43 |
+| ✅ | Cobalt Rivets | 5 | Cobalt Rivets ×3 | Client-crafted at level 43 |
+| ✅ | Cobalt-plated Jackboots | 5 | Cobalt-plated Jackboots | Client-crafted at level 44 |
+| ✅ | Cobalt-plated Jackboots (Blue) | 5 | Cobalt-plated Jackboots (Blue) | Client-crafted at level 44 |
+| ✅ | Cobalt-plated Jackboots (Red) | 5 | Cobalt-plated Jackboots (Red) | Client-crafted at level 44 |
+| ✅ | Darksteel Couters | 5 | Darksteel Couters | Client-crafted at level 48 |
+| ✅ | Darksteel Gauntlet Plates | 5 | Darksteel Gauntlet Plates | Client-crafted at level 48 |
+| ✅ | Darksteel Nugget | 5 | Darksteel Nugget | Client-crafted at level 48 |
+| ✅ | Darksteel Plate | 5 | Darksteel Plate | Client-crafted at level 48 |
+| ✅ | Darksteel Rivets | 5 | Darksteel Rivets | Client-crafted at level 48 |
 | ✅ | Dated Bomb Frypan | 5 | Dated Bomb Frypan | Client-crafted at level 40 |
 | ✅ | Dated Brass Elmo | 5 | Dated Brass Elmo | Client-crafted at level 30 |
+| ✅ | Dated Bull Hoplon | 5 | Dated Bull Hoplon | Client-crafted at level 47 |
 | ✅ | Dated Cavalier's Chainmail | 5 | Dated Cavalier's Chainmail | Client-crafted at level 40 |
 | ✅ | Dated Cavalier's Chainmail (Auburn) | 5 | Dated Cavalier's Chainmail (Auburn) | Client-crafted at level 40 |
 | ✅ | Dated Cavalier's Chainmail (Blue) | 5 | Dated Cavalier's Chainmail (Blue) | Client-crafted at level 40 |
 | ✅ | Dated Cavalier's Chainmail (Brown) | 5 | Dated Cavalier's Chainmail (Brown) | Client-crafted at level 40 |
 | ✅ | Dated Cavalier's Chainmail (Pink) | 5 | Dated Cavalier's Chainmail (Pink) | Client-crafted at level 40 |
+| ✅ | Dated Cavalry Haubergeon | 5 | Dated Cavalry Haubergeon | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Haubergeon (Black) | 5 | Dated Cavalry Haubergeon (Black) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Haubergeon (Green) | 5 | Dated Cavalry Haubergeon (Green) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Haubergeon (Red) | 5 | Dated Cavalry Haubergeon (Red) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Haubergeon (Yellow) | 5 | Dated Cavalry Haubergeon (Yellow) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Sollerets | 5 | Dated Cavalry Sollerets | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Sollerets (Black) | 5 | Dated Cavalry Sollerets (Black) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Sollerets (Green) | 5 | Dated Cavalry Sollerets (Green) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Sollerets (Ochre) | 5 | Dated Cavalry Sollerets (Ochre) | Client-crafted at level 47 |
+| ✅ | Dated Cavalry Sollerets (Red) | 5 | Dated Cavalry Sollerets (Red) | Client-crafted at level 47 |
+| ✅ | Dated Iron Assault Sallet | 5 | Dated Iron Assault Sallet | Client-crafted at level 43 |
+| ✅ | Dated Iron Cuirass | 5 | Dated Iron Cuirass | Client-crafted at level 47 |
+| ✅ | Dated Iron Cuirass (Brown) | 5 | Dated Iron Cuirass (Brown) | Client-crafted at level 47 |
+| ✅ | Dated Iron Cuirass (Green) | 5 | Dated Iron Cuirass (Green) | Client-crafted at level 47 |
+| ✅ | Dated Iron Gauntlets | 5 | Dated Iron Gauntlets | Client-crafted at level 47 |
+| ✅ | Dated Iron Gauntlets (Brown) | 5 | Dated Iron Gauntlets (Brown) | Client-crafted at level 47 |
+| ✅ | Dated Iron Gauntlets (Green) | 5 | Dated Iron Gauntlets (Green) | Client-crafted at level 47 |
+| ✅ | Dated Iron Sabatons | 5 | Dated Iron Sabatons | Client-crafted at level 47 |
+| ✅ | Dated Iron Sabatons (Brown) | 5 | Dated Iron Sabatons (Brown) | Client-crafted at level 47 |
+| ✅ | Dated Iron Sabatons (Green) | 5 | Dated Iron Sabatons (Green) | Client-crafted at level 47 |
 | ✅ | Dated Iron Tassets | 5 | Dated Iron Tassets | Client-crafted at level 40 |
 | ✅ | Dated Silver Alembic | 5 | Dated Silver Alembic | Client-crafted at level 40 |
 | ✅ | Dated Steel Mortar | 5 | Dated Steel Mortar | Client-crafted at level 37 |
 | ✅ | Dated Steel Skillet | 5 | Dated Steel Skillet | Client-crafted at level 37 |
+| ✅ | Dated Thermal Alembic | 5 | Dated Thermal Alembic | Client-crafted at level 47 |
 | ✅ | Dated Visored Barbut | 5 | Dated Visored Barbut | Client-crafted at level 43 |
 | ✅ | Electrum Buckle | 5 | Electrum Buckle ×12 | Client-crafted at level 40 |
 | ✅ | Horn Scale Mail | 5 | Horn Scale Mail | Client-crafted at level 40 |
@@ -275,8 +312,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Iron Neck Guard | 5 | Iron Neck Guard | Client-crafted at level 30 |
 | ✅ | Iron Poleyns | 5 | Iron Poleyns | Client-crafted at level 30 |
 | ✅ | Iron Rerebraces | 5 | Iron Rerebraces | Client-crafted at level 30 |
+| ✅ | Militia Helm | 5 | Militia Helm | Client-crafted at level 44 |
+| ✅ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail | Client-crafted at level 47 |
+| ✅ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail | Client-crafted at level 47 |
 | ✅ | Mythril Alembic | 5 | Mythril Alembic | Client-crafted at level 37 |
 | ✅ | Mythril Barbut | 5 | Mythril Barbut | Client-crafted at level 40 |
+| ✅ | Mythril Buckle | 5 | Mythril Buckle ×12 | Client-crafted at level 43 |
 | ✅ | Mythril Chain Coif | 5 | Mythril Chain Coif | Client-crafted at level 43 |
 | ✅ | Mythril Chain Coif (Black) | 5 | Mythril Chain Coif (Black) | Client-crafted at level 43 |
 | ✅ | Mythril Elmo | 5 | Mythril Elmo | Client-crafted at level 40 |
@@ -305,107 +346,66 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Steel Sabatons | 5 | Steel Sabatons | Client-crafted at level 37 |
 | ✅ | Steel Sabatons (Blue) | 5 | Steel Sabatons (Blue) | Client-crafted at level 37 |
 | ✅ | Steel Square | 5 | Steel Square ×12 | Client-crafted at level 30 |
+| ✅ | Tortoiseshell Scale Mail | 5 | Tortoiseshell Scale Mail | Client-crafted at level 44 |
+| ✅ | Tortoiseshell Scale Mail (White) | 5 | Tortoiseshell Scale Mail (White) | Client-crafted at level 44 |
+| ✅ | Vintage Haubergeon | 5 | Vintage Haubergeon | Client-crafted at level 48 |
+| ✅ | Vintage Haubergeon | 5 | Vintage Haubergeon | Client-crafted at level 48 |
 | ✅ | Vintage Scale Mail | 5 | Vintage Scale Mail | Client-crafted at level 40 |
 | ✅ | Vintage Scale Mail | 5 | Vintage Scale Mail | Client-crafted at level 40 |
-| ⬜ | Cobalt Elmo | 5 | Cobalt Elmo |  |
-| ⬜ | Cobalt Elmo (Red) | 5 | Cobalt Elmo (Red) |  |
-| ⬜ | Cobalt Plate | 5 | Cobalt Plate |  |
-| ⬜ | Cobalt Plate | 5 | Cobalt Plate ×3 |  |
-| ⬜ | Cobalt Rings | 5 | Cobalt Rings |  |
-| ⬜ | Cobalt Rings | 5 | Cobalt Rings ×3 |  |
-| ⬜ | Cobalt Rivets | 5 | Cobalt Rivets ×3 |  |
-| ⬜ | Cobalt-plated Jackboots | 5 | Cobalt-plated Jackboots |  |
-| ⬜ | Cobalt-plated Jackboots (Blue) | 5 | Cobalt-plated Jackboots (Blue) |  |
-| ⬜ | Cobalt-plated Jackboots (Red) | 5 | Cobalt-plated Jackboots (Red) |  |
-| ⬜ | Darksteel Couters | 5 | Darksteel Couters |  |
-| ⬜ | Darksteel Gauntlet Plates | 5 | Darksteel Gauntlet Plates |  |
-| ⬜ | Darksteel Nugget | 5 | Darksteel Nugget |  |
-| ⬜ | Darksteel Plate | 5 | Darksteel Plate |  |
-| ⬜ | Darksteel Rivets | 5 | Darksteel Rivets |  |
-| ⬜ | Dated Bull Hoplon | 5 | Dated Bull Hoplon |  |
-| ⬜ | Dated Cavalry Haubergeon | 5 | Dated Cavalry Haubergeon |  |
-| ⬜ | Dated Cavalry Haubergeon (Black) | 5 | Dated Cavalry Haubergeon (Black) |  |
-| ⬜ | Dated Cavalry Haubergeon (Green) | 5 | Dated Cavalry Haubergeon (Green) |  |
-| ⬜ | Dated Cavalry Haubergeon (Red) | 5 | Dated Cavalry Haubergeon (Red) |  |
-| ⬜ | Dated Cavalry Haubergeon (Yellow) | 5 | Dated Cavalry Haubergeon (Yellow) |  |
-| ⬜ | Dated Cavalry Sollerets | 5 | Dated Cavalry Sollerets |  |
-| ⬜ | Dated Cavalry Sollerets (Black) | 5 | Dated Cavalry Sollerets (Black) |  |
-| ⬜ | Dated Cavalry Sollerets (Green) | 5 | Dated Cavalry Sollerets (Green) |  |
-| ⬜ | Dated Cavalry Sollerets (Ochre) | 5 | Dated Cavalry Sollerets (Ochre) |  |
-| ⬜ | Dated Cavalry Sollerets (Red) | 5 | Dated Cavalry Sollerets (Red) |  |
-| ⬜ | Dated Iron Assault Sallet | 5 | Dated Iron Assault Sallet |  |
-| ⬜ | Dated Iron Cuirass | 5 | Dated Iron Cuirass |  |
-| ⬜ | Dated Iron Cuirass (Brown) | 5 | Dated Iron Cuirass (Brown) |  |
-| ⬜ | Dated Iron Cuirass (Green) | 5 | Dated Iron Cuirass (Green) |  |
-| ⬜ | Dated Iron Gauntlets | 5 | Dated Iron Gauntlets |  |
-| ⬜ | Dated Iron Gauntlets (Brown) | 5 | Dated Iron Gauntlets (Brown) |  |
-| ⬜ | Dated Iron Gauntlets (Green) | 5 | Dated Iron Gauntlets (Green) |  |
-| ⬜ | Dated Iron Sabatons | 5 | Dated Iron Sabatons |  |
-| ⬜ | Dated Iron Sabatons (Brown) | 5 | Dated Iron Sabatons (Brown) |  |
-| ⬜ | Dated Iron Sabatons (Green) | 5 | Dated Iron Sabatons (Green) |  |
-| ⬜ | Dated Thermal Alembic | 5 | Dated Thermal Alembic |  |
-| ⬜ | Militia Helm | 5 | Militia Helm |  |
-| ⬜ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail |  |
-| ⬜ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail |  |
-| ⬜ | Mythril Buckle | 5 | Mythril Buckle ×12 |  |
+| ✅ | Armorer's Visor | 6 | Armorer's Visor | Client-crafted at level 48 |
+| ✅ | Blessed Pavis | 6 | Blessed Pavis | Client-crafted at level 44 |
+| ✅ | Cobalt Barbut | 6 | Cobalt Barbut | Client-crafted at level 47 |
+| ✅ | Cobalt Celata | 6 | Cobalt Celata | Client-crafted at level 48 |
+| ✅ | Cobalt Celata (Blue) | 6 | Cobalt Celata (Blue) | Client-crafted at level 48 |
+| ✅ | Cobalt Celata (Red) | 6 | Cobalt Celata (Red) | Client-crafted at level 48 |
+| ✅ | Cobalt Chain Coif | 6 | Cobalt Chain Coif | Client-crafted at level 47 |
+| ✅ | Cobalt Chain Coif (Red) | 6 | Cobalt Chain Coif (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt Cuirass | 6 | Cobalt Cuirass | Client-crafted at level 47 |
+| ✅ | Cobalt Cuirass (Blue) | 6 | Cobalt Cuirass (Blue) | Client-crafted at level 48 |
+| ✅ | Cobalt Cuirass (Red) | 6 | Cobalt Cuirass (Red) | Client-crafted at level 48 |
+| ✅ | Cobalt Gauntlets | 6 | Cobalt Gauntlets | Client-crafted at level 47 |
+| ✅ | Cobalt Gauntlets (Blue) | 6 | Cobalt Gauntlets (Blue) | Client-crafted at level 47 |
+| ✅ | Cobalt Gauntlets (Red) | 6 | Cobalt Gauntlets (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt Haubergeon | 6 | Cobalt Haubergeon | Client-crafted at level 47 |
+| ✅ | Cobalt Haubergeon (Red) | 6 | Cobalt Haubergeon (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt Mesail | 6 | Cobalt Mesail | Client-crafted at level 47 |
+| ✅ | Cobalt Mesail (Blue) | 6 | Cobalt Mesail (Blue) | Client-crafted at level 47 |
+| ✅ | Cobalt Mesail (Red) | 6 | Cobalt Mesail (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt Mitt Gauntlets | 6 | Cobalt Mitt Gauntlets | Client-crafted at level 47 |
+| ✅ | Cobalt Plate Belt | 6 | Cobalt Plate Belt | Client-crafted at level 48 |
+| ✅ | Cobalt Sabatons | 6 | Cobalt Sabatons | Client-crafted at level 48 |
+| ✅ | Cobalt Sabatons (Blue) | 6 | Cobalt Sabatons (Blue) | Client-crafted at level 48 |
+| ✅ | Cobalt Sabatons (Red) | 6 | Cobalt Sabatons (Red) | Client-crafted at level 48 |
+| ✅ | Cobalt Skillet | 6 | Cobalt Skillet | Client-crafted at level 47 |
+| ✅ | Cobalt Sollerets | 6 | Cobalt Sollerets | Client-crafted at level 47 |
+| ✅ | Cobalt Sollerets (Red) | 6 | Cobalt Sollerets (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt Vambraces | 6 | Cobalt Vambraces | Client-crafted at level 47 |
+| ✅ | Cobalt Vambraces (Blue) | 6 | Cobalt Vambraces (Blue) | Client-crafted at level 47 |
+| ✅ | Cobalt Vambraces (Green) | 6 | Cobalt Vambraces (Green) | Client-crafted at level 47 |
+| ✅ | Cobalt Vambraces (Red) | 6 | Cobalt Vambraces (Red) | Client-crafted at level 47 |
+| ✅ | Cobalt-plated Caligae | 6 | Cobalt-plated Caligae | Client-crafted at level 47 |
+| ✅ | Cobalt-plated Caligae (Grey) | 6 | Cobalt-plated Caligae (Grey) | Client-crafted at level 47 |
+| ✅ | Darksteel Breastplate | 6 | Darksteel Breastplate | Client-crafted at level 48 |
+| ✅ | Darksteel Haubergeon | 6 | Darksteel Haubergeon | Client-crafted at level 48 |
+| ✅ | Darksteel Ingot | 6 | Darksteel Ingot | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Armor | 6 | Heavy Darksteel Armor | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Armor (Blue) | 6 | Heavy Darksteel Armor (Blue) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Armor (Green) | 6 | Heavy Darksteel Armor (Green) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Armor (Red) | 6 | Heavy Darksteel Armor (Red) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Armor (White) | 6 | Heavy Darksteel Armor (White) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Flanchard | 6 | Heavy Darksteel Flanchard | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Flanchard (Blue) | 6 | Heavy Darksteel Flanchard (Blue) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Flanchard (Green) | 6 | Heavy Darksteel Flanchard (Green) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Flanchard (Red) | 6 | Heavy Darksteel Flanchard (Red) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Flanchard (White) | 6 | Heavy Darksteel Flanchard (White) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Gauntlets | 6 | Heavy Darksteel Gauntlets | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Gauntlets (Blue) | 6 | Heavy Darksteel Gauntlets (Blue) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Gauntlets (Green) | 6 | Heavy Darksteel Gauntlets (Green) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Gauntlets (Red) | 6 | Heavy Darksteel Gauntlets (Red) | Client-crafted at level 48 |
+| ✅ | Heavy Darksteel Gauntlets (White) | 6 | Heavy Darksteel Gauntlets (White) | Client-crafted at level 48 |
+| ✅ | Kite Shield | 6 | Kite Shield | Client-crafted at level 47 |
+| ✅ | Musked Pavis | 6 | Musked Pavis | Client-crafted at level 44 |
+| ✅ | Reinforced Pavis | 6 | Reinforced Pavis | Client-crafted at level 44 |
+| ✅ | Spiked Pavis | 6 | Spiked Pavis | Client-crafted at level 44 |
+| ✅ | Thermal Alembic | 6 | Thermal Alembic | Client-crafted at level 47 |
 | ⬜ | Steel Celata | 5 | Steel Celata | Client craft failed at level 37: no recipe list (message 40201) |
-| ⬜ | Tortoiseshell Scale Mail | 5 | Tortoiseshell Scale Mail |  |
-| ⬜ | Tortoiseshell Scale Mail (White) | 5 | Tortoiseshell Scale Mail (White) |  |
-| ⬜ | Vintage Haubergeon | 5 | Vintage Haubergeon |  |
-| ⬜ | Vintage Haubergeon | 5 | Vintage Haubergeon |  |
-| ⬜ | Armorer's Visor | 6 | Armorer's Visor |  |
-| ⬜ | Blessed Pavis | 6 | Blessed Pavis |  |
-| ⬜ | Cobalt Barbut | 6 | Cobalt Barbut |  |
-| ⬜ | Cobalt Celata | 6 | Cobalt Celata |  |
-| ⬜ | Cobalt Celata (Blue) | 6 | Cobalt Celata (Blue) |  |
-| ⬜ | Cobalt Celata (Red) | 6 | Cobalt Celata (Red) |  |
-| ⬜ | Cobalt Chain Coif | 6 | Cobalt Chain Coif |  |
-| ⬜ | Cobalt Chain Coif (Red) | 6 | Cobalt Chain Coif (Red) |  |
-| ⬜ | Cobalt Cuirass | 6 | Cobalt Cuirass |  |
-| ⬜ | Cobalt Cuirass (Blue) | 6 | Cobalt Cuirass (Blue) |  |
-| ⬜ | Cobalt Cuirass (Red) | 6 | Cobalt Cuirass (Red) |  |
-| ⬜ | Cobalt Gauntlets | 6 | Cobalt Gauntlets |  |
-| ⬜ | Cobalt Gauntlets (Blue) | 6 | Cobalt Gauntlets (Blue) |  |
-| ⬜ | Cobalt Gauntlets (Red) | 6 | Cobalt Gauntlets (Red) |  |
-| ⬜ | Cobalt Haubergeon | 6 | Cobalt Haubergeon |  |
-| ⬜ | Cobalt Haubergeon (Red) | 6 | Cobalt Haubergeon (Red) |  |
-| ⬜ | Cobalt Mesail | 6 | Cobalt Mesail |  |
-| ⬜ | Cobalt Mesail (Blue) | 6 | Cobalt Mesail (Blue) |  |
-| ⬜ | Cobalt Mesail (Red) | 6 | Cobalt Mesail (Red) |  |
-| ⬜ | Cobalt Mitt Gauntlets | 6 | Cobalt Mitt Gauntlets |  |
-| ⬜ | Cobalt Plate Belt | 6 | Cobalt Plate Belt |  |
-| ⬜ | Cobalt Sabatons | 6 | Cobalt Sabatons |  |
-| ⬜ | Cobalt Sabatons (Blue) | 6 | Cobalt Sabatons (Blue) |  |
-| ⬜ | Cobalt Sabatons (Red) | 6 | Cobalt Sabatons (Red) |  |
-| ⬜ | Cobalt Skillet | 6 | Cobalt Skillet |  |
-| ⬜ | Cobalt Sollerets | 6 | Cobalt Sollerets |  |
-| ⬜ | Cobalt Sollerets (Red) | 6 | Cobalt Sollerets (Red) |  |
-| ⬜ | Cobalt Vambraces | 6 | Cobalt Vambraces |  |
-| ⬜ | Cobalt Vambraces (Blue) | 6 | Cobalt Vambraces (Blue) |  |
-| ⬜ | Cobalt Vambraces (Green) | 6 | Cobalt Vambraces (Green) |  |
-| ⬜ | Cobalt Vambraces (Red) | 6 | Cobalt Vambraces (Red) |  |
-| ⬜ | Cobalt-plated Caligae | 6 | Cobalt-plated Caligae |  |
-| ⬜ | Cobalt-plated Caligae (Grey) | 6 | Cobalt-plated Caligae (Grey) |  |
-| ⬜ | Darksteel Breastplate | 6 | Darksteel Breastplate |  |
-| ⬜ | Darksteel Haubergeon | 6 | Darksteel Haubergeon |  |
-| ⬜ | Darksteel Ingot | 6 | Darksteel Ingot |  |
-| ⬜ | Heavy Darksteel Armor | 6 | Heavy Darksteel Armor |  |
-| ⬜ | Heavy Darksteel Armor (Blue) | 6 | Heavy Darksteel Armor (Blue) |  |
-| ⬜ | Heavy Darksteel Armor (Green) | 6 | Heavy Darksteel Armor (Green) |  |
-| ⬜ | Heavy Darksteel Armor (Red) | 6 | Heavy Darksteel Armor (Red) |  |
-| ⬜ | Heavy Darksteel Armor (White) | 6 | Heavy Darksteel Armor (White) |  |
-| ⬜ | Heavy Darksteel Flanchard | 6 | Heavy Darksteel Flanchard |  |
-| ⬜ | Heavy Darksteel Flanchard (Blue) | 6 | Heavy Darksteel Flanchard (Blue) |  |
-| ⬜ | Heavy Darksteel Flanchard (Green) | 6 | Heavy Darksteel Flanchard (Green) |  |
-| ⬜ | Heavy Darksteel Flanchard (Red) | 6 | Heavy Darksteel Flanchard (Red) |  |
-| ⬜ | Heavy Darksteel Flanchard (White) | 6 | Heavy Darksteel Flanchard (White) |  |
-| ⬜ | Heavy Darksteel Gauntlets | 6 | Heavy Darksteel Gauntlets |  |
-| ⬜ | Heavy Darksteel Gauntlets (Blue) | 6 | Heavy Darksteel Gauntlets (Blue) |  |
-| ⬜ | Heavy Darksteel Gauntlets (Green) | 6 | Heavy Darksteel Gauntlets (Green) |  |
-| ⬜ | Heavy Darksteel Gauntlets (Red) | 6 | Heavy Darksteel Gauntlets (Red) |  |
-| ⬜ | Heavy Darksteel Gauntlets (White) | 6 | Heavy Darksteel Gauntlets (White) |  |
-| ⬜ | Kite Shield | 6 | Kite Shield |  |
-| ⬜ | Musked Pavis | 6 | Musked Pavis |  |
-| ⬜ | Reinforced Pavis | 6 | Reinforced Pavis |  |
-| ⬜ | Spiked Pavis | 6 | Spiked Pavis |  |
-| ⬜ | Thermal Alembic | 6 | Thermal Alembic |  |

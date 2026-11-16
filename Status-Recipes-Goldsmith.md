@@ -4,58 +4,69 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-5 of 531 working.
+50 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
-| ✅ | Copper Fish Hook | 1 | Copper Fish Hook ×4 | Client-tested (Goldsmith 1-10, recipe level 5): materials and crystals used, item received, exp granted. |
+| ✅ | Bone Harpoon Butt | 1 | Bone Harpoon Butt | Client-crafted at level 6 |
+| ✅ | Bone Hora | 1 | Bone Hora | Client-crafted at level 6 |
+| ✅ | Bone Ring | 1 | Bone Ring | Client-crafted at level 4 |
+| ✅ | Bone Staff | 1 | Bone Staff | Client-crafted at level 6 |
+| ✅ | Copper Choker | 1 | Copper Choker | Client-crafted at level 8 |
+| ✅ | Copper Earrings | 1 | Copper Earrings | Client-crafted at level 7 |
+| ✅ | Copper Fish Hook | 1 | Copper Fish Hook ×4 | Client-crafted at level 4 |
+| ✅ | Copper Gorget | 1 | Copper Gorget | Client-crafted at level 7 |
+| ✅ | Copper Ingot | 1 | Copper Ingot | Client-crafted at level 5 |
+| ✅ | Copper Ingot | 1 | Copper Ingot ×3 | Client-crafted at level 5 |
+| ✅ | Copper Nails | 1 | Copper Nails ×32 | Client-crafted at level 4 |
+| ✅ | Copper Needle | 1 | Copper Needle | Client-crafted at level 8 |
+| ✅ | Copper Nugget | 1 | Copper Nugget ×12 | Client-crafted at level 5 |
+| ✅ | Copper Nugget | 1 | Copper Nugget ×12 | Client-crafted at level 5 |
+| ✅ | Copper Ring | 1 | Copper Ring | Client-crafted at level 8 |
+| ✅ | Copper Rings | 1 | Copper Rings | Client-crafted at level 6 |
+| ✅ | Copper Rings | 1 | Copper Rings ×3 | Client-crafted at level 6 |
+| ✅ | Copper Scepter | 1 | Copper Scepter | Client-crafted at level 8 |
+| ✅ | Copper Wristlets | 1 | Copper Wristlets | Client-crafted at level 7 |
+| ✅ | Dated Bone Hora | 1 | Dated Bone Hora | Client-crafted at level 7 |
+| ✅ | Dated Bone Hora | 1 | Dated Bone Hora | Client-crafted at level 7 |
+| ✅ | Dated Bone Ring | 1 | Dated Bone Ring | Client-crafted at level 3 |
+| ✅ | Dated Bone Staff | 1 | Dated Bone Staff | Client-crafted at level 6 |
+| ✅ | Dated Copper Choker | 1 | Dated Copper Choker | Client-crafted at level 8 |
+| ✅ | Dated Copper Scepter | 1 | Dated Copper Scepter | Client-crafted at level 7 |
+| ✅ | Dated Copper Wristlets | 1 | Dated Copper Wristlets | Client-crafted at level 9 |
+| ✅ | Dated Hempen Bandana | 1 | Dated Hempen Bandana | Client-crafted at level 2 |
+| ✅ | Dated Hempen Bandana (Beige) | 1 | Dated Hempen Bandana (Beige) | Client-crafted at level 2 |
+| ✅ | Dated Hempen Bandana (Brown) | 1 | Dated Hempen Bandana (Brown) | Client-crafted at level 3 |
+| ✅ | Dated Hempen Bandana (Grey) | 1 | Dated Hempen Bandana (Grey) | Client-crafted at level 2 |
+| ✅ | Fang Arrowheads | 1 | Fang Arrowheads ×12 | Client-crafted at level 8 |
+| ✅ | Fine Sand | 1 | Fine Sand | Client-crafted at level 1 |
+| ✅ | Fine Sand | 1 | Fine Sand | Client-crafted at level 1 |
+| ✅ | Fine Sand | 1 | Fine Sand | Client-crafted at level 3 |
+| ✅ | Fine Sand | 1 | Fine Sand | Client-crafted at level 3 |
 | ✅ | Raw Sunstone | 1 | Raw Sunstone | Client-tested (Goldsmith 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
+| ✅ | Bat Fang Fish Hook | 2 | Bat Fang Fish Hook ×4 | Client-crafted at level 10 |
+| ✅ | Bone Harpoon Head | 2 | Bone Harpoon Head | Client-crafted at level 9 |
+| ✅ | Bone Scales | 2 | Bone Scales | Client-crafted at level 10 |
+| ✅ | Dated Copper Earrings | 2 | Dated Copper Earrings | Client-crafted at level 9 |
+| ✅ | Dated Copper Ring | 2 | Dated Copper Ring | Client-crafted at level 10 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 10 |
+| ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 10 |
 | ✅ | Electrum Nugget | 3 | Electrum Nugget ×8 | Client-tested (Goldsmith 31-40, recipe level 35): materials and crystals used, item received, exp granted. |
 | ✅ | Silver Axe Butt | 3 | Silver Axe Butt | Client-tested (Goldsmith 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
 | ✅ | Astral Eye | 4 | Astral Eye | Client-tested (Goldsmith 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
-| ⬜ | Bone Harpoon Butt | 1 | Bone Harpoon Butt |  |
-| ⬜ | Bone Hora | 1 | Bone Hora |  |
-| ⬜ | Bone Ring | 1 | Bone Ring |  |
-| ⬜ | Bone Staff | 1 | Bone Staff |  |
 | ⬜ | Brass Nails | 1 | Brass Nails ×32 |  |
 | ⬜ | Brass Nugget | 1 | Brass Nugget ×12 |  |
-| ⬜ | Copper Choker | 1 | Copper Choker |  |
-| ⬜ | Copper Earrings | 1 | Copper Earrings |  |
-| ⬜ | Copper Gorget | 1 | Copper Gorget |  |
-| ⬜ | Copper Ingot | 1 | Copper Ingot |  |
-| ⬜ | Copper Ingot | 1 | Copper Ingot ×3 |  |
-| ⬜ | Copper Nails | 1 | Copper Nails ×32 |  |
-| ⬜ | Copper Needle | 1 | Copper Needle |  |
-| ⬜ | Copper Nugget | 1 | Copper Nugget ×12 |  |
-| ⬜ | Copper Nugget | 1 | Copper Nugget ×12 |  |
-| ⬜ | Copper Ring | 1 | Copper Ring |  |
-| ⬜ | Copper Rings | 1 | Copper Rings |  |
-| ⬜ | Copper Rings | 1 | Copper Rings ×3 |  |
-| ⬜ | Copper Scepter | 1 | Copper Scepter |  |
-| ⬜ | Copper Wristlets | 1 | Copper Wristlets |  |
-| ⬜ | Dated Bone Hora | 1 | Dated Bone Hora |  |
-| ⬜ | Dated Bone Hora | 1 | Dated Bone Hora |  |
-| ⬜ | Dated Bone Ring | 1 | Dated Bone Ring |  |
-| ⬜ | Dated Bone Staff | 1 | Dated Bone Staff |  |
-| ⬜ | Dated Copper Choker | 1 | Dated Copper Choker |  |
 | ⬜ | Dated Copper Circlet (Danburite) | 1 | Dated Copper Circlet (Danburite) |  |
 | ⬜ | Dated Copper Circlet (Fluorite) | 1 | Dated Copper Circlet (Fluorite) |  |
 | ⬜ | Dated Copper Circlet (Lapis Lazuli) | 1 | Dated Copper Circlet (Lapis Lazuli) |  |
 | ⬜ | Dated Copper Circlet (Malachite) | 1 | Dated Copper Circlet (Malachite) |  |
 | ⬜ | Dated Copper Circlet (Sphene) | 1 | Dated Copper Circlet (Sphene) |  |
 | ⬜ | Dated Copper Circlet (Sunstone) | 1 | Dated Copper Circlet (Sunstone) |  |
-| ⬜ | Dated Copper Scepter | 1 | Dated Copper Scepter |  |
-| ⬜ | Dated Copper Wristlets | 1 | Dated Copper Wristlets |  |
 | ⬜ | Dated Fang Earrings | 1 | Dated Fang Earrings |  |
-| ⬜ | Dated Hempen Bandana | 1 | Dated Hempen Bandana |  |
-| ⬜ | Dated Hempen Bandana (Beige) | 1 | Dated Hempen Bandana (Beige) |  |
-| ⬜ | Dated Hempen Bandana (Brown) | 1 | Dated Hempen Bandana (Brown) |  |
-| ⬜ | Dated Hempen Bandana (Grey) | 1 | Dated Hempen Bandana (Grey) |  |
-| ⬜ | Fang Arrowheads | 1 | Fang Arrowheads ×12 |  |
-| ⬜ | Fine Sand | 1 | Fine Sand |  |
-| ⬜ | Fine Sand | 1 | Fine Sand |  |
-| ⬜ | Fine Sand | 1 | Fine Sand |  |
-| ⬜ | Fine Sand | 1 | Fine Sand |  |
 | ⬜ | Mudstone Wheel | 1 | Mudstone Wheel |  |
 | ⬜ | Mudstone Whetstone | 1 | Mudstone Whetstone ×3 |  |
 | ⬜ | Nephrite | 1 | Nephrite |  |
@@ -64,12 +75,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Raw Lapis Lazuli | 1 | Raw Lapis Lazuli |  |
 | ⬜ | Raw Malachite | 1 | Raw Malachite |  |
 | ⬜ | Raw Sphene | 1 | Raw Sphene |  |
-| ⬜ | Bat Fang Fish Hook | 2 | Bat Fang Fish Hook ×4 |  |
 | ⬜ | Bat Fang Needle | 2 | Bat Fang Needle |  |
 | ⬜ | Bone Armillae | 2 | Bone Armillae |  |
 | ⬜ | Bone Fish Hook | 2 | Bone Fish Hook ×4 |  |
-| ⬜ | Bone Harpoon Head | 2 | Bone Harpoon Head |  |
-| ⬜ | Bone Scales | 2 | Bone Scales |  |
 | ⬜ | Brass Alembic | 2 | Brass Alembic |  |
 | ⬜ | Brass Breastpin | 2 | Brass Breastpin |  |
 | ⬜ | Brass Choker | 2 | Brass Choker |  |
@@ -111,8 +119,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Brass Circlet (Sphene) | 2 | Dated Brass Circlet (Sphene) |  |
 | ⬜ | Dated Brass Circlet (Sunstone) | 2 | Dated Brass Circlet (Sunstone) |  |
 | ⬜ | Dated Brass Wristlets | 2 | Dated Brass Wristlets |  |
-| ⬜ | Dated Copper Earrings | 2 | Dated Copper Earrings |  |
-| ⬜ | Dated Copper Ring | 2 | Dated Copper Ring |  |
 | ⬜ | Dated Decorated Bone Staff | 2 | Dated Decorated Bone Staff |  |
 | ⬜ | Dated Decorated Copper Scepter | 2 | Dated Decorated Copper Scepter |  |
 | ⬜ | Dated Hedgemole Needle | 2 | Dated Hedgemole Needle |  |
@@ -125,12 +131,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Fluorite | 2 | Fluorite |  |
 | ⬜ | Lapis Lazuli | 2 | Lapis Lazuli |  |
 | ⬜ | Malachite | 2 | Malachite |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
-| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
 | ⬜ | Ragstone Wheel | 2 | Ragstone Wheel |  |
 | ⬜ | Ram Horn Sword Grip | 2 | Ram Horn Sword Grip |  |
 | ⬜ | Silver Nugget | 2 | Silver Nugget ×12 |  |
