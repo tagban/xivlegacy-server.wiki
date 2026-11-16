@@ -1,0 +1,339 @@
+# Recipes: Alchemist
+
+As of **2026-11-16**. Back to [[Recipes|Status-Recipes]] · [[Status]].
+
+✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
+
+5 of 329 working.
+
+|  | Name | Level | Result | Notes |
+|---|---|---|---|---|
+| ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-tested (Alchemist 1-10, recipe level 1): materials and crystals used, item received, exp granted. |
+| ✅ | Ice Crystal | 2 | Ice Crystal | Client-tested (Alchemist 11-20, recipe level 20): materials and crystals used, item received, exp granted. |
+| ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-tested (Alchemist 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
+| ✅ | Growth Formula Delta | 4 | Growth Formula Delta | Client-tested (Alchemist 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Disabling Powder | 5 | Disabling Powder ×4 | Client-tested (Alchemist 31-40, recipe level 33): materials and crystals used, item received, exp granted. |
+| ⬜ | Animal Glue | 1 | Animal Glue ×2 |  |
+| ⬜ | Animal Glue | 1 | Animal Glue |  |
+| ⬜ | Animal Glue | 1 | Animal Glue |  |
+| ⬜ | Beeswax | 1 | Beeswax ×12 |  |
+| ⬜ | Blood Drops | 1 | Blood Drops ×4 |  |
+| ⬜ | Chalk | 1 | Chalk ×12 |  |
+| ⬜ | Copper Dust | 1 | Copper Dust ×12 |  |
+| ⬜ | Distilled Water | 1 | Distilled Water ×3 |  |
+| ⬜ | Earth Shard | 1 | Earth Shard ×12 |  |
+| ⬜ | Earth Shard | 1 | Earth Shard ×12 |  |
+| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
+| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
+| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
+| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
+| ⬜ | Fish Oil | 1 | Fish Oil |  |
+| ⬜ | Gelatin | 1 | Gelatin ×12 |  |
+| ⬜ | Growth Formula Alpha | 1 | Growth Formula Alpha |  |
+| ⬜ | Honey | 1 | Honey ×12 |  |
+| ⬜ | Ice Shard | 1 | Ice Shard ×12 |  |
+| ⬜ | Lead-grey Hemp Dye | 1 | Lead-grey Hemp Dye ×12 |  |
+| ⬜ | Lightning Shard | 1 | Lightning Shard ×6 |  |
+| ⬜ | Lightning Shard | 1 | Lightning Shard ×12 |  |
+| ⬜ | Lightning Shard | 1 | Lightning Shard ×12 |  |
+| ⬜ | Maple Syrup | 1 | Maple Syrup ×12 |  |
+| ⬜ | Mole-brown Hemp Dye | 1 | Mole-brown Hemp Dye ×12 |  |
+| ⬜ | Natron | 1 | Natron |  |
+| ⬜ | Natron | 1 | Natron ×3 |  |
+| ⬜ | Potion | 1 | Potion ×6 |  |
+| ⬜ | Quicksilver | 1 | Quicksilver ×2 |  |
+| ⬜ | Rubber Sole | 1 | Rubber Sole ×3 |  |
+| ⬜ | Rye Flour | 1 | Rye Flour ×12 |  |
+| ⬜ | Sand-beige Hemp Dye | 1 | Sand-beige Hemp Dye ×12 |  |
+| ⬜ | Slate-grey Sheep Leather Dye | 1 | Slate-grey Sheep Leather Dye ×12 |  |
+| ⬜ | Sunset Wheat Flour | 1 | Sunset Wheat Flour ×12 |  |
+| ⬜ | Table Salt | 1 | Table Salt ×12 |  |
+| ⬜ | Table Salt | 1 | Table Salt ×16 |  |
+| ⬜ | Taupe Sheep Leather Dye | 1 | Taupe Sheep Leather Dye ×12 |  |
+| ⬜ | Water Shard | 1 | Water Shard ×12 |  |
+| ⬜ | Water Shard | 1 | Water Shard ×12 |  |
+| ⬜ | Wind Shard | 1 | Wind Shard ×12 |  |
+| ⬜ | Wind Shard | 1 | Wind Shard ×12 |  |
+| ⬜ | Azure Lacquer | 2 | Azure Lacquer ×12 |  |
+| ⬜ | Beehive Chip | 2 | Beehive Chip ×12 |  |
+| ⬜ | Blinding Powder | 2 | Blinding Powder ×4 |  |
+| ⬜ | Brown Enamel | 2 | Brown Enamel ×12 |  |
+| ⬜ | Celeste-blue Cotton Dye | 2 | Celeste-blue Cotton Dye ×12 |  |
+| ⬜ | Cherry Confetti | 2 | Cherry Confetti ×16 |  |
+| ⬜ | Clear Glass Lens | 2 | Clear Glass Lens |  |
+| ⬜ | Clear Glass Lens | 2 | Clear Glass Lens ×3 |  |
+| ⬜ | Clove Oil | 2 | Clove Oil |  |
+| ⬜ | Cornmeal | 2 | Cornmeal ×12 |  |
+| ⬜ | Dated Blinding Dagger | 2 | Dated Blinding Dagger |  |
+| ⬜ | Dated Oiled Bronze Pickaxe | 2 | Dated Oiled Bronze Pickaxe |  |
+| ⬜ | Dated Silencing Dagger | 2 | Dated Silencing Dagger |  |
+| ⬜ | Dawn Drops | 2 | Dawn Drops ×4 |  |
+| ⬜ | Earth Crystal | 2 | Earth Crystal |  |
+| ⬜ | Earth Shard | 2 | Earth Shard ×16 |  |
+| ⬜ | Earth Shard | 2 | Earth Shard ×24 |  |
+| ⬜ | Earth Shard | 2 | Earth Shard ×32 |  |
+| ⬜ | Ether | 2 | Ether ×6 |  |
+| ⬜ | Eye Drops | 2 | Eye Drops ×4 |  |
+| ⬜ | Fire Crystal | 2 | Fire Crystal |  |
+| ⬜ | Fire Crystal | 2 | Fire Crystal |  |
+| ⬜ | Fire Crystal | 2 | Fire Crystal |  |
+| ⬜ | Fire Crystal | 2 | Fire Crystal |  |
+| ⬜ | Fire Shard | 2 | Fire Shard ×16 |  |
+| ⬜ | Fire Shard | 2 | Fire Shard ×24 |  |
+| ⬜ | Fire Shard | 2 | Fire Shard ×32 |  |
+| ⬜ | Fish Glue | 2 | Fish Glue |  |
+| ⬜ | Fish Oil | 2 | Fish Oil ×2 |  |
+| ⬜ | Green Enamel | 2 | Green Enamel ×12 |  |
+| ⬜ | Growth Formula Beta | 2 | Growth Formula Beta |  |
+| ⬜ | Ice Crystal | 2 | Ice Crystal |  |
+| ⬜ | Ice Shard | 2 | Ice Shard ×16 |  |
+| ⬜ | Ice Shard | 2 | Ice Shard ×24 |  |
+| ⬜ | Ice Shard | 2 | Ice Shard ×32 |  |
+| ⬜ | Illuminating Salts | 2 | Illuminating Salts ×4 |  |
+| ⬜ | Ironhide Unguent | 2 | Ironhide Unguent ×3 |  |
+| ⬜ | Jellyfish Humours | 2 | Jellyfish Humours ×12 |  |
+| ⬜ | Lanolin | 2 | Lanolin |  |
+| ⬜ | Lanolin | 2 | Lanolin |  |
+| ⬜ | Lanolin | 2 | Lanolin ×3 |  |
+| ⬜ | Lanolin | 2 | Lanolin ×3 |  |
+| ⬜ | Lightning Crystal | 2 | Lightning Crystal |  |
+| ⬜ | Lightning Shard | 2 | Lightning Shard ×16 |  |
+| ⬜ | Lightning Shard | 2 | Lightning Shard ×24 |  |
+| ⬜ | Lightning Shard | 2 | Lightning Shard ×32 |  |
+| ⬜ | Maize-yellow Cotton Dye | 2 | Maize-yellow Cotton Dye ×12 |  |
+| ⬜ | Mesa-red Cotton Dye | 2 | Mesa-red Cotton Dye ×12 |  |
+| ⬜ | Midnight-black Dodo Leather Dye | 2 | Midnight-black Dodo Leather Dye ×12 |  |
+| ⬜ | Olive Oil | 2 | Olive Oil ×12 |  |
+| ⬜ | Olive-green Cotton Dye | 2 | Olive-green Cotton Dye ×12 |  |
+| ⬜ | Peach Confetti | 2 | Peach Confetti ×16 |  |
+| ⬜ | Potion of Dexterity | 2 | Potion of Dexterity ×4 |  |
+| ⬜ | Potion of Intelligence | 2 | Potion of Intelligence ×4 |  |
+| ⬜ | Potion of Mind | 2 | Potion of Mind ×4 |  |
+| ⬜ | Potion of Piety | 2 | Potion of Piety ×4 |  |
+| ⬜ | Potion of Strength | 2 | Potion of Strength ×4 |  |
+| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
+| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
+| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
+| ⬜ | Rubber | 2 | Rubber |  |
+| ⬜ | Rubber | 2 | Rubber ×3 |  |
+| ⬜ | Rubber Band | 2 | Rubber Band ×3 |  |
+| ⬜ | Silencing Powder | 2 | Silencing Powder ×4 |  |
+| ⬜ | Speaking Salts | 2 | Speaking Salts ×4 |  |
+| ⬜ | Vert Lacquer | 2 | Vert Lacquer ×12 |  |
+| ⬜ | Water Crystal | 2 | Water Crystal |  |
+| ⬜ | Water Shard | 2 | Water Shard ×16 |  |
+| ⬜ | Water Shard | 2 | Water Shard ×24 |  |
+| ⬜ | Water Shard | 2 | Water Shard ×32 |  |
+| ⬜ | Wind Crystal | 2 | Wind Crystal |  |
+| ⬜ | Wind Crystal | 2 | Wind Crystal |  |
+| ⬜ | Wind Shard | 2 | Wind Shard ×16 |  |
+| ⬜ | Wind Shard | 2 | Wind Shard ×24 |  |
+| ⬜ | Wind Shard | 2 | Wind Shard ×32 |  |
+| ⬜ | Black Glass Lens | 3 | Black Glass Lens |  |
+| ⬜ | Black Urushi | 3 | Black Urushi ×12 |  |
+| ⬜ | Blue Enamel | 3 | Blue Enamel ×12 |  |
+| ⬜ | Crab Oil | 3 | Crab Oil |  |
+| ⬜ | Crab Oil | 3 | Crab Oil |  |
+| ⬜ | Crab Oil | 3 | Crab Oil |  |
+| ⬜ | Crab Oil | 3 | Crab Oil ×3 |  |
+| ⬜ | Dated Fish Saw | 3 | Dated Fish Saw |  |
+| ⬜ | Dated Oiled Bronze Hatchet | 3 | Dated Oiled Bronze Hatchet |  |
+| ⬜ | Dated Paralyzing Dagger | 3 | Dated Paralyzing Dagger |  |
+| ⬜ | Dated Sleeping Dagger | 3 | Dated Sleeping Dagger |  |
+| ⬜ | Desert-yellow Buffalo Leather Dye | 3 | Desert-yellow Buffalo Leather Dye ×12 |  |
+| ⬜ | Earth Crystal | 3 | Earth Crystal ×2 |  |
+| ⬜ | Earth Crystal | 3 | Earth Crystal ×2 |  |
+| ⬜ | Earth Potion | 3 | Earth Potion ×3 |  |
+| ⬜ | Fire Crystal | 3 | Fire Crystal ×2 |  |
+| ⬜ | Fire Potion | 3 | Fire Potion ×3 |  |
+| ⬜ | Flame Receptacle | 3 | Flame Receptacle |  |
+| ⬜ | Hi-potion | 3 | Hi-potion ×4 |  |
+| ⬜ | Hi-potion of Intelligence | 3 | Hi-potion of Intelligence ×3 |  |
+| ⬜ | Hi-potion of Mind | 3 | Hi-potion of Mind ×3 |  |
+| ⬜ | Hi-potion of Piety | 3 | Hi-potion of Piety ×3 |  |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
+| ⬜ | Ice Crystal | 3 | Ice Crystal ×2 |  |
+| ⬜ | Ice Potion | 3 | Ice Potion ×3 |  |
+| ⬜ | Ironhide Powder | 3 | Ironhide Powder ×4 |  |
+| ⬜ | Ironwill Unguent | 3 | Ironwill Unguent ×3 |  |
+| ⬜ | Lavender Oil | 3 | Lavender Oil ×12 |  |
+| ⬜ | Lightning Crystal | 3 | Lightning Crystal ×2 |  |
+| ⬜ | Lightning Crystal | 3 | Lightning Crystal ×2 |  |
+| ⬜ | Lightning Potion | 3 | Lightning Potion ×3 |  |
+| ⬜ | Maddening Dagger | 3 | Maddening Dagger |  |
+| ⬜ | Moss-green Buffalo Leather Dye | 3 | Moss-green Buffalo Leather Dye ×12 |  |
+| ⬜ | Orchard-brown Canvas Dye | 3 | Orchard-brown Canvas Dye ×12 |  |
+| ⬜ | Oxblood-red Buffalo Leather Dye | 3 | Oxblood-red Buffalo Leather Dye ×12 |  |
+| ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
+| ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
+| ⬜ | Purple Enamel | 3 | Purple Enamel ×12 |  |
+| ⬜ | Red Ochre Buffalo Leather Dye | 3 | Red Ochre Buffalo Leather Dye ×12 |  |
+| ⬜ | Reviving Salts | 3 | Reviving Salts ×4 |  |
+| ⬜ | Rose-pink Canvas Dye | 3 | Rose-pink Canvas Dye ×12 |  |
+| ⬜ | Russet-brown Buffalo Leather Dye | 3 | Russet-brown Buffalo Leather Dye ×12 |  |
+| ⬜ | Sleeping Powder | 3 | Sleeping Powder ×4 |  |
+| ⬜ | Soot-black Buffalo Leather Dye | 3 | Soot-black Buffalo Leather Dye ×12 |  |
+| ⬜ | Stimulating Salts | 3 | Stimulating Salts ×4 |  |
+| ⬜ | Sunset-auburn Canvas Dye | 3 | Sunset-auburn Canvas Dye ×12 |  |
+| ⬜ | Water Crystal | 3 | Water Crystal ×2 |  |
+| ⬜ | Water Potion | 3 | Water Potion ×3 |  |
+| ⬜ | Wind Crystal | 3 | Wind Crystal |  |
+| ⬜ | Wind Crystal | 3 | Wind Crystal ×2 |  |
+| ⬜ | Wind Crystal | 3 | Wind Crystal ×2 |  |
+| ⬜ | Wind Potion | 3 | Wind Potion ×3 |  |
+| ⬜ | Woad-blue Canvas Dye | 3 | Woad-blue Canvas Dye ×12 |  |
+| ⬜ | Black Glass Lens | 4 | Black Glass Lens ×4 |  |
+| ⬜ | Blinding Potion | 4 | Blinding Potion ×3 |  |
+| ⬜ | Carbon Fiber | 4 | Carbon Fiber ×3 |  |
+| ⬜ | Cream-yellow Velveteen Dye | 4 | Cream-yellow Velveteen Dye ×12 |  |
+| ⬜ | Dark Brown Toad Leather Dye | 4 | Dark Brown Toad Leather Dye ×12 |  |
+| ⬜ | Dated Maddening Dagger | 4 | Dated Maddening Dagger |  |
+| ⬜ | Dated Poison Dagger | 4 | Dated Poison Dagger |  |
+| ⬜ | Deepsea-blue Linen Dye | 4 | Deepsea-blue Linen Dye ×12 |  |
+| ⬜ | Earth Crystal | 4 | Earth Crystal ×3 |  |
+| ⬜ | Earth Ether | 4 | Earth Ether ×3 |  |
+| ⬜ | Fire Crystal | 4 | Fire Crystal ×3 |  |
+| ⬜ | Fire Crystal | 4 | Fire Crystal ×3 |  |
+| ⬜ | Fire Crystal | 4 | Fire Crystal ×3 |  |
+| ⬜ | Fire Crystal | 4 | Fire Crystal ×3 |  |
+| ⬜ | Fire Crystal | 4 | Fire Crystal ×3 |  |
+| ⬜ | Fire Ether | 4 | Fire Ether ×3 |  |
+| ⬜ | Fish Glue | 4 | Fish Glue ×3 |  |
+| ⬜ | Fish Oil | 4 | Fish Oil ×4 |  |
+| ⬜ | Fish Oil | 4 | Fish Oil ×4 |  |
+| ⬜ | Floral Pink Linen Dye | 4 | Floral Pink Linen Dye ×12 |  |
+| ⬜ | Green Glass Lens | 4 | Green Glass Lens ×4 |  |
+| ⬜ | Growth Formula Beta | 4 | Growth Formula Beta ×2 |  |
+| ⬜ | Growth Formula Gamma | 4 | Growth Formula Gamma |  |
+| ⬜ | Gules Lacquer | 4 | Gules Lacquer ×12 |  |
+| ⬜ | Hi-ether | 4 | Hi-ether ×4 |  |
+| ⬜ | Hi-potion of Dexterity | 4 | Hi-potion of Dexterity ×3 |  |
+| ⬜ | Hi-potion of Strength | 4 | Hi-potion of Strength ×3 |  |
+| ⬜ | Horn Glue | 4 | Horn Glue |  |
+| ⬜ | Hunter Green Velveteen Dye | 4 | Hunter Green Velveteen Dye ×12 |  |
+| ⬜ | Ice Crystal | 4 | Ice Crystal ×3 |  |
+| ⬜ | Ice Crystal | 4 | Ice Crystal ×3 |  |
+| ⬜ | Ice Crystal | 4 | Ice Crystal ×3 |  |
+| ⬜ | Ice Ether | 4 | Ice Ether ×3 |  |
+| ⬜ | Indigo Enamel | 4 | Indigo Enamel ×12 |  |
+| ⬜ | Ironwill Powder | 4 | Ironwill Powder ×4 |  |
+| ⬜ | Lightning Crystal | 4 | Lightning Crystal ×3 |  |
+| ⬜ | Lightning Crystal | 4 | Lightning Crystal ×3 |  |
+| ⬜ | Lightning Crystal | 4 | Lightning Crystal ×3 |  |
+| ⬜ | Lightning Ether | 4 | Lightning Ether ×3 |  |
+| ⬜ | Linseed Oil | 4 | Linseed Oil |  |
+| ⬜ | Lung Drops | 4 | Lung Drops ×2 |  |
+| ⬜ | Maddening Potion | 4 | Maddening Potion ×3 |  |
+| ⬜ | Maddening Powder | 4 | Maddening Powder ×4 |  |
+| ⬜ | Marsh-green Nakki Leather Dye | 4 | Marsh-green Nakki Leather Dye ×12 |  |
+| ⬜ | Nerve Drops | 4 | Nerve Drops ×3 |  |
+| ⬜ | Poison Powder | 4 | Poison Powder ×4 |  |
+| ⬜ | Poisoning Potion | 4 | Poisoning Potion ×4 |  |
+| ⬜ | Purpure Lacquer | 4 | Purpure Lacquer ×12 |  |
+| ⬜ | Raven-black Velveteen Dye | 4 | Raven-black Velveteen Dye ×12 |  |
+| ⬜ | Red Enamel | 4 | Red Enamel ×12 |  |
+| ⬜ | Red Glass Lens | 4 | Red Glass Lens ×4 |  |
+| ⬜ | Sable Lacquer | 4 | Sable Lacquer ×12 |  |
+| ⬜ | Saffron-yellow Linen Dye | 4 | Saffron-yellow Linen Dye ×12 |  |
+| ⬜ | Shale-brown Linen Dye | 4 | Shale-brown Linen Dye ×12 |  |
+| ⬜ | Silencing Potion | 4 | Silencing Potion ×3 |  |
+| ⬜ | Soothing Salts | 4 | Soothing Salts ×4 |  |
+| ⬜ | Thickening Salts | 4 | Thickening Salts ×4 |  |
+| ⬜ | Throat Drops | 4 | Throat Drops ×3 |  |
+| ⬜ | Void Glue | 4 | Void Glue ×12 |  |
+| ⬜ | Void Glue | 4 | Void Glue ×12 |  |
+| ⬜ | Water Crystal | 4 | Water Crystal ×3 |  |
+| ⬜ | Water Ether | 4 | Water Ether ×3 |  |
+| ⬜ | Wind Crystal | 4 | Wind Crystal ×3 |  |
+| ⬜ | Wind Crystal | 4 | Wind Crystal ×3 |  |
+| ⬜ | Wind Ether | 4 | Wind Ether ×3 |  |
+| ⬜ | Wine-red Velveteen Dye | 4 | Wine-red Velveteen Dye ×12 |  |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
+| ⬜ | Yellow Glass Lens | 4 | Yellow Glass Lens ×4 |  |
+| ⬜ | Argent Lacquer | 5 | Argent Lacquer ×12 |  |
+| ⬜ | Breathing Salts | 5 | Breathing Salts ×4 |  |
+| ⬜ | Dated Bee Spatha | 5 | Dated Bee Spatha |  |
+| ⬜ | Dated Disabling Baghnakhs | 5 | Dated Disabling Baghnakhs |  |
+| ⬜ | Dated Smothering Baghnakhs | 5 | Dated Smothering Baghnakhs |  |
+| ⬜ | Disabling Potion | 5 | Disabling Potion |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×16 |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×24 |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 |  |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×16 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×24 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 |  |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 |  |
+| ⬜ | Fish Glue | 5 | Fish Glue ×4 |  |
+| ⬜ | Gold Enamel | 5 | Gold Enamel ×12 |  |
+| ⬜ | Growth Formula Delta | 5 | Growth Formula Delta |  |
+| ⬜ | Heart Drops | 5 | Heart Drops ×2 |  |
+| ⬜ | Horn Glue | 5 | Horn Glue ×2 |  |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×6 |  |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×16 |  |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×24 |  |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 |  |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 |  |
+| ⬜ | Light Beige Boar Leather Dye | 5 | Light Beige Boar Leather Dye ×12 |  |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×6 |  |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×16 |  |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×24 |  |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 |  |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 |  |
+| ⬜ | Loam-brown Boar Leather Dye | 5 | Loam-brown Boar Leather Dye ×12 |  |
+| ⬜ | Lunar Curtain | 5 | Lunar Curtain |  |
+| ⬜ | Lunar Curtain | 5 | Lunar Curtain ×4 |  |
+| ⬜ | Mega-ether | 5 | Mega-ether ×2 |  |
+| ⬜ | Mega-potion | 5 | Mega-potion ×2 |  |
+| ⬜ | Mega-potion of Dexterity | 5 | Mega-potion of Dexterity ×2 |  |
+| ⬜ | Mega-potion of Intelligence | 5 | Mega-potion of Intelligence ×2 |  |
+| ⬜ | Mega-potion of Mind | 5 | Mega-potion of Mind ×2 |  |
+| ⬜ | Mega-potion of Piety | 5 | Mega-potion of Piety ×2 |  |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
+| ⬜ | Militia Poultice | 5 | Militia Poultice |  |
+| ⬜ | Or Lacquer | 5 | Or Lacquer ×12 |  |
+| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 |  |
+| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 |  |
+| ⬜ | Reanimating Salts | 5 | Reanimating Salts ×4 |  |
+| ⬜ | Rust-red Boar Leather Dye | 5 | Rust-red Boar Leather Dye ×12 |  |
+| ⬜ | Scale Glue | 5 | Scale Glue ×12 |  |
+| ⬜ | Scale Glue | 5 | Scale Glue ×12 |  |
+| ⬜ | Shark Oil | 5 | Shark Oil |  |
+| ⬜ | Shark Oil | 5 | Shark Oil |  |
+| ⬜ | Sleeping Potion | 5 | Sleeping Potion ×2 |  |
+| ⬜ | Smothering Potion | 5 | Smothering Potion ×2 |  |
+| ⬜ | Smothering Powder | 5 | Smothering Powder ×4 |  |
+| ⬜ | Spine Drops | 5 | Spine Drops ×2 |  |
+| ⬜ | Storm-blue Boar Leather Dye | 5 | Storm-blue Boar Leather Dye ×12 |  |
+| ⬜ | Water Crystal | 5 | Water Crystal ×6 |  |
+| ⬜ | Water Crystal | 5 | Water Crystal ×16 |  |
+| ⬜ | Water Crystal | 5 | Water Crystal ×24 |  |
+| ⬜ | Water Crystal | 5 | Water Crystal ×32 |  |
+| ⬜ | Water Crystal | 5 | Water Crystal ×32 |  |
+| ⬜ | White Enamel | 5 | White Enamel ×12 |  |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×6 |  |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×16 |  |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×24 |  |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 |  |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 |  |
+| ⬜ | Alkalurops | 6 | Alkalurops |  |
+| ⬜ | Blessed Rations | 6 | Blessed Rations |  |
+| ⬜ | Elixir | 6 | Elixir |  |
+| ⬜ | Fortified Rations | 6 | Fortified Rations |  |
+| ⬜ | Giant's Drink | 6 | Giant's Drink ×2 |  |
+| ⬜ | Gold Needle | 6 | Gold Needle ×2 |  |
+| ⬜ | Growth Formula Delta Concentrate | 6 | Growth Formula Delta Concentrate |  |
+| ⬜ | Mega-potion of Strength | 6 | Mega-potion of Strength ×2 |  |
+| ⬜ | Musked Rations | 6 | Musked Rations |  |
+| ⬜ | Spiked Rations | 6 | Spiked Rations |  |
+| ⬜ | Suspended Trillium Flower | 6 | Suspended Trillium Flower |  |

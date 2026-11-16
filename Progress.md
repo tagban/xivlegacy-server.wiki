@@ -3,6 +3,8 @@
 What works, what's being worked on and what comes next, as of **2026-11-03**. The origin tags
 are explained on the [[Timeline]].
 
+For the current row-by-row state of quests, leves, dungeons, recipes and the rest, see [[Status]] (updated with the status tracker).
+
 ## Done
 
 ### Server

@@ -1,0 +1,541 @@
+# Recipes: Goldsmith
+
+As of **2026-11-16**. Back to [[Recipes|Status-Recipes]] · [[Status]].
+
+✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
+
+5 of 531 working.
+
+|  | Name | Level | Result | Notes |
+|---|---|---|---|---|
+| ✅ | Copper Fish Hook | 1 | Copper Fish Hook ×4 | Client-tested (Goldsmith 1-10, recipe level 5): materials and crystals used, item received, exp granted. |
+| ✅ | Raw Sunstone | 1 | Raw Sunstone | Client-tested (Goldsmith 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
+| ✅ | Electrum Nugget | 3 | Electrum Nugget ×8 | Client-tested (Goldsmith 31-40, recipe level 35): materials and crystals used, item received, exp granted. |
+| ✅ | Silver Axe Butt | 3 | Silver Axe Butt | Client-tested (Goldsmith 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
+| ✅ | Astral Eye | 4 | Astral Eye | Client-tested (Goldsmith 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ⬜ | Bone Harpoon Butt | 1 | Bone Harpoon Butt |  |
+| ⬜ | Bone Hora | 1 | Bone Hora |  |
+| ⬜ | Bone Ring | 1 | Bone Ring |  |
+| ⬜ | Bone Staff | 1 | Bone Staff |  |
+| ⬜ | Brass Nails | 1 | Brass Nails ×32 |  |
+| ⬜ | Brass Nugget | 1 | Brass Nugget ×12 |  |
+| ⬜ | Copper Choker | 1 | Copper Choker |  |
+| ⬜ | Copper Earrings | 1 | Copper Earrings |  |
+| ⬜ | Copper Gorget | 1 | Copper Gorget |  |
+| ⬜ | Copper Ingot | 1 | Copper Ingot |  |
+| ⬜ | Copper Ingot | 1 | Copper Ingot ×3 |  |
+| ⬜ | Copper Nails | 1 | Copper Nails ×32 |  |
+| ⬜ | Copper Needle | 1 | Copper Needle |  |
+| ⬜ | Copper Nugget | 1 | Copper Nugget ×12 |  |
+| ⬜ | Copper Nugget | 1 | Copper Nugget ×12 |  |
+| ⬜ | Copper Ring | 1 | Copper Ring |  |
+| ⬜ | Copper Rings | 1 | Copper Rings |  |
+| ⬜ | Copper Rings | 1 | Copper Rings ×3 |  |
+| ⬜ | Copper Scepter | 1 | Copper Scepter |  |
+| ⬜ | Copper Wristlets | 1 | Copper Wristlets |  |
+| ⬜ | Dated Bone Hora | 1 | Dated Bone Hora |  |
+| ⬜ | Dated Bone Hora | 1 | Dated Bone Hora |  |
+| ⬜ | Dated Bone Ring | 1 | Dated Bone Ring |  |
+| ⬜ | Dated Bone Staff | 1 | Dated Bone Staff |  |
+| ⬜ | Dated Copper Choker | 1 | Dated Copper Choker |  |
+| ⬜ | Dated Copper Circlet (Danburite) | 1 | Dated Copper Circlet (Danburite) |  |
+| ⬜ | Dated Copper Circlet (Fluorite) | 1 | Dated Copper Circlet (Fluorite) |  |
+| ⬜ | Dated Copper Circlet (Lapis Lazuli) | 1 | Dated Copper Circlet (Lapis Lazuli) |  |
+| ⬜ | Dated Copper Circlet (Malachite) | 1 | Dated Copper Circlet (Malachite) |  |
+| ⬜ | Dated Copper Circlet (Sphene) | 1 | Dated Copper Circlet (Sphene) |  |
+| ⬜ | Dated Copper Circlet (Sunstone) | 1 | Dated Copper Circlet (Sunstone) |  |
+| ⬜ | Dated Copper Scepter | 1 | Dated Copper Scepter |  |
+| ⬜ | Dated Copper Wristlets | 1 | Dated Copper Wristlets |  |
+| ⬜ | Dated Fang Earrings | 1 | Dated Fang Earrings |  |
+| ⬜ | Dated Hempen Bandana | 1 | Dated Hempen Bandana |  |
+| ⬜ | Dated Hempen Bandana (Beige) | 1 | Dated Hempen Bandana (Beige) |  |
+| ⬜ | Dated Hempen Bandana (Brown) | 1 | Dated Hempen Bandana (Brown) |  |
+| ⬜ | Dated Hempen Bandana (Grey) | 1 | Dated Hempen Bandana (Grey) |  |
+| ⬜ | Fang Arrowheads | 1 | Fang Arrowheads ×12 |  |
+| ⬜ | Fine Sand | 1 | Fine Sand |  |
+| ⬜ | Fine Sand | 1 | Fine Sand |  |
+| ⬜ | Fine Sand | 1 | Fine Sand |  |
+| ⬜ | Fine Sand | 1 | Fine Sand |  |
+| ⬜ | Mudstone Wheel | 1 | Mudstone Wheel |  |
+| ⬜ | Mudstone Whetstone | 1 | Mudstone Whetstone ×3 |  |
+| ⬜ | Nephrite | 1 | Nephrite |  |
+| ⬜ | Raw Danburite | 1 | Raw Danburite |  |
+| ⬜ | Raw Fluorite | 1 | Raw Fluorite |  |
+| ⬜ | Raw Lapis Lazuli | 1 | Raw Lapis Lazuli |  |
+| ⬜ | Raw Malachite | 1 | Raw Malachite |  |
+| ⬜ | Raw Sphene | 1 | Raw Sphene |  |
+| ⬜ | Bat Fang Fish Hook | 2 | Bat Fang Fish Hook ×4 |  |
+| ⬜ | Bat Fang Needle | 2 | Bat Fang Needle |  |
+| ⬜ | Bone Armillae | 2 | Bone Armillae |  |
+| ⬜ | Bone Fish Hook | 2 | Bone Fish Hook ×4 |  |
+| ⬜ | Bone Harpoon Head | 2 | Bone Harpoon Head |  |
+| ⬜ | Bone Scales | 2 | Bone Scales |  |
+| ⬜ | Brass Alembic | 2 | Brass Alembic |  |
+| ⬜ | Brass Breastpin | 2 | Brass Breastpin |  |
+| ⬜ | Brass Choker | 2 | Brass Choker |  |
+| ⬜ | Brass Circlet (Danburite) | 2 | Brass Circlet (Danburite) |  |
+| ⬜ | Brass Circlet (Fluorite) | 2 | Brass Circlet (Fluorite) |  |
+| ⬜ | Brass Circlet (Lapis Lazuli) | 2 | Brass Circlet (Lapis Lazuli) |  |
+| ⬜ | Brass Circlet (Malachite) | 2 | Brass Circlet (Malachite) |  |
+| ⬜ | Brass Circlet (Sphene) | 2 | Brass Circlet (Sphene) |  |
+| ⬜ | Brass Circlet (Sunstone) | 2 | Brass Circlet (Sunstone) |  |
+| ⬜ | Brass Crossguard | 2 | Brass Crossguard |  |
+| ⬜ | Brass Dagger | 2 | Brass Dagger |  |
+| ⬜ | Brass Dagger Blade | 2 | Brass Dagger Blade |  |
+| ⬜ | Brass Earrings | 2 | Brass Earrings |  |
+| ⬜ | Brass Francisca Head | 2 | Brass Francisca Head ×3 |  |
+| ⬜ | Brass Gladius | 2 | Brass Gladius |  |
+| ⬜ | Brass Gorget | 2 | Brass Gorget |  |
+| ⬜ | Brass Hatchet Head | 2 | Brass Hatchet Head |  |
+| ⬜ | Brass Head Knife | 2 | Brass Head Knife |  |
+| ⬜ | Brass Himantes Grips | 2 | Brass Himantes Grips |  |
+| ⬜ | Brass Ingot | 2 | Brass Ingot |  |
+| ⬜ | Brass Ingot | 2 | Brass Ingot ×3 |  |
+| ⬜ | Brass Knuckles | 2 | Brass Knuckles |  |
+| ⬜ | Brass Pommel | 2 | Brass Pommel |  |
+| ⬜ | Brass Reel | 2 | Brass Reel |  |
+| ⬜ | Brass Ring | 2 | Brass Ring |  |
+| ⬜ | Brass Rings | 2 | Brass Rings |  |
+| ⬜ | Brass Rings | 2 | Brass Rings ×3 |  |
+| ⬜ | Brass Wristlets | 2 | Brass Wristlets |  |
+| ⬜ | Brimstone | 2 | Brimstone |  |
+| ⬜ | Bronze Ornamental Hammer | 2 | Bronze Ornamental Hammer |  |
+| ⬜ | Chocobotail Saw | 2 | Chocobotail Saw |  |
+| ⬜ | Danburite | 2 | Danburite |  |
+| ⬜ | Dated Bone Armillae | 2 | Dated Bone Armillae |  |
+| ⬜ | Dated Brass Choker | 2 | Dated Brass Choker |  |
+| ⬜ | Dated Brass Circlet (Danburite) | 2 | Dated Brass Circlet (Danburite) |  |
+| ⬜ | Dated Brass Circlet (Fluorite) | 2 | Dated Brass Circlet (Fluorite) |  |
+| ⬜ | Dated Brass Circlet (Lapis Lazuli) | 2 | Dated Brass Circlet (Lapis Lazuli) |  |
+| ⬜ | Dated Brass Circlet (Malachite) | 2 | Dated Brass Circlet (Malachite) |  |
+| ⬜ | Dated Brass Circlet (Sphene) | 2 | Dated Brass Circlet (Sphene) |  |
+| ⬜ | Dated Brass Circlet (Sunstone) | 2 | Dated Brass Circlet (Sunstone) |  |
+| ⬜ | Dated Brass Wristlets | 2 | Dated Brass Wristlets |  |
+| ⬜ | Dated Copper Earrings | 2 | Dated Copper Earrings |  |
+| ⬜ | Dated Copper Ring | 2 | Dated Copper Ring |  |
+| ⬜ | Dated Decorated Bone Staff | 2 | Dated Decorated Bone Staff |  |
+| ⬜ | Dated Decorated Copper Scepter | 2 | Dated Decorated Copper Scepter |  |
+| ⬜ | Dated Hedgemole Needle | 2 | Dated Hedgemole Needle |  |
+| ⬜ | Dated Storm Axe | 2 | Dated Storm Axe |  |
+| ⬜ | Decorated Bone Staff | 2 | Decorated Bone Staff |  |
+| ⬜ | Decorated Copper Scepter | 2 | Decorated Copper Scepter |  |
+| ⬜ | Fang Earrings | 2 | Fang Earrings |  |
+| ⬜ | Fang Necklace | 2 | Fang Necklace |  |
+| ⬜ | Flint Arrowheads | 2 | Flint Arrowheads ×12 |  |
+| ⬜ | Fluorite | 2 | Fluorite |  |
+| ⬜ | Lapis Lazuli | 2 | Lapis Lazuli |  |
+| ⬜ | Malachite | 2 | Malachite |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Marbled Eye | 2 | Marbled Eye |  |
+| ⬜ | Ragstone Wheel | 2 | Ragstone Wheel |  |
+| ⬜ | Ram Horn Sword Grip | 2 | Ram Horn Sword Grip |  |
+| ⬜ | Silver Nugget | 2 | Silver Nugget ×12 |  |
+| ⬜ | Silver Nugget | 2 | Silver Nugget ×12 |  |
+| ⬜ | Silver Usagi Kabuto | 2 | Silver Usagi Kabuto |  |
+| ⬜ | Sphene | 2 | Sphene |  |
+| ⬜ | Sunstone | 2 | Sunstone |  |
+| ⬜ | Tiny Crown | 2 | Tiny Crown |  |
+| ⬜ | Amethyst | 3 | Amethyst |  |
+| ⬜ | Aquamarine | 3 | Aquamarine |  |
+| ⬜ | Brass Dish | 3 | Brass Dish |  |
+| ⬜ | Brass Francisca | 3 | Brass Francisca ×24 |  |
+| ⬜ | Brass Hatchet | 3 | Brass Hatchet |  |
+| ⬜ | Brass Needle | 3 | Brass Needle |  |
+| ⬜ | Danburite Bracelets | 3 | Danburite Bracelets |  |
+| ⬜ | Danburite Choker | 3 | Danburite Choker |  |
+| ⬜ | Dated Brass Cudgel | 3 | Dated Brass Cudgel |  |
+| ⬜ | Dated Brass Dagger | 3 | Dated Brass Dagger |  |
+| ⬜ | Dated Brass Earrings | 3 | Dated Brass Earrings |  |
+| ⬜ | Dated Brass Magnifiers (Red) | 3 | Dated Brass Magnifiers (Red) |  |
+| ⬜ | Dated Brass Ring | 3 | Dated Brass Ring |  |
+| ⬜ | Dated Brass Spear | 3 | Dated Brass Spear |  |
+| ⬜ | Dated Bronze Goggles | 3 | Dated Bronze Goggles |  |
+| ⬜ | Dated Bronze Goggles (Black) | 3 | Dated Bronze Goggles (Black) |  |
+| ⬜ | Dated Bronze Goggles (Yellow) | 3 | Dated Bronze Goggles (Yellow) |  |
+| ⬜ | Dated Copper Spectacles | 3 | Dated Copper Spectacles |  |
+| ⬜ | Dated Cotton Bandana | 3 | Dated Cotton Bandana |  |
+| ⬜ | Dated Cotton Bandana (Blue) | 3 | Dated Cotton Bandana (Blue) |  |
+| ⬜ | Dated Cotton Bandana (Green) | 3 | Dated Cotton Bandana (Green) |  |
+| ⬜ | Dated Cotton Bandana (Red) | 3 | Dated Cotton Bandana (Red) |  |
+| ⬜ | Dated Cotton Bandana (Yellow) | 3 | Dated Cotton Bandana (Yellow) |  |
+| ⬜ | Dated Danburite Choker | 3 | Dated Danburite Choker |  |
+| ⬜ | Dated Darksilver Wristlets | 3 | Dated Darksilver Wristlets |  |
+| ⬜ | Dated Fluorite Choker | 3 | Dated Fluorite Choker |  |
+| ⬜ | Dated Horn Staff | 3 | Dated Horn Staff |  |
+| ⬜ | Dated Ice Brand | 3 | Dated Ice Brand |  |
+| ⬜ | Dated Lapis Lazuli Choker | 3 | Dated Lapis Lazuli Choker |  |
+| ⬜ | Dated Malachite Choker | 3 | Dated Malachite Choker |  |
+| ⬜ | Dated Plumed Pine Crook | 3 | Dated Plumed Pine Crook |  |
+| ⬜ | Dated Silver Choker | 3 | Dated Silver Choker |  |
+| ⬜ | Dated Silver Circlet (Amethyst) | 3 | Dated Silver Circlet (Amethyst) |  |
+| ⬜ | Dated Silver Circlet (Aquamarine) | 3 | Dated Silver Circlet (Aquamarine) |  |
+| ⬜ | Dated Silver Circlet (Garnet) | 3 | Dated Silver Circlet (Garnet) |  |
+| ⬜ | Dated Silver Circlet (Goshenite) | 3 | Dated Silver Circlet (Goshenite) |  |
+| ⬜ | Dated Silver Circlet (Heliodor) | 3 | Dated Silver Circlet (Heliodor) |  |
+| ⬜ | Dated Silver Circlet (Peridot) | 3 | Dated Silver Circlet (Peridot) |  |
+| ⬜ | Dated Silver Scepter | 3 | Dated Silver Scepter |  |
+| ⬜ | Dated Silver Wristlets | 3 | Dated Silver Wristlets |  |
+| ⬜ | Dated Sphene Choker | 3 | Dated Sphene Choker |  |
+| ⬜ | Dated Sunstone Choker | 3 | Dated Sunstone Choker |  |
+| ⬜ | Dated Tortoiseshell Hora | 3 | Dated Tortoiseshell Hora |  |
+| ⬜ | Dated Weathered Spectacles (Black) | 3 | Dated Weathered Spectacles (Black) |  |
+| ⬜ | Dated Weathered Spectacles (Green) | 3 | Dated Weathered Spectacles (Green) |  |
+| ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
+| ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
+| ⬜ | Fang Harpoon Head | 3 | Fang Harpoon Head |  |
+| ⬜ | Fluorite Bracelets | 3 | Fluorite Bracelets |  |
+| ⬜ | Fluorite Choker | 3 | Fluorite Choker |  |
+| ⬜ | Garnet | 3 | Garnet |  |
+| ⬜ | Goshenite | 3 | Goshenite |  |
+| ⬜ | Heliodor | 3 | Heliodor |  |
+| ⬜ | Horn Earrings | 3 | Horn Earrings |  |
+| ⬜ | Horn Necklace | 3 | Horn Necklace |  |
+| ⬜ | Horn Ring | 3 | Horn Ring |  |
+| ⬜ | Horn Sword Grip | 3 | Horn Sword Grip |  |
+| ⬜ | Ice Brand | 3 | Ice Brand |  |
+| ⬜ | Inferno Axe | 3 | Inferno Axe |  |
+| ⬜ | Iron Ornamental Hammer | 3 | Iron Ornamental Hammer |  |
+| ⬜ | Jackal Fang Fish Hook | 3 | Jackal Fang Fish Hook ×4 |  |
+| ⬜ | Lapis Lazuli Bracelets | 3 | Lapis Lazuli Bracelets |  |
+| ⬜ | Lapis Lazuli Choker | 3 | Lapis Lazuli Choker |  |
+| ⬜ | Malachite Bracelets | 3 | Malachite Bracelets |  |
+| ⬜ | Malachite Choker | 3 | Malachite Choker |  |
+| ⬜ | Mythril Nugget | 3 | Mythril Nugget ×8 |  |
+| ⬜ | Obsidian Arrowheads | 3 | Obsidian Arrowheads ×12 |  |
+| ⬜ | Pearl | 3 | Pearl |  |
+| ⬜ | Peridot | 3 | Peridot |  |
+| ⬜ | Ragstone Whetstone | 3 | Ragstone Whetstone ×3 |  |
+| ⬜ | Shell Arrowheads | 3 | Shell Arrowheads ×12 |  |
+| ⬜ | Silver Arrowheads | 3 | Silver Arrowheads ×12 |  |
+| ⬜ | Silver Breastpin | 3 | Silver Breastpin |  |
+| ⬜ | Silver Circlet (Amethyst) | 3 | Silver Circlet (Amethyst) |  |
+| ⬜ | Silver Circlet (Aquamarine) | 3 | Silver Circlet (Aquamarine) |  |
+| ⬜ | Silver Circlet (Garnet) | 3 | Silver Circlet (Garnet) |  |
+| ⬜ | Silver Circlet (Goshenite) | 3 | Silver Circlet (Goshenite) |  |
+| ⬜ | Silver Circlet (Heliodor) | 3 | Silver Circlet (Heliodor) |  |
+| ⬜ | Silver Circlet (Peridot) | 3 | Silver Circlet (Peridot) |  |
+| ⬜ | Silver Earrings | 3 | Silver Earrings |  |
+| ⬜ | Silver Fish Hook | 3 | Silver Fish Hook ×4 |  |
+| ⬜ | Silver Francisca Head | 3 | Silver Francisca Head ×3 |  |
+| ⬜ | Silver Gorget | 3 | Silver Gorget |  |
+| ⬜ | Silver Ingot | 3 | Silver Ingot |  |
+| ⬜ | Silver Ingot | 3 | Silver Ingot ×3 |  |
+| ⬜ | Silver Leaf | 3 | Silver Leaf ×12 |  |
+| ⬜ | Silver Leaf | 3 | Silver Leaf ×12 |  |
+| ⬜ | Silver Magnifiers | 3 | Silver Magnifiers |  |
+| ⬜ | Silver Needle | 3 | Silver Needle |  |
+| ⬜ | Silver Ring | 3 | Silver Ring |  |
+| ⬜ | Silver Rings | 3 | Silver Rings |  |
+| ⬜ | Silver Rings | 3 | Silver Rings ×3 |  |
+| ⬜ | Silver Scepter | 3 | Silver Scepter |  |
+| ⬜ | Silver Spectacles | 3 | Silver Spectacles |  |
+| ⬜ | Silver Spectacles (Yellow) | 3 | Silver Spectacles (Yellow) |  |
+| ⬜ | Silver Throwing Dagger | 3 | Silver Throwing Dagger ×12 |  |
+| ⬜ | Silver Wristlets | 3 | Silver Wristlets |  |
+| ⬜ | Sphene Bracelets | 3 | Sphene Bracelets |  |
+| ⬜ | Sphene Choker | 3 | Sphene Choker |  |
+| ⬜ | Spoon Lure | 3 | Spoon Lure ×3 |  |
+| ⬜ | Spoon Lure | 3 | Spoon Lure ×3 |  |
+| ⬜ | Sunstone Bracelets | 3 | Sunstone Bracelets |  |
+| ⬜ | Sunstone Choker | 3 | Sunstone Choker |  |
+| ⬜ | Tortoiseshell Harpoon Butt | 3 | Tortoiseshell Harpoon Butt |  |
+| ⬜ | White Coral Breastpin | 3 | White Coral Breastpin |  |
+| ⬜ | Wind Brand | 3 | Wind Brand |  |
+| ⬜ | Wolf Fang Fish Hook | 3 | Wolf Fang Fish Hook ×4 |  |
+| ⬜ | Aldgoat Horn Bow Grip | 4 | Aldgoat Horn Bow Grip |  |
+| ⬜ | Aldgoat Horn Sword Grip | 4 | Aldgoat Horn Sword Grip |  |
+| ⬜ | Amber | 4 | Amber |  |
+| ⬜ | Basilisk Whetstone | 4 | Basilisk Whetstone ×3 |  |
+| ⬜ | Blue Coral Breastpin | 4 | Blue Coral Breastpin |  |
+| ⬜ | Crabshell Hora | 4 | Crabshell Hora |  |
+| ⬜ | Danburite Earrings | 4 | Danburite Earrings |  |
+| ⬜ | Danburite Ring | 4 | Danburite Ring |  |
+| ⬜ | Darksilver Crossguard | 4 | Darksilver Crossguard |  |
+| ⬜ | Darksilver Pommel | 4 | Darksilver Pommel |  |
+| ⬜ | Dated Amethyst Choker | 4 | Dated Amethyst Choker |  |
+| ⬜ | Dated Aquamarine Choker | 4 | Dated Aquamarine Choker |  |
+| ⬜ | Dated Black Pearl Bracelets | 4 | Dated Black Pearl Bracelets |  |
+| ⬜ | Dated Black Pearl Earrings | 4 | Dated Black Pearl Earrings |  |
+| ⬜ | Dated Black Pearl Ring | 4 | Dated Black Pearl Ring |  |
+| ⬜ | Dated Brand | 4 | Dated Brand |  |
+| ⬜ | Dated Brass Knuckles | 4 | Dated Brass Knuckles |  |
+| ⬜ | Dated Brass Preserves (Green) | 4 | Dated Brass Preserves (Green) |  |
+| ⬜ | Dated Brass Preserves (Red) | 4 | Dated Brass Preserves (Red) |  |
+| ⬜ | Dated Brass Spectacles | 4 | Dated Brass Spectacles |  |
+| ⬜ | Dated Brass Spectacles (Yellow) | 4 | Dated Brass Spectacles (Yellow) |  |
+| ⬜ | Dated Canvas Bandana | 4 | Dated Canvas Bandana |  |
+| ⬜ | Dated Canvas Bandana (Auburn) | 4 | Dated Canvas Bandana (Auburn) |  |
+| ⬜ | Dated Canvas Bandana (Blue) | 4 | Dated Canvas Bandana (Blue) |  |
+| ⬜ | Dated Canvas Bandana (Brown) | 4 | Dated Canvas Bandana (Brown) |  |
+| ⬜ | Dated Canvas Bandana (Pink) | 4 | Dated Canvas Bandana (Pink) |  |
+| ⬜ | Dated Danburite Bracelets | 4 | Dated Danburite Bracelets |  |
+| ⬜ | Dated Danburite Earrings | 4 | Dated Danburite Earrings |  |
+| ⬜ | Dated Danburite Ring | 4 | Dated Danburite Ring |  |
+| ⬜ | Dated Darksilver Circlet (Amethyst) | 4 | Dated Darksilver Circlet (Amethyst) |  |
+| ⬜ | Dated Darksilver Circlet (Aquamarine) | 4 | Dated Darksilver Circlet (Aquamarine) |  |
+| ⬜ | Dated Darksilver Circlet (Garnet) | 4 | Dated Darksilver Circlet (Garnet) |  |
+| ⬜ | Dated Darksilver Circlet (Goshenite) | 4 | Dated Darksilver Circlet (Goshenite) |  |
+| ⬜ | Dated Darksilver Circlet (Heliodor) | 4 | Dated Darksilver Circlet (Heliodor) |  |
+| ⬜ | Dated Darksilver Circlet (Peridot) | 4 | Dated Darksilver Circlet (Peridot) |  |
+| ⬜ | Dated Darksilver Head Knife | 4 | Dated Darksilver Head Knife |  |
+| ⬜ | Dated Darksilver Ring | 4 | Dated Darksilver Ring |  |
+| ⬜ | Dated Decorated Horn Staff | 4 | Dated Decorated Horn Staff |  |
+| ⬜ | Dated Decorated Silver Scepter | 4 | Dated Decorated Silver Scepter |  |
+| ⬜ | Dated Electrum Choker | 4 | Dated Electrum Choker |  |
+| ⬜ | Dated Electrum Wristlets | 4 | Dated Electrum Wristlets |  |
+| ⬜ | Dated Engraved Bhuj | 4 | Dated Engraved Bhuj |  |
+| ⬜ | Dated Fire Brand | 4 | Dated Fire Brand |  |
+| ⬜ | Dated Fluorite Bracelets | 4 | Dated Fluorite Bracelets |  |
+| ⬜ | Dated Fluorite Earrings | 4 | Dated Fluorite Earrings |  |
+| ⬜ | Dated Fluorite Ring | 4 | Dated Fluorite Ring |  |
+| ⬜ | Dated Garnet Choker | 4 | Dated Garnet Choker |  |
+| ⬜ | Dated Goshenite Choker | 4 | Dated Goshenite Choker |  |
+| ⬜ | Dated Heliodor Choker | 4 | Dated Heliodor Choker |  |
+| ⬜ | Dated Inferno Axe | 4 | Dated Inferno Axe |  |
+| ⬜ | Dated Iron Magnifiers (Red) | 4 | Dated Iron Magnifiers (Red) |  |
+| ⬜ | Dated Lapis Lazuli Bracelets | 4 | Dated Lapis Lazuli Bracelets |  |
+| ⬜ | Dated Lapis Lazuli Earrings | 4 | Dated Lapis Lazuli Earrings |  |
+| ⬜ | Dated Lapis Lazuli Ring | 4 | Dated Lapis Lazuli Ring |  |
+| ⬜ | Dated Malachite Bracelets | 4 | Dated Malachite Bracelets |  |
+| ⬜ | Dated Malachite Earrings | 4 | Dated Malachite Earrings |  |
+| ⬜ | Dated Malachite Ring | 4 | Dated Malachite Ring |  |
+| ⬜ | Dated Pearl Bracelets | 4 | Dated Pearl Bracelets |  |
+| ⬜ | Dated Pearl Earrings | 4 | Dated Pearl Earrings |  |
+| ⬜ | Dated Pearl Ring | 4 | Dated Pearl Ring |  |
+| ⬜ | Dated Peridot Choker | 4 | Dated Peridot Choker |  |
+| ⬜ | Dated Silver Earrings | 4 | Dated Silver Earrings |  |
+| ⬜ | Dated Silver Needle | 4 | Dated Silver Needle |  |
+| ⬜ | Dated Silver Ring | 4 | Dated Silver Ring |  |
+| ⬜ | Dated Sphene Bracelets | 4 | Dated Sphene Bracelets |  |
+| ⬜ | Dated Sphene Earrings | 4 | Dated Sphene Earrings |  |
+| ⬜ | Dated Sphene Ring | 4 | Dated Sphene Ring |  |
+| ⬜ | Dated Sunstone Bracelets | 4 | Dated Sunstone Bracelets |  |
+| ⬜ | Dated Sunstone Earrings | 4 | Dated Sunstone Earrings |  |
+| ⬜ | Dated Sunstone Ring | 4 | Dated Sunstone Ring |  |
+| ⬜ | Dated Thousand Needle | 4 | Dated Thousand Needle |  |
+| ⬜ | Decorated Buckler | 4 | Decorated Buckler |  |
+| ⬜ | Decorated Iron Scutum | 4 | Decorated Iron Scutum |  |
+| ⬜ | Decorated Silver Scepter | 4 | Decorated Silver Scepter |  |
+| ⬜ | Earth Brand | 4 | Earth Brand |  |
+| ⬜ | Electrum Ingot | 4 | Electrum Ingot |  |
+| ⬜ | Electrum Ingot | 4 | Electrum Ingot ×3 |  |
+| ⬜ | Eye of Earth | 4 | Eye of Earth |  |
+| ⬜ | Eye of Fire | 4 | Eye of Fire |  |
+| ⬜ | Eye of Ice | 4 | Eye of Ice |  |
+| ⬜ | Eye of Lightning | 4 | Eye of Lightning |  |
+| ⬜ | Eye of Water | 4 | Eye of Water |  |
+| ⬜ | Eye of Wind | 4 | Eye of Wind |  |
+| ⬜ | Fire Brand | 4 | Fire Brand |  |
+| ⬜ | Fluorite Earrings | 4 | Fluorite Earrings |  |
+| ⬜ | Fluorite Ring | 4 | Fluorite Ring |  |
+| ⬜ | Horn Armillae | 4 | Horn Armillae |  |
+| ⬜ | Jadeite | 4 | Jadeite |  |
+| ⬜ | Lapis Lazuli Earrings | 4 | Lapis Lazuli Earrings |  |
+| ⬜ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring |  |
+| ⬜ | Malachite Earrings | 4 | Malachite Earrings |  |
+| ⬜ | Malachite Ring | 4 | Malachite Ring |  |
+| ⬜ | Mythril Earrings | 4 | Mythril Earrings |  |
+| ⬜ | Mythril Gorget | 4 | Mythril Gorget |  |
+| ⬜ | Mythril Ingot | 4 | Mythril Ingot |  |
+| ⬜ | Mythril Ingot | 4 | Mythril Ingot ×3 |  |
+| ⬜ | Mythril Magnifiers | 4 | Mythril Magnifiers |  |
+| ⬜ | Mythril Needle | 4 | Mythril Needle |  |
+| ⬜ | Mythril Nugget | 4 | Mythril Nugget ×12 |  |
+| ⬜ | Mythril Ring | 4 | Mythril Ring |  |
+| ⬜ | Mythril Rings | 4 | Mythril Rings |  |
+| ⬜ | Mythril Rings | 4 | Mythril Rings ×3 |  |
+| ⬜ | Mythril Spectacles | 4 | Mythril Spectacles |  |
+| ⬜ | Mythril Spectacles (Blue) | 4 | Mythril Spectacles (Blue) |  |
+| ⬜ | Mythril Wristlets | 4 | Mythril Wristlets |  |
+| ⬜ | Ogre Horn Sword Grip | 4 | Ogre Horn Sword Grip |  |
+| ⬜ | Rose Gold Nugget | 4 | Rose Gold Nugget |  |
+| ⬜ | Rubellite | 4 | Rubellite |  |
+| ⬜ | Siltstone Wheel | 4 | Siltstone Wheel |  |
+| ⬜ | Siltstone Whetstone | 4 | Siltstone Whetstone ×3 |  |
+| ⬜ | Silver Choker | 4 | Silver Choker |  |
+| ⬜ | Silver Goblet | 4 | Silver Goblet |  |
+| ⬜ | Sphene Earrings | 4 | Sphene Earrings |  |
+| ⬜ | Sphene Ring | 4 | Sphene Ring |  |
+| ⬜ | Spinel | 4 | Spinel |  |
+| ⬜ | Steel Goggles | 4 | Steel Goggles |  |
+| ⬜ | Steel Goggles (Black) | 4 | Steel Goggles (Black) |  |
+| ⬜ | Steel Goggles (Yellow) | 4 | Steel Goggles (Yellow) |  |
+| ⬜ | Sunstone Earrings | 4 | Sunstone Earrings |  |
+| ⬜ | Sunstone Ring | 4 | Sunstone Ring |  |
+| ⬜ | Tortoiseshell | 4 | Tortoiseshell |  |
+| ⬜ | Tortoiseshell Harpoon Head | 4 | Tortoiseshell Harpoon Head |  |
+| ⬜ | Tourmaline | 4 | Tourmaline |  |
+| ⬜ | Turquoise | 4 | Turquoise |  |
+| ⬜ | White Coral Arrowheads | 4 | White Coral Arrowheads ×12 |  |
+| ⬜ | Wolf Earrings | 4 | Wolf Earrings |  |
+| ⬜ | Wolf Necklace | 4 | Wolf Necklace |  |
+| ⬜ | Yarzonshell Harpoon Butt | 4 | Yarzonshell Harpoon Butt |  |
+| ⬜ | Zircon | 4 | Zircon |  |
+| ⬜ | Amethyst Bracelets | 5 | Amethyst Bracelets |  |
+| ⬜ | Amethyst Choker | 5 | Amethyst Choker |  |
+| ⬜ | Amethyst Earrings | 5 | Amethyst Earrings |  |
+| ⬜ | Amethyst Ring | 5 | Amethyst Ring |  |
+| ⬜ | Aquamarine Bracelets | 5 | Aquamarine Bracelets |  |
+| ⬜ | Aquamarine Choker | 5 | Aquamarine Choker |  |
+| ⬜ | Aquamarine Earrings | 5 | Aquamarine Earrings |  |
+| ⬜ | Aquamarine Ring | 5 | Aquamarine Ring |  |
+| ⬜ | Astral Eye | 5 | Astral Eye |  |
+| ⬜ | Blue Coral Arrowheads | 5 | Blue Coral Arrowheads ×12 |  |
+| ⬜ | Boarskin Ringbands of Flames | 5 | Boarskin Ringbands of Flames |  |
+| ⬜ | Boarskin Ringbands of Frost | 5 | Boarskin Ringbands of Frost |  |
+| ⬜ | Boarskin Ringbands of Gales | 5 | Boarskin Ringbands of Gales |  |
+| ⬜ | Boarskin Ringbands of Storms | 5 | Boarskin Ringbands of Storms |  |
+| ⬜ | Boarskin Ringbands of Tides | 5 | Boarskin Ringbands of Tides |  |
+| ⬜ | Boarskin Ringbands of Tremors | 5 | Boarskin Ringbands of Tremors |  |
+| ⬜ | Buffalo Horn Sword Grip | 5 | Buffalo Horn Sword Grip |  |
+| ⬜ | Cobalt Preserves (Green) | 5 | Cobalt Preserves (Green) |  |
+| ⬜ | Cobalt Preserves (Red) | 5 | Cobalt Preserves (Red) |  |
+| ⬜ | Coral Armillae | 5 | Coral Armillae |  |
+| ⬜ | Coral Earrings | 5 | Coral Earrings |  |
+| ⬜ | Coral Ring | 5 | Coral Ring |  |
+| ⬜ | Dated Amethyst Earrings | 5 | Dated Amethyst Earrings |  |
+| ⬜ | Dated Amethyst Ring | 5 | Dated Amethyst Ring |  |
+| ⬜ | Dated Aquamarine Earrings | 5 | Dated Aquamarine Earrings |  |
+| ⬜ | Dated Aquamarine Ring | 5 | Dated Aquamarine Ring |  |
+| ⬜ | Dated Armored Cavalry Bow | 5 | Dated Armored Cavalry Bow |  |
+| ⬜ | Dated Banneret Lance | 5 | Dated Banneret Lance |  |
+| ⬜ | Dated Crabshell Hora | 5 | Dated Crabshell Hora |  |
+| ⬜ | Dated Decorated Buckler | 5 | Dated Decorated Buckler |  |
+| ⬜ | Dated Decorated Iron Scutum | 5 | Dated Decorated Iron Scutum |  |
+| ⬜ | Dated Electrum Circlet (Amber) | 5 | Dated Electrum Circlet (Amber) |  |
+| ⬜ | Dated Electrum Circlet (Rubellite) | 5 | Dated Electrum Circlet (Rubellite) |  |
+| ⬜ | Dated Electrum Circlet (Spinel) | 5 | Dated Electrum Circlet (Spinel) |  |
+| ⬜ | Dated Electrum Circlet (Tourmaline) | 5 | Dated Electrum Circlet (Tourmaline) |  |
+| ⬜ | Dated Electrum Circlet (Turquoise) | 5 | Dated Electrum Circlet (Turquoise) |  |
+| ⬜ | Dated Electrum Circlet (Zircon) | 5 | Dated Electrum Circlet (Zircon) |  |
+| ⬜ | Dated Electrum Earrings | 5 | Dated Electrum Earrings |  |
+| ⬜ | Dated Electrum Ring | 5 | Dated Electrum Ring |  |
+| ⬜ | Dated Garnet Earrings | 5 | Dated Garnet Earrings |  |
+| ⬜ | Dated Garnet Ring | 5 | Dated Garnet Ring |  |
+| ⬜ | Dated Goshenite Earrings | 5 | Dated Goshenite Earrings |  |
+| ⬜ | Dated Goshenite Ring | 5 | Dated Goshenite Ring |  |
+| ⬜ | Dated Heliodor Earrings | 5 | Dated Heliodor Earrings |  |
+| ⬜ | Dated Heliodor Ring | 5 | Dated Heliodor Ring |  |
+| ⬜ | Dated Iron Preserves (Green) | 5 | Dated Iron Preserves (Green) |  |
+| ⬜ | Dated Iron Preserves (Red) | 5 | Dated Iron Preserves (Red) |  |
+| ⬜ | Dated Jade Hora | 5 | Dated Jade Hora |  |
+| ⬜ | Dated Jarl's Guisarme | 5 | Dated Jarl's Guisarme |  |
+| ⬜ | Dated Mythril Choker | 5 | Dated Mythril Choker |  |
+| ⬜ | Dated Mythril Wristlets | 5 | Dated Mythril Wristlets |  |
+| ⬜ | Dated Ornate Silver Scepter | 5 | Dated Ornate Silver Scepter |  |
+| ⬜ | Dated Peridot Earrings | 5 | Dated Peridot Earrings |  |
+| ⬜ | Dated Peridot Ring | 5 | Dated Peridot Ring |  |
+| ⬜ | Dated Plumed Yew Crook | 5 | Dated Plumed Yew Crook |  |
+| ⬜ | Dated Serpent Shield | 5 | Dated Serpent Shield |  |
+| ⬜ | Dated Silver Magnifiers (Green) | 5 | Dated Silver Magnifiers (Green) |  |
+| ⬜ | Dated Silver Spectacles | 5 | Dated Silver Spectacles |  |
+| ⬜ | Dated Silver Spectacles (Yellow) | 5 | Dated Silver Spectacles (Yellow) |  |
+| ⬜ | Dated Thunderstorm Axe | 5 | Dated Thunderstorm Axe |  |
+| ⬜ | Dated Water Brand | 5 | Dated Water Brand |  |
+| ⬜ | Electrum Gorget | 5 | Electrum Gorget |  |
+| ⬜ | Electrum Rings | 5 | Electrum Rings |  |
+| ⬜ | Electrum Rings | 5 | Electrum Rings ×3 |  |
+| ⬜ | Electrum Scepter | 5 | Electrum Scepter |  |
+| ⬜ | Electrum Wristlets | 5 | Electrum Wristlets |  |
+| ⬜ | Garnet Bracelets | 5 | Garnet Bracelets |  |
+| ⬜ | Garnet Choker | 5 | Garnet Choker |  |
+| ⬜ | Garnet Earrings | 5 | Garnet Earrings |  |
+| ⬜ | Garnet Ring | 5 | Garnet Ring |  |
+| ⬜ | Goshenite Bracelets | 5 | Goshenite Bracelets |  |
+| ⬜ | Goshenite Choker | 5 | Goshenite Choker |  |
+| ⬜ | Goshenite Earrings | 5 | Goshenite Earrings |  |
+| ⬜ | Goshenite Ring | 5 | Goshenite Ring |  |
+| ⬜ | Heliodor Bracelets | 5 | Heliodor Bracelets |  |
+| ⬜ | Heliodor Choker | 5 | Heliodor Choker |  |
+| ⬜ | Heliodor Earrings | 5 | Heliodor Earrings |  |
+| ⬜ | Heliodor Ring | 5 | Heliodor Ring |  |
+| ⬜ | Horn Staff | 5 | Horn Staff |  |
+| ⬜ | Lightning Brand | 5 | Lightning Brand |  |
+| ⬜ | Militia Gorget | 5 | Militia Gorget |  |
+| ⬜ | Mythril Choker | 5 | Mythril Choker |  |
+| ⬜ | Mythril Circlet (Amber) | 5 | Mythril Circlet (Amber) |  |
+| ⬜ | Mythril Circlet (Rubellite) | 5 | Mythril Circlet (Rubellite) |  |
+| ⬜ | Mythril Circlet (Spinel) | 5 | Mythril Circlet (Spinel) |  |
+| ⬜ | Mythril Circlet (Tourmaline) | 5 | Mythril Circlet (Tourmaline) |  |
+| ⬜ | Mythril Circlet (Turquoise) | 5 | Mythril Circlet (Turquoise) |  |
+| ⬜ | Mythril Circlet (Zircon) | 5 | Mythril Circlet (Zircon) |  |
+| ⬜ | Nephrite Breastpin | 5 | Nephrite Breastpin |  |
+| ⬜ | Pearl Bracelets | 5 | Pearl Bracelets |  |
+| ⬜ | Pearl Choker | 5 | Pearl Choker |  |
+| ⬜ | Pearl Earrings | 5 | Pearl Earrings |  |
+| ⬜ | Pearl Ring | 5 | Pearl Ring |  |
+| ⬜ | Peridot Bracelets | 5 | Peridot Bracelets |  |
+| ⬜ | Peridot Choker | 5 | Peridot Choker |  |
+| ⬜ | Peridot Earrings | 5 | Peridot Earrings |  |
+| ⬜ | Peridot Ring | 5 | Peridot Ring |  |
+| ⬜ | Red Coral Arrowheads | 5 | Red Coral Arrowheads ×12 |  |
+| ⬜ | Red Coral Breastpin | 5 | Red Coral Breastpin |  |
+| ⬜ | Rose Gold Clasps | 5 | Rose Gold Clasps |  |
+| ⬜ | Rose Gold Nugget | 5 | Rose Gold Nugget |  |
+| ⬜ | Silver Chakram | 5 | Silver Chakram ×24 |  |
+| ⬜ | Silver Francisca | 5 | Silver Francisca ×24 |  |
+| ⬜ | Thousand Needle | 5 | Thousand Needle |  |
+| ⬜ | Tortoiseshell Hora | 5 | Tortoiseshell Hora |  |
+| ⬜ | Water Brand | 5 | Water Brand |  |
+| ⬜ | Yarzonshell Harpoon Head | 5 | Yarzonshell Harpoon Head |  |
+| ⬜ | Alchemist's Monocle | 6 | Alchemist's Monocle |  |
+| ⬜ | Amber Bracelets | 6 | Amber Bracelets |  |
+| ⬜ | Amber Choker | 6 | Amber Choker |  |
+| ⬜ | Amber Earrings | 6 | Amber Earrings |  |
+| ⬜ | Amber Ring | 6 | Amber Ring |  |
+| ⬜ | Astrolabe | 6 | Astrolabe |  |
+| ⬜ | Astrolabe Clinometer | 6 | Astrolabe Clinometer |  |
+| ⬜ | Black Pearl Bracelets | 6 | Black Pearl Bracelets |  |
+| ⬜ | Black Pearl Choker | 6 | Black Pearl Choker |  |
+| ⬜ | Black Pearl Earrings | 6 | Black Pearl Earrings |  |
+| ⬜ | Black Pearl Ring | 6 | Black Pearl Ring |  |
+| ⬜ | Blacksmith's Goggles | 6 | Blacksmith's Goggles |  |
+| ⬜ | Blessed Decoy | 6 | Blessed Decoy |  |
+| ⬜ | Coral Necklace | 6 | Coral Necklace |  |
+| ⬜ | Electrum Choker | 6 | Electrum Choker |  |
+| ⬜ | Electrum Circlet (Amber) | 6 | Electrum Circlet (Amber) |  |
+| ⬜ | Electrum Circlet (Rubellite) | 6 | Electrum Circlet (Rubellite) |  |
+| ⬜ | Electrum Circlet (Spinel) | 6 | Electrum Circlet (Spinel) |  |
+| ⬜ | Electrum Circlet (Tourmaline) | 6 | Electrum Circlet (Tourmaline) |  |
+| ⬜ | Electrum Circlet (Turquoise) | 6 | Electrum Circlet (Turquoise) |  |
+| ⬜ | Electrum Circlet (Zircon) | 6 | Electrum Circlet (Zircon) |  |
+| ⬜ | Electrum Earrings | 6 | Electrum Earrings |  |
+| ⬜ | Electrum Head Knife | 6 | Electrum Head Knife |  |
+| ⬜ | Electrum Monocle | 6 | Electrum Monocle |  |
+| ⬜ | Electrum Monocle (White) | 6 | Electrum Monocle (White) |  |
+| ⬜ | Electrum Needle | 6 | Electrum Needle |  |
+| ⬜ | Electrum Ring | 6 | Electrum Ring |  |
+| ⬜ | Gilded Rosewood Fishing Rod | 6 | Gilded Rosewood Fishing Rod |  |
+| ⬜ | Goldsmith's Turban | 6 | Goldsmith's Turban |  |
+| ⬜ | Ivory Staff | 6 | Ivory Staff |  |
+| ⬜ | Musked Decoy | 6 | Musked Decoy |  |
+| ⬜ | Radiant Astral Eye | 6 | Radiant Astral Eye |  |
+| ⬜ | Reinforced Decoy | 6 | Reinforced Decoy |  |
+| ⬜ | Rose Gold Circlet | 6 | Rose Gold Circlet |  |
+| ⬜ | Rose Gold Earrings | 6 | Rose Gold Earrings |  |
+| ⬜ | Rose Gold Ingot | 6 | Rose Gold Ingot |  |
+| ⬜ | Rubellite Bracelets | 6 | Rubellite Bracelets |  |
+| ⬜ | Rubellite Choker | 6 | Rubellite Choker |  |
+| ⬜ | Rubellite Earrings | 6 | Rubellite Earrings |  |
+| ⬜ | Rubellite Ring | 6 | Rubellite Ring |  |
+| ⬜ | Spiked Decoy | 6 | Spiked Decoy |  |
+| ⬜ | Spinel Bracelets | 6 | Spinel Bracelets |  |
+| ⬜ | Spinel Choker | 6 | Spinel Choker |  |
+| ⬜ | Spinel Earrings | 6 | Spinel Earrings |  |
+| ⬜ | Spinel Ring | 6 | Spinel Ring |  |
+| ⬜ | Tourmaline Bracelets | 6 | Tourmaline Bracelets |  |
+| ⬜ | Tourmaline Choker | 6 | Tourmaline Choker |  |
+| ⬜ | Tourmaline Earrings | 6 | Tourmaline Earrings |  |
+| ⬜ | Tourmaline Ring | 6 | Tourmaline Ring |  |
+| ⬜ | Turquoise Bracelets | 6 | Turquoise Bracelets |  |
+| ⬜ | Turquoise Choker | 6 | Turquoise Choker |  |
+| ⬜ | Turquoise Earrings | 6 | Turquoise Earrings |  |
+| ⬜ | Turquoise Ring | 6 | Turquoise Ring |  |
+| ⬜ | Zircon Bracelets | 6 | Zircon Bracelets |  |
+| ⬜ | Zircon Choker | 6 | Zircon Choker |  |
+| ⬜ | Zircon Earrings | 6 | Zircon Earrings |  |
+| ⬜ | Zircon Ring | 6 | Zircon Ring |  |

@@ -6,6 +6,7 @@ Players connect with the [XIVLegacy launcher](https://github.com/tagban/xivlegac
 
 - [[Timeline]]: how XIVLegacy got here, and where each piece came from
 - [[Progress]]: what's done and what's next, server and client
+- [[Status]]: what works today, row by row: quests, leves, battle actions, dungeons, recipes by class, gathering
 - [[Commands]]: every chat command, who can use it, and examples
 - [[GM Guide]]: GM levels, the first administrator, the GM tag, Mordion Gaol, helping stuck players
 - [Settings](https://github.com/tagban/xivlegacy-server/blob/main/settings/README.md): hosting for players on the internet

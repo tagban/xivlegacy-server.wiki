@@ -1,0 +1,187 @@
+# Recipes: Culinarian
+
+As of **2026-11-16**. Back to [[Recipes|Status-Recipes]] · [[Status]].
+
+✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
+
+5 of 177 working.
+
+|  | Name | Level | Result | Notes |
+|---|---|---|---|---|
+| ✅ | Salted Butter | 1 | Salted Butter ×6 | Client-tested (Culinarian 1-10, recipe level 5): materials and crystals used, item received, exp granted. |
+| ✅ | Dried Prunes | 3 | Dried Prunes ×4 | Client-tested (Culinarian 21-30, recipe level 21): materials and crystals used, item received, exp granted. |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-tested (Culinarian 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
+| ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-tested (Culinarian 31-40, recipe level 37): materials and crystals used, item received, exp granted. |
+| ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-tested (Culinarian 41-50, recipe level 50): materials and crystals used, item received, exp granted. |
+| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
+| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
+| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
+| ⬜ | Boiled Egg | 1 | Boiled Egg ×6 |  |
+| ⬜ | Braised Pipira | 1 | Braised Pipira ×6 |  |
+| ⬜ | Chanterelle Saute | 1 | Chanterelle Saute ×6 |  |
+| ⬜ | Crayfish Ball | 1 | Crayfish Ball ×24 |  |
+| ⬜ | Exorcism Bean | 1 | Exorcism Bean ×16 |  |
+| ⬜ | Flatbread | 1 | Flatbread ×6 |  |
+| ⬜ | Frumenty | 1 | Frumenty ×6 |  |
+| ⬜ | Grilled Carp | 1 | Grilled Carp ×6 |  |
+| ⬜ | Grilled Trout | 1 | Grilled Trout ×6 |  |
+| ⬜ | Jack-o'-lantern | 1 | Jack-o'-lantern ×6 |  |
+| ⬜ | Kukuru Butter | 1 | Kukuru Butter ×12 |  |
+| ⬜ | Kukuru Powder | 1 | Kukuru Powder ×12 |  |
+| ⬜ | Maple Sugar | 1 | Maple Sugar ×6 |  |
+| ⬜ | Marmot Steak | 1 | Marmot Steak ×6 |  |
+| ⬜ | Mutton Stew | 1 | Mutton Stew ×6 |  |
+| ⬜ | Orange Juice | 1 | Orange Juice ×6 |  |
+| ⬜ | Ore Fruitcake | 1 | Ore Fruitcake ×6 |  |
+| ⬜ | Princess Pudding | 1 | Princess Pudding ×6 |  |
+| ⬜ | Raisins | 1 | Raisins ×6 |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | River Sand | 1 | River Sand |  |
+| ⬜ | Salt Cod | 1 | Salt Cod ×6 |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sea Sand | 1 | Sea Sand |  |
+| ⬜ | Sweet Cream | 1 | Sweet Cream ×6 |  |
+| ⬜ | Tomato Sauce | 1 | Tomato Sauce ×12 |  |
+| ⬜ | Tree Toad Legs | 1 | Tree Toad Legs ×6 |  |
+| ⬜ | Zoni | 1 | Zoni ×6 |  |
+| ⬜ | Apple Tart | 2 | Apple Tart ×5 |  |
+| ⬜ | Bubble Chocolate | 2 | Bubble Chocolate ×5 |  |
+| ⬜ | Chicken and Mushrooms | 2 | Chicken and Mushrooms ×5 |  |
+| ⬜ | Cider Vinegar | 2 | Cider Vinegar ×6 |  |
+| ⬜ | Cottage Cheese | 2 | Cottage Cheese ×5 |  |
+| ⬜ | Dodo Omelette | 2 | Dodo Omelette ×5 |  |
+| ⬜ | Eel Pie | 2 | Eel Pie ×5 |  |
+| ⬜ | Goby Ball | 2 | Goby Ball ×24 |  |
+| ⬜ | Goby Ball | 2 | Goby Ball ×24 |  |
+| ⬜ | Grape Juice | 2 | Grape Juice ×5 |  |
+| ⬜ | Grilled Dodo | 2 | Grilled Dodo ×5 |  |
+| ⬜ | Heart Chocolate | 2 | Heart Chocolate ×5 |  |
+| ⬜ | Honey Muffin | 2 | Honey Muffin ×5 |  |
+| ⬜ | Lentils & Chestnuts | 2 | Lentils & Chestnuts ×5 |  |
+| ⬜ | Meat Miq'abob | 2 | Meat Miq'abob ×5 |  |
+| ⬜ | Mole Loaf | 2 | Mole Loaf ×5 |  |
+| ⬜ | Parsnip Salad | 2 | Parsnip Salad ×5 |  |
+| ⬜ | Pearl Chocolate | 2 | Pearl Chocolate ×5 |  |
+| ⬜ | Pie Dough | 2 | Pie Dough ×6 |  |
+| ⬜ | Rabbit Pie | 2 | Rabbit Pie ×5 |  |
+| ⬜ | Raw Oyster | 2 | Raw Oyster ×5 |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | River Sand | 2 | River Sand |  |
+| ⬜ | Roasted Nopales | 2 | Roasted Nopales ×5 |  |
+| ⬜ | Salmon Meuniere | 2 | Salmon Meuniere ×5 |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Sea Sand | 2 | Sea Sand |  |
+| ⬜ | Snowflake Peak | 2 | Snowflake Peak ×5 |  |
+| ⬜ | Sweet Rice Cake | 2 | Sweet Rice Cake ×5 |  |
+| ⬜ | Walnut Bread | 2 | Walnut Bread ×5 |  |
+| ⬜ | White Chocolate | 2 | White Chocolate ×5 |  |
+| ⬜ | Aldgoat Steak | 3 | Aldgoat Steak ×4 |  |
+| ⬜ | Alligator Salad | 3 | Alligator Salad ×4 |  |
+| ⬜ | Baked Sole | 3 | Baked Sole ×4 |  |
+| ⬜ | Boiled Bream | 3 | Boiled Bream ×4 |  |
+| ⬜ | Chamomile Tea | 3 | Chamomile Tea ×4 |  |
+| ⬜ | Chicken Stock | 3 | Chicken Stock ×12 |  |
+| ⬜ | Cornbread | 3 | Cornbread ×4 |  |
+| ⬜ | Crab Ball | 3 | Crab Ball ×24 |  |
+| ⬜ | Crumpet | 3 | Crumpet ×4 |  |
+| ⬜ | Dark Pretzel | 3 | Dark Pretzel ×4 |  |
+| ⬜ | Dark Vinegar | 3 | Dark Vinegar ×6 |  |
+| ⬜ | Forest Miq'abob | 3 | Forest Miq'abob ×4 |  |
+| ⬜ | Fried Egg | 3 | Fried Egg ×4 |  |
+| ⬜ | Ginger Cookie | 3 | Ginger Cookie ×4 |  |
+| ⬜ | Mustard Eggs | 3 | Mustard Eggs ×5 |  |
+| ⬜ | Orobon Stew | 3 | Orobon Stew ×4 |  |
+| ⬜ | Pea Soup | 3 | Pea Soup ×4 |  |
+| ⬜ | River Sand | 3 | River Sand |  |
+| ⬜ | River Sand | 3 | River Sand |  |
+| ⬜ | River Sand | 3 | River Sand |  |
+| ⬜ | River Sand | 3 | River Sand |  |
+| ⬜ | Roast Dodo | 3 | Roast Dodo ×4 |  |
+| ⬜ | Sea Sand | 3 | Sea Sand |  |
+| ⬜ | Sea Sand | 3 | Sea Sand |  |
+| ⬜ | Sea Sand | 3 | Sea Sand |  |
+| ⬜ | Sea Sand | 3 | Sea Sand |  |
+| ⬜ | Shepherd's Pie | 3 | Shepherd's Pie ×4 |  |
+| ⬜ | Spinach Saute | 3 | Spinach Saute ×4 |  |
+| ⬜ | Stone Soup | 3 | Stone Soup ×4 |  |
+| ⬜ | Acorn Cookie | 4 | Acorn Cookie ×3 |  |
+| ⬜ | Apple Juice | 4 | Apple Juice ×3 |  |
+| ⬜ | Bass Ball | 4 | Bass Ball ×24 |  |
+| ⬜ | Blood Currant Tart | 4 | Blood Currant Tart ×3 |  |
+| ⬜ | Cawl Cennin | 4 | Cawl Cennin ×3 |  |
+| ⬜ | Knight's Bread | 4 | Knight's Bread ×3 |  |
+| ⬜ | Mugwort Carp | 4 | Mugwort Carp ×3 |  |
+| ⬜ | Raptor Stew | 4 | Raptor Stew ×3 |  |
+| ⬜ | Ratatouille | 4 | Ratatouille ×3 |  |
+| ⬜ | River Sand | 4 | River Sand |  |
+| ⬜ | River Sand | 4 | River Sand |  |
+| ⬜ | Sauerkraut | 4 | Sauerkraut ×3 |  |
+| ⬜ | Scrambled Eggs | 4 | Scrambled Eggs ×3 |  |
+| ⬜ | Sea Sand | 4 | Sea Sand |  |
+| ⬜ | Sea Sand | 4 | Sea Sand |  |
+| ⬜ | Smoked Raptor | 4 | Smoked Raptor ×3 |  |
+| ⬜ | Starlight Log | 4 | Starlight Log ×3 |  |
+| ⬜ | Stuffed Artichoke | 4 | Stuffed Artichoke ×3 |  |
+| ⬜ | Tuna Miq'abob | 4 | Tuna Miq'abob ×3 |  |
+| ⬜ | Bouillabaisse | 5 | Bouillabaisse ×2 |  |
+| ⬜ | Button Mushroom Saute | 5 | Button Mushroom Saute ×2 |  |
+| ⬜ | Buttons in a Blanket | 5 | Buttons in a Blanket ×2 |  |
+| ⬜ | Crowned Cake | 5 | Crowned Cake ×2 |  |
+| ⬜ | Deviled Eggs | 5 | Deviled Eggs ×2 |  |
+| ⬜ | Dzemael Gratin | 5 | Dzemael Gratin ×2 |  |
+| ⬜ | Fish Soup | 5 | Fish Soup ×2 |  |
+| ⬜ | Herring Ball | 5 | Herring Ball ×24 |  |
+| ⬜ | Jerked Beef | 5 | Jerked Beef ×2 |  |
+| ⬜ | La Noscean Toast | 5 | La Noscean Toast ×2 |  |
+| ⬜ | Landtrap Salad | 5 | Landtrap Salad ×2 |  |
+| ⬜ | Militia Rations | 5 | Militia Rations |  |
+| ⬜ | Mulled Tea | 5 | Mulled Tea ×2 |  |
+| ⬜ | Pastry Fish | 5 | Pastry Fish ×2 |  |
+| ⬜ | River Sand | 5 | River Sand |  |
+| ⬜ | Rolanberry Cheese | 5 | Rolanberry Cheese ×2 |  |
+| ⬜ | Rolanberry Lassi | 5 | Rolanberry Lassi ×2 |  |
+| ⬜ | Salt Cod Puffs | 5 | Salt Cod Puffs ×2 |  |
+| ⬜ | Sea Sand | 5 | Sea Sand |  |
+| ⬜ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 |  |
+| ⬜ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 |  |
+| ⬜ | Tomato Pie | 5 | Tomato Pie ×2 |  |
+| ⬜ | Apkallu Omelette | 6 | Apkallu Omelette ×2 |  |
+| ⬜ | Beef Stew | 6 | Beef Stew ×2 |  |
+| ⬜ | Blessed Rations | 6 | Blessed Rations |  |
+| ⬜ | Eft Steak | 6 | Eft Steak ×2 |  |
+| ⬜ | Finger Sandwich | 6 | Finger Sandwich ×2 |  |
+| ⬜ | Fortified Rations | 6 | Fortified Rations |  |
+| ⬜ | Lava Toad Legs | 6 | Lava Toad Legs ×2 |  |
+| ⬜ | Musked Rations | 6 | Musked Rations |  |
+| ⬜ | Spiked Rations | 6 | Spiked Rations |  |
+| ⬜ | Trapper's Quiche | 6 | Trapper's Quiche ×2 |  |
