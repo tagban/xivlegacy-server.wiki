@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1573 of 2118 working.
+1679 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1178,6 +1178,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Canvas Work Gloves (Blue) | 4 | Dated Canvas Work Gloves (Blue) | Client-crafted at level 31 |
 | ✅ | Dated Canvas Work Gloves (Brown) | 4 | Dated Canvas Work Gloves (Brown) | Client-crafted at level 31 |
 | ✅ | Dated Canvas Work Gloves (Pink) | 4 | Dated Canvas Work Gloves (Pink) | Client-crafted at level 31 |
+| ✅ | Dated Chef's Apron (Yellow) | 4 | Dated Chef's Apron (Yellow) | Client-crafted at level 43 |
 | ✅ | Dated Cotton Sugarloaf Hat (Blue) | 4 | Dated Cotton Sugarloaf Hat (Blue) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Green) | 4 | Dated Cotton Sugarloaf Hat (Green) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Red) | 4 | Dated Cotton Sugarloaf Hat (Red) | Client-crafted at level 25 |
@@ -1510,6 +1511,38 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Coatee of Gathering (Brown) | 5 | Linen Coatee of Gathering (Brown) | Client-crafted at level 39 |
 | ✅ | Linen Coatee of Gathering (Red) | 5 | Linen Coatee of Gathering (Red) | Client-crafted at level 39 |
 | ✅ | Linen Coatee of Gathering (Yellow) | 5 | Linen Coatee of Gathering (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Deerstalker | 5 | Linen Deerstalker | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker (Blue) | 5 | Linen Deerstalker (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker (Brown) | 5 | Linen Deerstalker (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker (Yellow) | 5 | Linen Deerstalker (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Dexterity | 5 | Linen Deerstalker of Dexterity | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Dexterity (Blue) | 5 | Linen Deerstalker of Dexterity (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Dexterity (Brown) | 5 | Linen Deerstalker of Dexterity (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Dexterity (Yellow) | 5 | Linen Deerstalker of Dexterity (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Intelligence | 5 | Linen Deerstalker of Intelligence | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Intelligence (Blue) | 5 | Linen Deerstalker of Intelligence (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Intelligence (Brown) | 5 | Linen Deerstalker of Intelligence (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Intelligence (Yellow) | 5 | Linen Deerstalker of Intelligence (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Piety | 5 | Linen Deerstalker of Piety | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Piety (Blue) | 5 | Linen Deerstalker of Piety (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Piety (Brown) | 5 | Linen Deerstalker of Piety (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Deerstalker of Piety (Yellow) | 5 | Linen Deerstalker of Piety (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Doublet | 5 | Linen Doublet | Client-crafted at level 43 |
+| ✅ | Linen Doublet (Blue) | 5 | Linen Doublet (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Doublet (Brown) | 5 | Linen Doublet (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Doublet (Yellow) | 5 | Linen Doublet (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Dexterity | 5 | Linen Doublet of Dexterity | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Dexterity (Blue) | 5 | Linen Doublet of Dexterity (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Dexterity (Brown) | 5 | Linen Doublet of Dexterity (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Dexterity (Yellow) | 5 | Linen Doublet of Dexterity (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Strength | 5 | Linen Doublet of Strength | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Strength (Blue) | 5 | Linen Doublet of Strength (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Strength (Brown) | 5 | Linen Doublet of Strength (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Strength (Yellow) | 5 | Linen Doublet of Strength (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Vitality | 5 | Linen Doublet of Vitality | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Vitality (Blue) | 5 | Linen Doublet of Vitality (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Vitality (Brown) | 5 | Linen Doublet of Vitality (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Doublet of Vitality (Yellow) | 5 | Linen Doublet of Vitality (Yellow) | Client-crafted at level 43 |
 | ✅ | Linen Fent | 5 | Linen Fent ×12 | Client-crafted at level 40 |
 | ✅ | Linen Gaiters | 5 | Linen Gaiters | Client-crafted at level 38 |
 | ✅ | Linen Gaiters (Blue) | 5 | Linen Gaiters (Blue) | Client-crafted at level 38 |
@@ -1527,6 +1560,34 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Sleeves (Brown) | 5 | Linen Sleeves (Brown) | Client-crafted at level 41 |
 | ✅ | Linen Sleeves (Pink) | 5 | Linen Sleeves (Pink) | Client-crafted at level 41 |
 | ✅ | Linen Sleeves (Yellow) | 5 | Linen Sleeves (Yellow) | Client-crafted at level 40 |
+| ✅ | Linen Slops | 5 | Linen Slops | Client-crafted at level 42 |
+| ✅ | Linen Slops (Blue) | 5 | Linen Slops (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Slops (Brown) | 5 | Linen Slops (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Slops (Yellow) | 5 | Linen Slops (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Strength | 5 | Linen Slops of Strength | Client-crafted at level 43 |
+| ✅ | Linen Slops of Strength (Blue) | 5 | Linen Slops of Strength (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Strength (Brown) | 5 | Linen Slops of Strength (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Strength (Yellow) | 5 | Linen Slops of Strength (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Vitality | 5 | Linen Slops of Vitality | Client-crafted at level 43 |
+| ✅ | Linen Slops of Vitality (Blue) | 5 | Linen Slops of Vitality (Blue) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Vitality (Brown) | 5 | Linen Slops of Vitality (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Slops of Vitality (Yellow) | 5 | Linen Slops of Vitality (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Slops of the Mind | 5 | Linen Slops of the Mind | Client-crafted at level 42 |
+| ✅ | Linen Slops of the Mind (Blue) | 5 | Linen Slops of the Mind (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Slops of the Mind (Brown) | 5 | Linen Slops of the Mind (Brown) | Client-crafted at level 43 |
+| ✅ | Linen Slops of the Mind (Yellow) | 5 | Linen Slops of the Mind (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Smock | 5 | Linen Smock | Client-crafted at level 42 |
+| ✅ | Linen Smock (Blue) | 5 | Linen Smock (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Smock (Brown) | 5 | Linen Smock (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Smock (Yellow) | 5 | Linen Smock (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Smock of Piety | 5 | Linen Smock of Piety | Client-crafted at level 42 |
+| ✅ | Linen Smock of Piety (Blue) | 5 | Linen Smock of Piety (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Smock of Piety (Brown) | 5 | Linen Smock of Piety (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Smock of Piety (Yellow) | 5 | Linen Smock of Piety (Yellow) | Client-crafted at level 42 |
+| ✅ | Linen Smock of the Mind | 5 | Linen Smock of the Mind | Client-crafted at level 42 |
+| ✅ | Linen Smock of the Mind (Blue) | 5 | Linen Smock of the Mind (Blue) | Client-crafted at level 42 |
+| ✅ | Linen Smock of the Mind (Brown) | 5 | Linen Smock of the Mind (Brown) | Client-crafted at level 42 |
+| ✅ | Linen Smock of the Mind (Yellow) | 5 | Linen Smock of the Mind (Yellow) | Client-crafted at level 42 |
 | ✅ | Linen Trousers | 5 | Linen Trousers | Client-crafted at level 40 |
 | ✅ | Linen Trousers (Blue) | 5 | Linen Trousers (Blue) | Client-crafted at level 40 |
 | ✅ | Linen Wedge Cap | 5 | Linen Wedge Cap | Client-crafted at level 38 |
@@ -1570,23 +1631,67 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Coif of Toiling | 5 | Woolen Coif of Toiling | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Hat | 5 | Woolen Hat | Client-crafted at level 42 |
+| ✅ | Woolen Hat (Grey) | 5 | Woolen Hat (Grey) | Client-crafted at level 42 |
+| ✅ | Woolen Hat (Purple) | 5 | Woolen Hat (Purple) | Client-crafted at level 42 |
+| ✅ | Woolen Hat of Intelligence | 5 | Woolen Hat of Intelligence | Client-crafted at level 42 |
+| ✅ | Woolen Hat of Intelligence (Grey) | 5 | Woolen Hat of Intelligence (Grey) | Client-crafted at level 42 |
+| ✅ | Woolen Hat of Intelligence (Purple) | 5 | Woolen Hat of Intelligence (Purple) | Client-crafted at level 42 |
+| ✅ | Woolen Hat of the Mind | 5 | Woolen Hat of the Mind | Client-crafted at level 42 |
+| ✅ | Woolen Hat of the Mind (Grey) | 5 | Woolen Hat of the Mind (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Hat of the Mind (Purple) | 5 | Woolen Hat of the Mind (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Robe | 5 | Woolen Robe | Client-crafted at level 42 |
+| ✅ | Woolen Robe (Grey) | 5 | Woolen Robe (Grey) | Client-crafted at level 42 |
+| ✅ | Woolen Robe (Purple) | 5 | Woolen Robe (Purple) | Client-crafted at level 42 |
+| ✅ | Woolen Robe of Casting | 5 | Woolen Robe of Casting | Client-crafted at level 42 |
+| ✅ | Woolen Robe of Casting (Grey) | 5 | Woolen Robe of Casting (Grey) | Client-crafted at level 42 |
+| ✅ | Woolen Robe of Casting (Purple) | 5 | Woolen Robe of Casting (Purple) | Client-crafted at level 42 |
+| ✅ | Woolen Robe of the Mind | 5 | Woolen Robe of the Mind | Client-crafted at level 42 |
+| ✅ | Woolen Robe of the Mind (Grey) | 5 | Woolen Robe of the Mind (Grey) | Client-crafted at level 42 |
+| ✅ | Woolen Robe of the Mind (Purple) | 5 | Woolen Robe of the Mind (Purple) | Client-crafted at level 42 |
 | ✅ | Woolen Sarouel | 5 | Woolen Sarouel | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel (Black) | 5 | Woolen Sarouel (Black) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel (Grey) | 5 | Woolen Sarouel (Grey) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel (Purple) | 5 | Woolen Sarouel (Purple) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel (Red) | 5 | Woolen Sarouel (Red) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Invoking | 5 | Woolen Sarouel of Invoking | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Invoking (Black) | 5 | Woolen Sarouel of Invoking (Black) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Invoking (Grey) | 5 | Woolen Sarouel of Invoking (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Invoking (Purple) | 5 | Woolen Sarouel of Invoking (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Invoking (Red) | 5 | Woolen Sarouel of Invoking (Red) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Slaying | 5 | Woolen Sarouel of Slaying | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Slaying (Black) | 5 | Woolen Sarouel of Slaying (Black) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Slaying (Grey) | 5 | Woolen Sarouel of Slaying (Grey) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Slaying (Purple) | 5 | Woolen Sarouel of Slaying (Purple) | Client-crafted at level 41 |
 | ✅ | Woolen Sarouel of Slaying (Red) | 5 | Woolen Sarouel of Slaying (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Toiling | 5 | Woolen Sarouel of Toiling | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Toiling (Black) | 5 | Woolen Sarouel of Toiling (Black) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Toiling (Grey) | 5 | Woolen Sarouel of Toiling (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Toiling (Purple) | 5 | Woolen Sarouel of Toiling (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Sarouel of Toiling (Red) | 5 | Woolen Sarouel of Toiling (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt | 5 | Woolen Shirt | Client-crafted at level 41 |
+| ✅ | Woolen Shirt (Grey) | 5 | Woolen Shirt (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt (Purple) | 5 | Woolen Shirt (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt (Red) | 5 | Woolen Shirt (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt of Invoking | 5 | Woolen Shirt of Invoking | Client-crafted at level 41 |
+| ✅ | Woolen Shirt of Invoking (Grey) | 5 | Woolen Shirt of Invoking (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt of Invoking (Purple) | 5 | Woolen Shirt of Invoking (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Shirt of Invoking (Red) | 5 | Woolen Shirt of Invoking (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Tights | 5 | Woolen Tights | Client-crafted at level 42 |
+| ✅ | Woolen Tights (Black) | 5 | Woolen Tights (Black) | Client-crafted at level 42 |
+| ✅ | Woolen Turban | 5 | Woolen Turban | Client-crafted at level 41 |
+| ✅ | Woolen Turban (Grey) | 5 | Woolen Turban (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Turban (Purple) | 5 | Woolen Turban (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Turban (Red) | 5 | Woolen Turban (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Turban of Invoking | 5 | Woolen Turban of Invoking | Client-crafted at level 41 |
+| ✅ | Woolen Turban of Invoking (Grey) | 5 | Woolen Turban of Invoking (Grey) | Client-crafted at level 41 |
+| ✅ | Woolen Turban of Invoking (Purple) | 5 | Woolen Turban of Invoking (Purple) | Client-crafted at level 41 |
+| ✅ | Woolen Turban of Invoking (Red) | 5 | Woolen Turban of Invoking (Red) | Client-crafted at level 41 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
 | ⬜ | Dated Chef's Apron | 4 | Dated Chef's Apron |  |
 | ⬜ | Dated Chef's Apron (Black) | 4 | Dated Chef's Apron (Black) |  |
 | ⬜ | Dated Chef's Apron (Green) | 4 | Dated Chef's Apron (Green) |  |
 | ⬜ | Dated Chef's Apron (Red) | 4 | Dated Chef's Apron (Red) |  |
-| ⬜ | Dated Chef's Apron (Yellow) | 4 | Dated Chef's Apron (Yellow) |  |
 | ⬜ | Dated Tarred Leather Trousers | 4 | Dated Tarred Leather Trousers |  |
 | ⬜ | Dated Tarred Leather Trousers (Auburn) | 4 | Dated Tarred Leather Trousers (Auburn) |  |
 | ⬜ | Dated Tarred Leather Trousers (Blue) | 4 | Dated Tarred Leather Trousers (Blue) |  |
@@ -1687,66 +1792,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
-| ⬜ | Linen Deerstalker | 5 | Linen Deerstalker |  |
-| ⬜ | Linen Deerstalker (Blue) | 5 | Linen Deerstalker (Blue) |  |
-| ⬜ | Linen Deerstalker (Brown) | 5 | Linen Deerstalker (Brown) |  |
-| ⬜ | Linen Deerstalker (Yellow) | 5 | Linen Deerstalker (Yellow) |  |
-| ⬜ | Linen Deerstalker of Dexterity | 5 | Linen Deerstalker of Dexterity |  |
-| ⬜ | Linen Deerstalker of Dexterity (Blue) | 5 | Linen Deerstalker of Dexterity (Blue) |  |
-| ⬜ | Linen Deerstalker of Dexterity (Brown) | 5 | Linen Deerstalker of Dexterity (Brown) |  |
-| ⬜ | Linen Deerstalker of Dexterity (Yellow) | 5 | Linen Deerstalker of Dexterity (Yellow) |  |
-| ⬜ | Linen Deerstalker of Intelligence | 5 | Linen Deerstalker of Intelligence |  |
-| ⬜ | Linen Deerstalker of Intelligence (Blue) | 5 | Linen Deerstalker of Intelligence (Blue) |  |
-| ⬜ | Linen Deerstalker of Intelligence (Brown) | 5 | Linen Deerstalker of Intelligence (Brown) |  |
-| ⬜ | Linen Deerstalker of Intelligence (Yellow) | 5 | Linen Deerstalker of Intelligence (Yellow) |  |
-| ⬜ | Linen Deerstalker of Piety | 5 | Linen Deerstalker of Piety |  |
-| ⬜ | Linen Deerstalker of Piety (Blue) | 5 | Linen Deerstalker of Piety (Blue) |  |
-| ⬜ | Linen Deerstalker of Piety (Brown) | 5 | Linen Deerstalker of Piety (Brown) |  |
-| ⬜ | Linen Deerstalker of Piety (Yellow) | 5 | Linen Deerstalker of Piety (Yellow) |  |
-| ⬜ | Linen Doublet | 5 | Linen Doublet |  |
-| ⬜ | Linen Doublet (Blue) | 5 | Linen Doublet (Blue) |  |
-| ⬜ | Linen Doublet (Brown) | 5 | Linen Doublet (Brown) |  |
-| ⬜ | Linen Doublet (Yellow) | 5 | Linen Doublet (Yellow) |  |
-| ⬜ | Linen Doublet of Dexterity | 5 | Linen Doublet of Dexterity |  |
-| ⬜ | Linen Doublet of Dexterity (Blue) | 5 | Linen Doublet of Dexterity (Blue) |  |
-| ⬜ | Linen Doublet of Dexterity (Brown) | 5 | Linen Doublet of Dexterity (Brown) |  |
-| ⬜ | Linen Doublet of Dexterity (Yellow) | 5 | Linen Doublet of Dexterity (Yellow) |  |
-| ⬜ | Linen Doublet of Strength | 5 | Linen Doublet of Strength |  |
-| ⬜ | Linen Doublet of Strength (Blue) | 5 | Linen Doublet of Strength (Blue) |  |
-| ⬜ | Linen Doublet of Strength (Brown) | 5 | Linen Doublet of Strength (Brown) |  |
-| ⬜ | Linen Doublet of Strength (Yellow) | 5 | Linen Doublet of Strength (Yellow) |  |
-| ⬜ | Linen Doublet of Vitality | 5 | Linen Doublet of Vitality |  |
-| ⬜ | Linen Doublet of Vitality (Blue) | 5 | Linen Doublet of Vitality (Blue) |  |
-| ⬜ | Linen Doublet of Vitality (Brown) | 5 | Linen Doublet of Vitality (Brown) |  |
-| ⬜ | Linen Doublet of Vitality (Yellow) | 5 | Linen Doublet of Vitality (Yellow) |  |
-| ⬜ | Linen Slops | 5 | Linen Slops |  |
-| ⬜ | Linen Slops (Blue) | 5 | Linen Slops (Blue) |  |
-| ⬜ | Linen Slops (Brown) | 5 | Linen Slops (Brown) |  |
-| ⬜ | Linen Slops (Yellow) | 5 | Linen Slops (Yellow) |  |
-| ⬜ | Linen Slops of Strength | 5 | Linen Slops of Strength |  |
-| ⬜ | Linen Slops of Strength (Blue) | 5 | Linen Slops of Strength (Blue) |  |
-| ⬜ | Linen Slops of Strength (Brown) | 5 | Linen Slops of Strength (Brown) |  |
-| ⬜ | Linen Slops of Strength (Yellow) | 5 | Linen Slops of Strength (Yellow) |  |
-| ⬜ | Linen Slops of Vitality | 5 | Linen Slops of Vitality |  |
-| ⬜ | Linen Slops of Vitality (Blue) | 5 | Linen Slops of Vitality (Blue) |  |
-| ⬜ | Linen Slops of Vitality (Brown) | 5 | Linen Slops of Vitality (Brown) |  |
-| ⬜ | Linen Slops of Vitality (Yellow) | 5 | Linen Slops of Vitality (Yellow) |  |
-| ⬜ | Linen Slops of the Mind | 5 | Linen Slops of the Mind |  |
-| ⬜ | Linen Slops of the Mind (Blue) | 5 | Linen Slops of the Mind (Blue) |  |
-| ⬜ | Linen Slops of the Mind (Brown) | 5 | Linen Slops of the Mind (Brown) |  |
-| ⬜ | Linen Slops of the Mind (Yellow) | 5 | Linen Slops of the Mind (Yellow) |  |
-| ⬜ | Linen Smock | 5 | Linen Smock |  |
-| ⬜ | Linen Smock (Blue) | 5 | Linen Smock (Blue) |  |
-| ⬜ | Linen Smock (Brown) | 5 | Linen Smock (Brown) |  |
-| ⬜ | Linen Smock (Yellow) | 5 | Linen Smock (Yellow) |  |
-| ⬜ | Linen Smock of Piety | 5 | Linen Smock of Piety |  |
-| ⬜ | Linen Smock of Piety (Blue) | 5 | Linen Smock of Piety (Blue) |  |
-| ⬜ | Linen Smock of Piety (Brown) | 5 | Linen Smock of Piety (Brown) |  |
-| ⬜ | Linen Smock of Piety (Yellow) | 5 | Linen Smock of Piety (Yellow) |  |
-| ⬜ | Linen Smock of the Mind | 5 | Linen Smock of the Mind |  |
-| ⬜ | Linen Smock of the Mind (Blue) | 5 | Linen Smock of the Mind (Blue) |  |
-| ⬜ | Linen Smock of the Mind (Brown) | 5 | Linen Smock of the Mind (Brown) |  |
-| ⬜ | Linen Smock of the Mind (Yellow) | 5 | Linen Smock of the Mind (Yellow) |  |
 | ⬜ | Militia Leggings | 5 | Militia Leggings |  |
 | ⬜ | Ranger's Hat | 5 | Ranger's Hat |  |
 | ⬜ | Ranger's Hat (Red) | 5 | Ranger's Hat (Red) |  |
@@ -1854,43 +1899,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Halfgloves of Vitality (Black) | 5 | Woolen Halfgloves of Vitality (Black) |  |
 | ⬜ | Woolen Halfgloves of Vitality (Grey) | 5 | Woolen Halfgloves of Vitality (Grey) |  |
 | ⬜ | Woolen Halfgloves of Vitality (Purple) | 5 | Woolen Halfgloves of Vitality (Purple) |  |
-| ⬜ | Woolen Hat | 5 | Woolen Hat |  |
-| ⬜ | Woolen Hat (Grey) | 5 | Woolen Hat (Grey) |  |
-| ⬜ | Woolen Hat (Purple) | 5 | Woolen Hat (Purple) |  |
-| ⬜ | Woolen Hat of Intelligence | 5 | Woolen Hat of Intelligence |  |
-| ⬜ | Woolen Hat of Intelligence (Grey) | 5 | Woolen Hat of Intelligence (Grey) |  |
-| ⬜ | Woolen Hat of Intelligence (Purple) | 5 | Woolen Hat of Intelligence (Purple) |  |
-| ⬜ | Woolen Hat of the Mind | 5 | Woolen Hat of the Mind |  |
-| ⬜ | Woolen Hat of the Mind (Grey) | 5 | Woolen Hat of the Mind (Grey) |  |
-| ⬜ | Woolen Hat of the Mind (Purple) | 5 | Woolen Hat of the Mind (Purple) |  |
 | ⬜ | Woolen Kecks | 5 | Woolen Kecks |  |
 | ⬜ | Woolen Kecks (Red) | 5 | Woolen Kecks (Red) |  |
-| ⬜ | Woolen Robe | 5 | Woolen Robe |  |
-| ⬜ | Woolen Robe (Grey) | 5 | Woolen Robe (Grey) |  |
-| ⬜ | Woolen Robe (Purple) | 5 | Woolen Robe (Purple) |  |
-| ⬜ | Woolen Robe of Casting | 5 | Woolen Robe of Casting |  |
-| ⬜ | Woolen Robe of Casting (Grey) | 5 | Woolen Robe of Casting (Grey) |  |
-| ⬜ | Woolen Robe of Casting (Purple) | 5 | Woolen Robe of Casting (Purple) |  |
-| ⬜ | Woolen Robe of the Mind | 5 | Woolen Robe of the Mind |  |
-| ⬜ | Woolen Robe of the Mind (Grey) | 5 | Woolen Robe of the Mind (Grey) |  |
-| ⬜ | Woolen Robe of the Mind (Purple) | 5 | Woolen Robe of the Mind (Purple) |  |
-| ⬜ | Woolen Sarouel of Invoking (Black) | 5 | Woolen Sarouel of Invoking (Black) |  |
-| ⬜ | Woolen Sarouel of Invoking (Grey) | 5 | Woolen Sarouel of Invoking (Grey) |  |
-| ⬜ | Woolen Sarouel of Invoking (Purple) | 5 | Woolen Sarouel of Invoking (Purple) |  |
-| ⬜ | Woolen Sarouel of Invoking (Red) | 5 | Woolen Sarouel of Invoking (Red) |  |
-| ⬜ | Woolen Sarouel of Toiling | 5 | Woolen Sarouel of Toiling |  |
-| ⬜ | Woolen Sarouel of Toiling (Black) | 5 | Woolen Sarouel of Toiling (Black) |  |
-| ⬜ | Woolen Sarouel of Toiling (Grey) | 5 | Woolen Sarouel of Toiling (Grey) |  |
-| ⬜ | Woolen Sarouel of Toiling (Purple) | 5 | Woolen Sarouel of Toiling (Purple) |  |
-| ⬜ | Woolen Sarouel of Toiling (Red) | 5 | Woolen Sarouel of Toiling (Red) |  |
-| ⬜ | Woolen Shirt | 5 | Woolen Shirt |  |
-| ⬜ | Woolen Shirt (Grey) | 5 | Woolen Shirt (Grey) |  |
-| ⬜ | Woolen Shirt (Purple) | 5 | Woolen Shirt (Purple) |  |
-| ⬜ | Woolen Shirt (Red) | 5 | Woolen Shirt (Red) |  |
-| ⬜ | Woolen Shirt of Invoking | 5 | Woolen Shirt of Invoking |  |
-| ⬜ | Woolen Shirt of Invoking (Grey) | 5 | Woolen Shirt of Invoking (Grey) |  |
-| ⬜ | Woolen Shirt of Invoking (Purple) | 5 | Woolen Shirt of Invoking (Purple) |  |
-| ⬜ | Woolen Shirt of Invoking (Red) | 5 | Woolen Shirt of Invoking (Red) |  |
 | ⬜ | Woolen Smock | 5 | Woolen Smock |  |
 | ⬜ | Woolen Smock (Black) | 5 | Woolen Smock (Black) |  |
 | ⬜ | Woolen Smock (Grey) | 5 | Woolen Smock (Grey) |  |
@@ -1906,18 +1916,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Smock of the Mind (Grey) | 5 | Woolen Smock of the Mind (Grey) |  |
 | ⬜ | Woolen Smock of the Mind (Purple) | 5 | Woolen Smock of the Mind (Purple) |  |
 | ⬜ | Woolen Smock of the Mind (Red) | 5 | Woolen Smock of the Mind (Red) |  |
-| ⬜ | Woolen Tights | 5 | Woolen Tights |  |
-| ⬜ | Woolen Tights (Black) | 5 | Woolen Tights (Black) |  |
 | ⬜ | Woolen Trousers | 5 | Woolen Trousers |  |
 | ⬜ | Woolen Trousers (Purple) | 5 | Woolen Trousers (Purple) |  |
-| ⬜ | Woolen Turban | 5 | Woolen Turban |  |
-| ⬜ | Woolen Turban (Grey) | 5 | Woolen Turban (Grey) |  |
-| ⬜ | Woolen Turban (Purple) | 5 | Woolen Turban (Purple) |  |
-| ⬜ | Woolen Turban (Red) | 5 | Woolen Turban (Red) |  |
-| ⬜ | Woolen Turban of Invoking | 5 | Woolen Turban of Invoking |  |
-| ⬜ | Woolen Turban of Invoking (Grey) | 5 | Woolen Turban of Invoking (Grey) |  |
-| ⬜ | Woolen Turban of Invoking (Purple) | 5 | Woolen Turban of Invoking (Purple) |  |
-| ⬜ | Woolen Turban of Invoking (Red) | 5 | Woolen Turban of Invoking (Red) |  |
 | ⬜ | Woolen Work Gloves | 5 | Woolen Work Gloves |  |
 | ⬜ | Woolen Work Gloves (Black) | 5 | Woolen Work Gloves (Black) |  |
 | ⬜ | Woolen Work Gloves (Grey) | 5 | Woolen Work Gloves (Grey) |  |
