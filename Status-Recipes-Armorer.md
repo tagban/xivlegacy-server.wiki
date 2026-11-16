@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-183 of 401 working.
+299 of 401 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -106,15 +106,34 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Assault Sallet | 3 | Dated Assault Sallet | Client-crafted at level 24 |
 | ✅ | Dated Brass Tassets | 3 | Dated Brass Tassets | Client-crafted at level 30 |
 | ✅ | Dated Bronze Buckler | 3 | Dated Bronze Buckler | Client-crafted at level 15 |
+| ✅ | Dated Bronze Celata | 3 | Dated Bronze Celata | Client-crafted at level 34 |
+| ✅ | Dated Bronze Cuirass | 3 | Dated Bronze Cuirass | Client-crafted at level 34 |
+| ✅ | Dated Bronze Cuirass (Auburn) | 3 | Dated Bronze Cuirass (Auburn) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Cuirass (Blue) | 3 | Dated Bronze Cuirass (Blue) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Cuirass (Brown) | 3 | Dated Bronze Cuirass (Brown) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Cuirass (Pink) | 3 | Dated Bronze Cuirass (Pink) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Gauntlets | 3 | Dated Bronze Gauntlets | Client-crafted at level 34 |
+| ✅ | Dated Bronze Gauntlets (Auburn) | 3 | Dated Bronze Gauntlets (Auburn) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Gauntlets (Blue) | 3 | Dated Bronze Gauntlets (Blue) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Gauntlets (Brown) | 3 | Dated Bronze Gauntlets (Brown) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Gauntlets (Pink) | 3 | Dated Bronze Gauntlets (Pink) | Client-crafted at level 34 |
 | ✅ | Dated Bronze Haubergeon | 3 | Dated Bronze Haubergeon | Client-crafted at level 27 |
 | ✅ | Dated Bronze Haubergeon (Blue) | 3 | Dated Bronze Haubergeon (Blue) | Client-crafted at level 27 |
 | ✅ | Dated Bronze Haubergeon (Green) | 3 | Dated Bronze Haubergeon (Green) | Client-crafted at level 27 |
 | ✅ | Dated Bronze Haubergeon (Red) | 3 | Dated Bronze Haubergeon (Red) | Client-crafted at level 27 |
 | ✅ | Dated Bronze Haubergeon (Yellow) | 3 | Dated Bronze Haubergeon (Yellow) | Client-crafted at level 27 |
+| ✅ | Dated Bronze Sabatons | 3 | Dated Bronze Sabatons | Client-crafted at level 34 |
+| ✅ | Dated Bronze Sabatons (Auburn) | 3 | Dated Bronze Sabatons (Auburn) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Sabatons (Blue) | 3 | Dated Bronze Sabatons (Blue) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Sabatons (Brown) | 3 | Dated Bronze Sabatons (Brown) | Client-crafted at level 34 |
+| ✅ | Dated Bronze Sabatons (Pink) | 3 | Dated Bronze Sabatons (Pink) | Client-crafted at level 34 |
 | ✅ | Dated Bronze Scale Mail | 3 | Dated Bronze Scale Mail | Client-crafted at level 19 |
 | ✅ | Dated Bronze Scutum | 3 | Dated Bronze Scutum | Client-crafted at level 27 |
 | ✅ | Dated Iron Alembic | 3 | Dated Iron Alembic | Client-crafted at level 21 |
+| ✅ | Dated Iron Barbut | 3 | Dated Iron Barbut | Client-crafted at level 31 |
+| ✅ | Dated Iron Chain Coif | 3 | Dated Iron Chain Coif | Client-crafted at level 34 |
 | ✅ | Dated Iron Hoplon | 3 | Dated Iron Hoplon | Client-crafted at level 27 |
+| ✅ | Dated Iron Mitt Gauntlets | 3 | Dated Iron Mitt Gauntlets | Client-crafted at level 31 |
 | ✅ | Dated Royal Kitchens Skillet | 3 | Dated Royal Kitchens Skillet | Client-crafted at level 21 |
 | ✅ | Dated Tin Alembic | 3 | Dated Tin Alembic | Client-crafted at level 16 |
 | ✅ | Dated White Skillet | 3 | Dated White Skillet | Client-crafted at level 16 |
@@ -156,32 +175,98 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Celata | 3 | Vintage Celata | Client-crafted at level 30 |
 | ✅ | Vintage Celata | 3 | Vintage Celata | Client-crafted at level 30 |
 | ✅ | Bull Hoplon | 4 | Bull Hoplon | Client-crafted at level 30 |
+| ✅ | Cobalt Ingot | 4 | Cobalt Ingot | Client-crafted at level 43 |
+| ✅ | Cobalt Ingot | 4 | Cobalt Ingot ×3 | Client-crafted at level 43 |
 | ✅ | Darksilver Buckle | 4 | Darksilver Buckle ×12 | Client-crafted at level 27 |
 | ✅ | Darksilver Square | 4 | Darksilver Square ×12 | Client-crafted at level 27 |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
+| ✅ | Dated Armored Caligae | 4 | Dated Armored Caligae | Client-crafted at level 43 |
+| ✅ | Dated Armored Caligae (Black) | 4 | Dated Armored Caligae (Black) | Client-crafted at level 43 |
+| ✅ | Dated Armored Caligae (Green) | 4 | Dated Armored Caligae (Green) | Client-crafted at level 43 |
+| ✅ | Dated Armored Caligae (Ochre) | 4 | Dated Armored Caligae (Ochre) | Client-crafted at level 43 |
+| ✅ | Dated Armored Caligae (Red) | 4 | Dated Armored Caligae (Red) | Client-crafted at level 43 |
 | ✅ | Dated Bronze Elmo | 4 | Dated Bronze Elmo | Client-crafted at level 20 |
+| ✅ | Dated Cavalry Chain Coif | 4 | Dated Cavalry Chain Coif | Client-crafted at level 43 |
+| ✅ | Dated Cavalry Chain Coif (Black) | 4 | Dated Cavalry Chain Coif (Black) | Client-crafted at level 43 |
+| ✅ | Dated Cavalry Chain Coif (Green) | 4 | Dated Cavalry Chain Coif (Green) | Client-crafted at level 43 |
+| ✅ | Dated Cavalry Chain Coif (Ochre) | 4 | Dated Cavalry Chain Coif (Ochre) | Client-crafted at level 43 |
+| ✅ | Dated Cavalry Chain Coif (Red) | 4 | Dated Cavalry Chain Coif (Red) | Client-crafted at level 43 |
 | ✅ | Dated Conical Alembic | 4 | Dated Conical Alembic | Client-crafted at level 31 |
+| ✅ | Dated Iron Celata | 4 | Dated Iron Celata | Client-crafted at level 43 |
+| ✅ | Dated Iron Celata (Brown) | 4 | Dated Iron Celata (Brown) | Client-crafted at level 43 |
+| ✅ | Dated Iron Celata (Green) | 4 | Dated Iron Celata (Green) | Client-crafted at level 43 |
+| ✅ | Dated Iron Frypan | 4 | Dated Iron Frypan | Client-crafted at level 31 |
+| ✅ | Dated Iron Haubergeon | 4 | Dated Iron Haubergeon | Client-crafted at level 37 |
+| ✅ | Dated Iron Haubergeon (Auburn) | 4 | Dated Iron Haubergeon (Auburn) | Client-crafted at level 37 |
+| ✅ | Dated Iron Haubergeon (Blue) | 4 | Dated Iron Haubergeon (Blue) | Client-crafted at level 37 |
+| ✅ | Dated Iron Haubergeon (Brown) | 4 | Dated Iron Haubergeon (Brown) | Client-crafted at level 37 |
+| ✅ | Dated Iron Haubergeon (Pink) | 4 | Dated Iron Haubergeon (Pink) | Client-crafted at level 37 |
 | ✅ | Dated Iron Mortar | 4 | Dated Iron Mortar | Client-crafted at level 27 |
+| ✅ | Dated Iron Pelta | 4 | Dated Iron Pelta | Client-crafted at level 37 |
+| ✅ | Dated Iron Plate Belt | 4 | Dated Iron Plate Belt | Client-crafted at level 43 |
+| ✅ | Dated Iron Plate Belt (Brown) | 4 | Dated Iron Plate Belt (Brown) | Client-crafted at level 43 |
+| ✅ | Dated Iron Plate Belt (Green) | 4 | Dated Iron Plate Belt (Green) | Client-crafted at level 43 |
+| ✅ | Dated Iron Sallet | 4 | Dated Iron Sallet | Client-crafted at level 34 |
+| ✅ | Dated Iron Scutum | 4 | Dated Iron Scutum | Client-crafted at level 37 |
+| ✅ | Dated Iron Sollerets | 4 | Dated Iron Sollerets | Client-crafted at level 37 |
 | ✅ | Dated Ironclad Bronze Buckler | 4 | Dated Ironclad Bronze Buckler | Client-crafted at level 21 |
+| ✅ | Dated Lantern Shield | 4 | Dated Lantern Shield | Client-crafted at level 34 |
 | ✅ | Dated Mercenary's Chainmail | 4 | Dated Mercenary's Chainmail | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Blue) | 4 | Dated Mercenary's Chainmail (Blue) | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Green) | 4 | Dated Mercenary's Chainmail (Green) | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Red) | 4 | Dated Mercenary's Chainmail (Red) | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Yellow) | 4 | Dated Mercenary's Chainmail (Yellow) | Client-crafted at level 31 |
-| ✅ | Electrum Plate | 4 | Electrum Plate | Client-tested (Armorer 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Dated Reinforced Iron Mitt Gauntlets | 4 | Dated Reinforced Iron Mitt Gauntlets | Client-crafted at level 43 |
+| ✅ | Electrum Plate | 4 | Electrum Plate | Client-crafted at level 43 |
+| ✅ | Electrum Square | 4 | Electrum Square ×12 | Client-crafted at level 43 |
+| ✅ | Electrum Wire | 4 | Electrum Wire ×12 | Client-crafted at level 43 |
 | ✅ | Iron Barbut Visor | 4 | Iron Barbut Visor | Client-crafted at level 21 |
 | ✅ | Iron Celata Visor | 4 | Iron Celata Visor | Client-crafted at level 20 |
-| ✅ | Mythril Rings | 4 | Mythril Rings | Client-tested (Armorer 31-40, recipe level 40): materials and crystals used, item received, exp granted. |
+| ✅ | Mythril Ingot | 4 | Mythril Ingot | Client-crafted at level 40 |
+| ✅ | Mythril Ingot | 4 | Mythril Ingot ×3 | Client-crafted at level 40 |
+| ✅ | Mythril Plate | 4 | Mythril Plate | Client-crafted at level 40 |
+| ✅ | Mythril Plate | 4 | Mythril Plate ×3 | Client-crafted at level 40 |
+| ✅ | Mythril Rings | 4 | Mythril Rings | Client-crafted at level 40 |
+| ✅ | Mythril Rings | 4 | Mythril Rings ×3 | Client-crafted at level 40 |
+| ✅ | Mythril Rivets | 4 | Mythril Rivets ×3 | Client-crafted at level 40 |
+| ✅ | Silver Alembic | 4 | Silver Alembic | Client-crafted at level 34 |
 | ✅ | Silver Toes | 4 | Silver Toes | Client-crafted at level 27 |
+| ✅ | Steel Barbut | 4 | Steel Barbut | Client-crafted at level 37 |
 | ✅ | Steel Chainmail | 4 | Steel Chainmail | Client-crafted at level 30 |
 | ✅ | Steel Chainmail (Yellow) | 4 | Steel Chainmail (Yellow) | Client-crafted at level 30 |
+| ✅ | Steel Mitt Gauntlets | 4 | Steel Mitt Gauntlets | Client-crafted at level 37 |
 | ✅ | Steel Sallet | 4 | Steel Sallet | Client-crafted at level 30 |
 | ✅ | Steel Sallet (Green) | 4 | Steel Sallet (Green) | Client-crafted at level 30 |
 | ✅ | Steel Tassets | 4 | Steel Tassets | Client-crafted at level 30 |
 | ✅ | Steel Vambraces | 4 | Steel Vambraces | Client-crafted at level 31 |
 | ✅ | Steel Vambraces (Red) | 4 | Steel Vambraces (Red) | Client-crafted at level 31 |
+| ✅ | Steel-plated Caligae | 4 | Steel-plated Caligae | Client-crafted at level 37 |
+| ✅ | Steel-plated Caligae (Blue) | 4 | Steel-plated Caligae (Blue) | Client-crafted at level 37 |
 | ✅ | Steel-plated Jackboots | 4 | Steel-plated Jackboots | Client-crafted at level 30 |
 | ✅ | Steel-plated Jackboots (Black) | 4 | Steel-plated Jackboots (Black) | Client-crafted at level 30 |
+| ✅ | Vintage Buckler | 4 | Vintage Buckler | Client-crafted at level 34 |
+| ✅ | Vintage Buckler | 4 | Vintage Buckler | Client-crafted at level 34 |
+| ✅ | Vintage Scutum | 4 | Vintage Scutum | Client-crafted at level 40 |
+| ✅ | Vintage Scutum | 4 | Vintage Scutum | Client-crafted at level 40 |
+| ✅ | White Skillet | 4 | White Skillet | Client-crafted at level 34 |
+| ✅ | Bladed Lantern Shield | 5 | Bladed Lantern Shield | Client-crafted at level 37 |
+| ✅ | Dated Bomb Frypan | 5 | Dated Bomb Frypan | Client-crafted at level 40 |
 | ✅ | Dated Brass Elmo | 5 | Dated Brass Elmo | Client-crafted at level 30 |
+| ✅ | Dated Cavalier's Chainmail | 5 | Dated Cavalier's Chainmail | Client-crafted at level 40 |
+| ✅ | Dated Cavalier's Chainmail (Auburn) | 5 | Dated Cavalier's Chainmail (Auburn) | Client-crafted at level 40 |
+| ✅ | Dated Cavalier's Chainmail (Blue) | 5 | Dated Cavalier's Chainmail (Blue) | Client-crafted at level 40 |
+| ✅ | Dated Cavalier's Chainmail (Brown) | 5 | Dated Cavalier's Chainmail (Brown) | Client-crafted at level 40 |
+| ✅ | Dated Cavalier's Chainmail (Pink) | 5 | Dated Cavalier's Chainmail (Pink) | Client-crafted at level 40 |
+| ✅ | Dated Iron Tassets | 5 | Dated Iron Tassets | Client-crafted at level 40 |
+| ✅ | Dated Silver Alembic | 5 | Dated Silver Alembic | Client-crafted at level 40 |
+| ✅ | Dated Steel Mortar | 5 | Dated Steel Mortar | Client-crafted at level 37 |
+| ✅ | Dated Steel Skillet | 5 | Dated Steel Skillet | Client-crafted at level 37 |
+| ✅ | Dated Visored Barbut | 5 | Dated Visored Barbut | Client-crafted at level 43 |
+| ✅ | Electrum Buckle | 5 | Electrum Buckle ×12 | Client-crafted at level 40 |
+| ✅ | Horn Scale Mail | 5 | Horn Scale Mail | Client-crafted at level 40 |
+| ✅ | Horn Scale Mail (White) | 5 | Horn Scale Mail (White) | Client-crafted at level 40 |
 | ✅ | Iron Backplate | 5 | Iron Backplate | Client-crafted at level 30 |
 | ✅ | Iron Breastplate | 5 | Iron Breastplate | Client-crafted at level 30 |
 | ✅ | Iron Couters | 5 | Iron Couters | Client-crafted at level 30 |
@@ -190,78 +275,38 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Iron Neck Guard | 5 | Iron Neck Guard | Client-crafted at level 30 |
 | ✅ | Iron Poleyns | 5 | Iron Poleyns | Client-crafted at level 30 |
 | ✅ | Iron Rerebraces | 5 | Iron Rerebraces | Client-crafted at level 30 |
+| ✅ | Mythril Alembic | 5 | Mythril Alembic | Client-crafted at level 37 |
+| ✅ | Mythril Barbut | 5 | Mythril Barbut | Client-crafted at level 40 |
+| ✅ | Mythril Chain Coif | 5 | Mythril Chain Coif | Client-crafted at level 43 |
+| ✅ | Mythril Chain Coif (Black) | 5 | Mythril Chain Coif (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Elmo | 5 | Mythril Elmo | Client-crafted at level 40 |
+| ✅ | Mythril Haubergeon | 5 | Mythril Haubergeon | Client-crafted at level 43 |
+| ✅ | Mythril Haubergeon (Black) | 5 | Mythril Haubergeon (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Mesail | 5 | Mythril Mesail | Client-crafted at level 40 |
+| ✅ | Mythril Mitt Gauntlets | 5 | Mythril Mitt Gauntlets | Client-crafted at level 40 |
+| ✅ | Mythril Sollerets | 5 | Mythril Sollerets | Client-crafted at level 43 |
+| ✅ | Mythril Sollerets (Black) | 5 | Mythril Sollerets (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Square | 5 | Mythril Square ×12 | Client-crafted at level 40 |
+| ✅ | Mythril Vambraces | 5 | Mythril Vambraces | Client-crafted at level 40 |
+| ✅ | Mythril Vambraces (Red) | 5 | Mythril Vambraces (Red) | Client-crafted at level 40 |
+| ✅ | Mythril Wire | 5 | Mythril Wire ×12 | Client-crafted at level 40 |
+| ✅ | Mythril-plated Caligae | 5 | Mythril-plated Caligae | Client-crafted at level 40 |
+| ✅ | Mythril-plated Caligae (Brown) | 5 | Mythril-plated Caligae (Brown) | Client-crafted at level 40 |
+| ✅ | Mythril-plated Jackboots | 5 | Mythril-plated Jackboots | Client-crafted at level 40 |
+| ✅ | Mythril-plated Jackboots (White) | 5 | Mythril-plated Jackboots (White) | Client-crafted at level 40 |
+| ✅ | Reinforced Mythril Elmo | 5 | Reinforced Mythril Elmo | Client-crafted at level 43 |
+| ✅ | Steel Celata (Blue) | 5 | Steel Celata (Blue) | Client-crafted at level 37 |
+| ✅ | Steel Cuirass | 5 | Steel Cuirass | Client-crafted at level 37 |
+| ✅ | Steel Cuirass (Blue) | 5 | Steel Cuirass (Blue) | Client-crafted at level 37 |
+| ✅ | Steel Frypan | 5 | Steel Frypan | Client-crafted at level 37 |
+| ✅ | Steel Gauntlets | 5 | Steel Gauntlets | Client-crafted at level 37 |
+| ✅ | Steel Gauntlets (Blue) | 5 | Steel Gauntlets (Blue) | Client-crafted at level 37 |
+| ✅ | Steel Plate Belt | 5 | Steel Plate Belt | Client-crafted at level 37 |
+| ✅ | Steel Sabatons | 5 | Steel Sabatons | Client-crafted at level 37 |
+| ✅ | Steel Sabatons (Blue) | 5 | Steel Sabatons (Blue) | Client-crafted at level 37 |
 | ✅ | Steel Square | 5 | Steel Square ×12 | Client-crafted at level 30 |
-| ⬜ | Dated Bronze Celata | 3 | Dated Bronze Celata |  |
-| ⬜ | Dated Bronze Cuirass | 3 | Dated Bronze Cuirass |  |
-| ⬜ | Dated Bronze Cuirass (Auburn) | 3 | Dated Bronze Cuirass (Auburn) |  |
-| ⬜ | Dated Bronze Cuirass (Blue) | 3 | Dated Bronze Cuirass (Blue) |  |
-| ⬜ | Dated Bronze Cuirass (Brown) | 3 | Dated Bronze Cuirass (Brown) |  |
-| ⬜ | Dated Bronze Cuirass (Pink) | 3 | Dated Bronze Cuirass (Pink) |  |
-| ⬜ | Dated Bronze Gauntlets | 3 | Dated Bronze Gauntlets |  |
-| ⬜ | Dated Bronze Gauntlets (Auburn) | 3 | Dated Bronze Gauntlets (Auburn) |  |
-| ⬜ | Dated Bronze Gauntlets (Blue) | 3 | Dated Bronze Gauntlets (Blue) |  |
-| ⬜ | Dated Bronze Gauntlets (Brown) | 3 | Dated Bronze Gauntlets (Brown) |  |
-| ⬜ | Dated Bronze Gauntlets (Pink) | 3 | Dated Bronze Gauntlets (Pink) |  |
-| ⬜ | Dated Bronze Sabatons | 3 | Dated Bronze Sabatons |  |
-| ⬜ | Dated Bronze Sabatons (Auburn) | 3 | Dated Bronze Sabatons (Auburn) |  |
-| ⬜ | Dated Bronze Sabatons (Blue) | 3 | Dated Bronze Sabatons (Blue) |  |
-| ⬜ | Dated Bronze Sabatons (Brown) | 3 | Dated Bronze Sabatons (Brown) |  |
-| ⬜ | Dated Bronze Sabatons (Pink) | 3 | Dated Bronze Sabatons (Pink) |  |
-| ⬜ | Dated Iron Barbut | 3 | Dated Iron Barbut |  |
-| ⬜ | Dated Iron Chain Coif | 3 | Dated Iron Chain Coif |  |
-| ⬜ | Dated Iron Mitt Gauntlets | 3 | Dated Iron Mitt Gauntlets |  |
-| ⬜ | Cobalt Ingot | 4 | Cobalt Ingot |  |
-| ⬜ | Cobalt Ingot | 4 | Cobalt Ingot ×3 |  |
-| ⬜ | Darksteel Nugget | 4 | Darksteel Nugget |  |
-| ⬜ | Darksteel Nugget | 4 | Darksteel Nugget |  |
-| ⬜ | Darksteel Nugget | 4 | Darksteel Nugget |  |
-| ⬜ | Dated Armored Caligae | 4 | Dated Armored Caligae |  |
-| ⬜ | Dated Armored Caligae (Black) | 4 | Dated Armored Caligae (Black) |  |
-| ⬜ | Dated Armored Caligae (Green) | 4 | Dated Armored Caligae (Green) |  |
-| ⬜ | Dated Armored Caligae (Ochre) | 4 | Dated Armored Caligae (Ochre) |  |
-| ⬜ | Dated Armored Caligae (Red) | 4 | Dated Armored Caligae (Red) |  |
-| ⬜ | Dated Cavalry Chain Coif | 4 | Dated Cavalry Chain Coif |  |
-| ⬜ | Dated Cavalry Chain Coif (Black) | 4 | Dated Cavalry Chain Coif (Black) |  |
-| ⬜ | Dated Cavalry Chain Coif (Green) | 4 | Dated Cavalry Chain Coif (Green) |  |
-| ⬜ | Dated Cavalry Chain Coif (Ochre) | 4 | Dated Cavalry Chain Coif (Ochre) |  |
-| ⬜ | Dated Cavalry Chain Coif (Red) | 4 | Dated Cavalry Chain Coif (Red) |  |
-| ⬜ | Dated Iron Celata | 4 | Dated Iron Celata |  |
-| ⬜ | Dated Iron Celata (Brown) | 4 | Dated Iron Celata (Brown) |  |
-| ⬜ | Dated Iron Celata (Green) | 4 | Dated Iron Celata (Green) |  |
-| ⬜ | Dated Iron Frypan | 4 | Dated Iron Frypan |  |
-| ⬜ | Dated Iron Haubergeon | 4 | Dated Iron Haubergeon |  |
-| ⬜ | Dated Iron Haubergeon (Auburn) | 4 | Dated Iron Haubergeon (Auburn) |  |
-| ⬜ | Dated Iron Haubergeon (Blue) | 4 | Dated Iron Haubergeon (Blue) |  |
-| ⬜ | Dated Iron Haubergeon (Brown) | 4 | Dated Iron Haubergeon (Brown) |  |
-| ⬜ | Dated Iron Haubergeon (Pink) | 4 | Dated Iron Haubergeon (Pink) |  |
-| ⬜ | Dated Iron Pelta | 4 | Dated Iron Pelta |  |
-| ⬜ | Dated Iron Plate Belt | 4 | Dated Iron Plate Belt |  |
-| ⬜ | Dated Iron Plate Belt (Brown) | 4 | Dated Iron Plate Belt (Brown) |  |
-| ⬜ | Dated Iron Plate Belt (Green) | 4 | Dated Iron Plate Belt (Green) |  |
-| ⬜ | Dated Iron Sallet | 4 | Dated Iron Sallet |  |
-| ⬜ | Dated Iron Scutum | 4 | Dated Iron Scutum |  |
-| ⬜ | Dated Iron Sollerets | 4 | Dated Iron Sollerets |  |
-| ⬜ | Dated Lantern Shield | 4 | Dated Lantern Shield |  |
-| ⬜ | Dated Reinforced Iron Mitt Gauntlets | 4 | Dated Reinforced Iron Mitt Gauntlets |  |
-| ⬜ | Electrum Square | 4 | Electrum Square ×12 |  |
-| ⬜ | Electrum Wire | 4 | Electrum Wire ×12 |  |
-| ⬜ | Mythril Ingot | 4 | Mythril Ingot |  |
-| ⬜ | Mythril Ingot | 4 | Mythril Ingot ×3 |  |
-| ⬜ | Mythril Plate | 4 | Mythril Plate |  |
-| ⬜ | Mythril Plate | 4 | Mythril Plate ×3 |  |
-| ⬜ | Mythril Rings | 4 | Mythril Rings ×3 |  |
-| ⬜ | Mythril Rivets | 4 | Mythril Rivets ×3 |  |
-| ⬜ | Silver Alembic | 4 | Silver Alembic |  |
-| ⬜ | Steel Barbut | 4 | Steel Barbut |  |
-| ⬜ | Steel Mitt Gauntlets | 4 | Steel Mitt Gauntlets |  |
-| ⬜ | Steel-plated Caligae | 4 | Steel-plated Caligae |  |
-| ⬜ | Steel-plated Caligae (Blue) | 4 | Steel-plated Caligae (Blue) |  |
-| ⬜ | Vintage Buckler | 4 | Vintage Buckler |  |
-| ⬜ | Vintage Buckler | 4 | Vintage Buckler |  |
-| ⬜ | Vintage Scutum | 4 | Vintage Scutum |  |
-| ⬜ | Vintage Scutum | 4 | Vintage Scutum |  |
-| ⬜ | White Skillet | 4 | White Skillet |  |
-| ⬜ | Bladed Lantern Shield | 5 | Bladed Lantern Shield |  |
+| ✅ | Vintage Scale Mail | 5 | Vintage Scale Mail | Client-crafted at level 40 |
+| ✅ | Vintage Scale Mail | 5 | Vintage Scale Mail | Client-crafted at level 40 |
 | ⬜ | Cobalt Elmo | 5 | Cobalt Elmo |  |
 | ⬜ | Cobalt Elmo (Red) | 5 | Cobalt Elmo (Red) |  |
 | ⬜ | Cobalt Plate | 5 | Cobalt Plate |  |
@@ -277,13 +322,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Darksteel Nugget | 5 | Darksteel Nugget |  |
 | ⬜ | Darksteel Plate | 5 | Darksteel Plate |  |
 | ⬜ | Darksteel Rivets | 5 | Darksteel Rivets |  |
-| ⬜ | Dated Bomb Frypan | 5 | Dated Bomb Frypan |  |
 | ⬜ | Dated Bull Hoplon | 5 | Dated Bull Hoplon |  |
-| ⬜ | Dated Cavalier's Chainmail | 5 | Dated Cavalier's Chainmail |  |
-| ⬜ | Dated Cavalier's Chainmail (Auburn) | 5 | Dated Cavalier's Chainmail (Auburn) |  |
-| ⬜ | Dated Cavalier's Chainmail (Blue) | 5 | Dated Cavalier's Chainmail (Blue) |  |
-| ⬜ | Dated Cavalier's Chainmail (Brown) | 5 | Dated Cavalier's Chainmail (Brown) |  |
-| ⬜ | Dated Cavalier's Chainmail (Pink) | 5 | Dated Cavalier's Chainmail (Pink) |  |
 | ⬜ | Dated Cavalry Haubergeon | 5 | Dated Cavalry Haubergeon |  |
 | ⬜ | Dated Cavalry Haubergeon (Black) | 5 | Dated Cavalry Haubergeon (Black) |  |
 | ⬜ | Dated Cavalry Haubergeon (Green) | 5 | Dated Cavalry Haubergeon (Green) |  |
@@ -304,55 +343,16 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Iron Sabatons | 5 | Dated Iron Sabatons |  |
 | ⬜ | Dated Iron Sabatons (Brown) | 5 | Dated Iron Sabatons (Brown) |  |
 | ⬜ | Dated Iron Sabatons (Green) | 5 | Dated Iron Sabatons (Green) |  |
-| ⬜ | Dated Iron Tassets | 5 | Dated Iron Tassets |  |
-| ⬜ | Dated Silver Alembic | 5 | Dated Silver Alembic |  |
-| ⬜ | Dated Steel Mortar | 5 | Dated Steel Mortar |  |
-| ⬜ | Dated Steel Skillet | 5 | Dated Steel Skillet |  |
 | ⬜ | Dated Thermal Alembic | 5 | Dated Thermal Alembic |  |
-| ⬜ | Dated Visored Barbut | 5 | Dated Visored Barbut |  |
-| ⬜ | Electrum Buckle | 5 | Electrum Buckle ×12 |  |
-| ⬜ | Horn Scale Mail | 5 | Horn Scale Mail |  |
-| ⬜ | Horn Scale Mail (White) | 5 | Horn Scale Mail (White) |  |
 | ⬜ | Militia Helm | 5 | Militia Helm |  |
 | ⬜ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail |  |
 | ⬜ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail |  |
-| ⬜ | Mythril Alembic | 5 | Mythril Alembic |  |
-| ⬜ | Mythril Barbut | 5 | Mythril Barbut |  |
 | ⬜ | Mythril Buckle | 5 | Mythril Buckle ×12 |  |
-| ⬜ | Mythril Chain Coif | 5 | Mythril Chain Coif |  |
-| ⬜ | Mythril Chain Coif (Black) | 5 | Mythril Chain Coif (Black) |  |
-| ⬜ | Mythril Elmo | 5 | Mythril Elmo |  |
-| ⬜ | Mythril Haubergeon | 5 | Mythril Haubergeon |  |
-| ⬜ | Mythril Haubergeon (Black) | 5 | Mythril Haubergeon (Black) |  |
-| ⬜ | Mythril Mesail | 5 | Mythril Mesail |  |
-| ⬜ | Mythril Mitt Gauntlets | 5 | Mythril Mitt Gauntlets |  |
-| ⬜ | Mythril Sollerets | 5 | Mythril Sollerets |  |
-| ⬜ | Mythril Sollerets (Black) | 5 | Mythril Sollerets (Black) |  |
-| ⬜ | Mythril Square | 5 | Mythril Square ×12 |  |
-| ⬜ | Mythril Vambraces | 5 | Mythril Vambraces |  |
-| ⬜ | Mythril Vambraces (Red) | 5 | Mythril Vambraces (Red) |  |
-| ⬜ | Mythril Wire | 5 | Mythril Wire ×12 |  |
-| ⬜ | Mythril-plated Caligae | 5 | Mythril-plated Caligae |  |
-| ⬜ | Mythril-plated Caligae (Brown) | 5 | Mythril-plated Caligae (Brown) |  |
-| ⬜ | Mythril-plated Jackboots | 5 | Mythril-plated Jackboots |  |
-| ⬜ | Mythril-plated Jackboots (White) | 5 | Mythril-plated Jackboots (White) |  |
-| ⬜ | Reinforced Mythril Elmo | 5 | Reinforced Mythril Elmo |  |
-| ⬜ | Steel Celata | 5 | Steel Celata |  |
-| ⬜ | Steel Celata (Blue) | 5 | Steel Celata (Blue) |  |
-| ⬜ | Steel Cuirass | 5 | Steel Cuirass |  |
-| ⬜ | Steel Cuirass (Blue) | 5 | Steel Cuirass (Blue) |  |
-| ⬜ | Steel Frypan | 5 | Steel Frypan |  |
-| ⬜ | Steel Gauntlets | 5 | Steel Gauntlets |  |
-| ⬜ | Steel Gauntlets (Blue) | 5 | Steel Gauntlets (Blue) |  |
-| ⬜ | Steel Plate Belt | 5 | Steel Plate Belt |  |
-| ⬜ | Steel Sabatons | 5 | Steel Sabatons |  |
-| ⬜ | Steel Sabatons (Blue) | 5 | Steel Sabatons (Blue) |  |
+| ⬜ | Steel Celata | 5 | Steel Celata | Client craft failed at level 37: no recipe list (message 40201) |
 | ⬜ | Tortoiseshell Scale Mail | 5 | Tortoiseshell Scale Mail |  |
 | ⬜ | Tortoiseshell Scale Mail (White) | 5 | Tortoiseshell Scale Mail (White) |  |
 | ⬜ | Vintage Haubergeon | 5 | Vintage Haubergeon |  |
 | ⬜ | Vintage Haubergeon | 5 | Vintage Haubergeon |  |
-| ⬜ | Vintage Scale Mail | 5 | Vintage Scale Mail |  |
-| ⬜ | Vintage Scale Mail | 5 | Vintage Scale Mail |  |
 | ⬜ | Armorer's Visor | 6 | Armorer's Visor |  |
 | ⬜ | Blessed Pavis | 6 | Blessed Pavis |  |
 | ⬜ | Cobalt Barbut | 6 | Cobalt Barbut |  |

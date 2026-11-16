@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-549 of 1053 working.
+601 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -340,6 +340,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Belt (Green) | 3 | Dated Leather Belt (Green) | Client-crafted at level 20 |
 | ✅ | Dated Leather Belt (Ochre) | 3 | Dated Leather Belt (Ochre) | Client-crafted at level 21 |
 | ✅ | Dated Leather Belt (Red) | 3 | Dated Leather Belt (Red) | Client-crafted at level 20 |
+| ✅ | Dated Leather Bracers | 3 | Dated Leather Bracers | Client-crafted at level 29 |
+| ✅ | Dated Leather Bracers (Auburn) | 3 | Dated Leather Bracers (Auburn) | Client-crafted at level 29 |
+| ✅ | Dated Leather Bracers (Blue) | 3 | Dated Leather Bracers (Blue) | Client-crafted at level 29 |
+| ✅ | Dated Leather Bracers (Brown) | 3 | Dated Leather Bracers (Brown) | Client-crafted at level 29 |
+| ✅ | Dated Leather Bracers (Pink) | 3 | Dated Leather Bracers (Pink) | Client-crafted at level 29 |
+| ✅ | Dated Leather Duckbills (Red) | 3 | Dated Leather Duckbills (Red) | Client-crafted at level 31 |
 | ✅ | Dated Leather Espadrilles | 3 | Dated Leather Espadrilles | Client-crafted at level 28 |
 | ✅ | Dated Leather Espadrilles (Black) | 3 | Dated Leather Espadrilles (Black) | Client-crafted at level 28 |
 | ✅ | Dated Leather Espadrilles (Green) | 3 | Dated Leather Espadrilles (Green) | Client-crafted at level 28 |
@@ -350,6 +356,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Jacket (Green) | 3 | Dated Leather Jacket (Green) | Client-crafted at level 26 |
 | ✅ | Dated Leather Jacket (Ochre) | 3 | Dated Leather Jacket (Ochre) | Client-crafted at level 26 |
 | ✅ | Dated Leather Jacket (Red) | 3 | Dated Leather Jacket (Red) | Client-crafted at level 26 |
+| ✅ | Dated Leather Mitts | 3 | Dated Leather Mitts | Client-crafted at level 29 |
 | ✅ | Dated Leather Satchel Belt | 3 | Dated Leather Satchel Belt | Client-crafted at level 24 |
 | ✅ | Dated Leather Satchel Belt (Green) | 3 | Dated Leather Satchel Belt (Green) | Client-crafted at level 24 |
 | ✅ | Dated Leather Shoes | 3 | Dated Leather Shoes | Client-crafted at level 25 |
@@ -481,6 +488,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Voyager's Belt (Green) | 3 | Voyager's Belt (Green) | Client-crafted at level 22 |
 | ✅ | Wolf Leather | 3 | Wolf Leather ×4 | Client-crafted at level 25 |
 | ✅ | Wrapped Ash Longbow | 3 | Wrapped Ash Longbow | Client-crafted at level 25 |
+| ✅ | Boar Leather | 4 | Boar Leather | Client-crafted at level 30 |
+| ✅ | Boar Leather | 4 | Boar Leather ×3 | Client-crafted at level 30 |
 | ✅ | Cotton Breastcloth | 4 | Cotton Breastcloth | Client-crafted at level 24 |
 | ✅ | Cotton Breastcloth (Blue) | 4 | Cotton Breastcloth (Blue) | Client-crafted at level 25 |
 | ✅ | Cotton Breastcloth (Brown) | 4 | Cotton Breastcloth (Brown) | Client-crafted at level 25 |
@@ -517,12 +526,24 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Calot (Ochre) | 4 | Dated Leather Calot (Ochre) | Client-crafted at level 29 |
 | ✅ | Dated Leather Calot (Red) | 4 | Dated Leather Calot (Red) | Client-crafted at level 29 |
 | ✅ | Dated Leather Crakows (Black) | 4 | Dated Leather Crakows (Black) | Client-crafted at level 29 |
+| ✅ | Dated Leather Crakows (Green) | 4 | Dated Leather Crakows (Green) | Client-crafted at level 29 |
+| ✅ | Dated Leather Crakows (Ochre) | 4 | Dated Leather Crakows (Ochre) | Client-crafted at level 29 |
 | ✅ | Dated Leather Crakows (Red) | 4 | Dated Leather Crakows (Red) | Client-crafted at level 29 |
 | ✅ | Dated Leather Jackboots | 4 | Dated Leather Jackboots | Client-crafted at level 27 |
 | ✅ | Dated Leather Jackboots (Black) | 4 | Dated Leather Jackboots (Black) | Client-crafted at level 27 |
 | ✅ | Dated Leather Jackboots (Green) | 4 | Dated Leather Jackboots (Green) | Client-crafted at level 27 |
 | ✅ | Dated Leather Jackboots (Ochre) | 4 | Dated Leather Jackboots (Ochre) | Client-crafted at level 27 |
 | ✅ | Dated Leather Jackboots (Red) | 4 | Dated Leather Jackboots (Red) | Client-crafted at level 27 |
+| ✅ | Dated Leather Leggings | 4 | Dated Leather Leggings | Client-crafted at level 29 |
+| ✅ | Dated Leather Leggings (Blue) | 4 | Dated Leather Leggings (Blue) | Client-crafted at level 29 |
+| ✅ | Dated Leather Leggings (Green) | 4 | Dated Leather Leggings (Green) | Client-crafted at level 29 |
+| ✅ | Dated Leather Leggings (Red) | 4 | Dated Leather Leggings (Red) | Client-crafted at level 29 |
+| ✅ | Dated Leather Leggings (Yellow) | 4 | Dated Leather Leggings (Yellow) | Client-crafted at level 29 |
+| ✅ | Dated Leather Moccasins | 4 | Dated Leather Moccasins | Client-crafted at level 30 |
+| ✅ | Dated Leather Pot Helm (Black) | 4 | Dated Leather Pot Helm (Black) | Client-crafted at level 30 |
+| ✅ | Dated Leather Pot Helm (Green) | 4 | Dated Leather Pot Helm (Green) | Client-crafted at level 30 |
+| ✅ | Dated Leather Pot Helm (Ochre) | 4 | Dated Leather Pot Helm (Ochre) | Client-crafted at level 30 |
+| ✅ | Dated Leather Pot Helm (Red) | 4 | Dated Leather Pot Helm (Red) | Client-crafted at level 30 |
 | ✅ | Dated Leather Shepherd's Belt (Black) | 4 | Dated Leather Shepherd's Belt (Black) | Client-crafted at level 28 |
 | ✅ | Dated Leather Smithy's Gloves | 4 | Dated Leather Smithy's Gloves | Client-crafted at level 28 |
 | ✅ | Dated Leather Smithy's Gloves (Black) | 4 | Dated Leather Smithy's Gloves (Black) | Client-crafted at level 28 |
@@ -533,7 +554,14 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Thighboots (Green) | 4 | Dated Leather Thighboots (Green) | Client-crafted at level 28 |
 | ✅ | Dated Leather Thighboots (Ochre) | 4 | Dated Leather Thighboots (Ochre) | Client-crafted at level 28 |
 | ✅ | Dated Leather Thighboots (Red) | 4 | Dated Leather Thighboots (Red) | Client-crafted at level 27 |
+| ✅ | Dated Tarred Leather Belt | 4 | Dated Tarred Leather Belt | Client-crafted at level 29 |
 | ✅ | Dated Tarred Leather Survival Belt | 4 | Dated Tarred Leather Survival Belt | Client-crafted at level 28 |
+| ✅ | Dated Toadskin Cesti | 4 | Dated Toadskin Cesti | Client-crafted at level 29 |
+| ✅ | Dated Tracker's Hat | 4 | Dated Tracker's Hat | Client-crafted at level 29 |
+| ✅ | Dated Tracker's Hat (Auburn) | 4 | Dated Tracker's Hat (Auburn) | Client-crafted at level 29 |
+| ✅ | Dated Tracker's Hat (Blue) | 4 | Dated Tracker's Hat (Blue) | Client-crafted at level 29 |
+| ✅ | Dated Tracker's Hat (Brown) | 4 | Dated Tracker's Hat (Brown) | Client-crafted at level 29 |
+| ✅ | Dated Tracker's Hat (Pink) | 4 | Dated Tracker's Hat (Pink) | Client-crafted at level 29 |
 | ✅ | Dodoskin Cesti Covers | 4 | Dodoskin Cesti Covers | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector | 4 | Heavy Leather Chest Protector | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector (Black) | 4 | Heavy Leather Chest Protector (Black) | Client-crafted at level 23 |
@@ -549,6 +577,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Toad Leather Spetch | 4 | Toad Leather Spetch ×6 | Client-crafted at level 27 |
 | ✅ | Toad Leather Strap | 4 | Toad Leather Strap ×12 | Client-crafted at level 27 |
 | ✅ | Toad Leather Strap (Brown) | 4 | Toad Leather Strap (Brown) ×12 | Client-crafted at level 27 |
+| ✅ | Toadskin Armguards | 4 | Toadskin Armguards | Client-crafted at level 30 |
+| ✅ | Toadskin Armguards (Black) | 4 | Toadskin Armguards (Black) | Client-crafted at level 30 |
+| ✅ | Toadskin Jacket | 4 | Toadskin Jacket | Client-crafted at level 30 |
+| ✅ | Toadskin Jacket (Black) | 4 | Toadskin Jacket (Black) | Client-crafted at level 30 |
 | ✅ | Toadskin Knee Pads | 4 | Toadskin Knee Pads | Client-crafted at level 27 |
 | ✅ | Toadskin Knee Pads (Brown) | 4 | Toadskin Knee Pads (Brown) | Client-crafted at level 27 |
 | ✅ | Toadskin Outsoles | 4 | Toadskin Outsoles ×12 | Client-crafted at level 27 |
@@ -557,11 +589,26 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Treated Antelope Hide | 4 | Treated Antelope Hide | Client-crafted at level 25 |
 | ✅ | Wolf Fur | 4 | Wolf Fur | Client-crafted at level 25 |
 | ✅ | Wolfskin Chest Guard | 4 | Wolfskin Chest Guard | Client-crafted at level 25 |
-| ⬜ | Dated Leather Bracers | 3 | Dated Leather Bracers |  |
-| ⬜ | Dated Leather Bracers (Auburn) | 3 | Dated Leather Bracers (Auburn) |  |
-| ⬜ | Dated Leather Bracers (Blue) | 3 | Dated Leather Bracers (Blue) |  |
-| ⬜ | Dated Leather Bracers (Brown) | 3 | Dated Leather Bracers (Brown) |  |
-| ⬜ | Dated Leather Bracers (Pink) | 3 | Dated Leather Bracers (Pink) |  |
+| ✅ | Boar Leather | 5 | Boar Leather | Client-crafted at level 30 |
+| ✅ | Boar Leather Spetch | 5 | Boar Leather Spetch ×6 | Client-crafted at level 30 |
+| ✅ | Boar Leather Strap | 5 | Boar Leather Strap ×12 | Client-crafted at level 30 |
+| ✅ | Boar Leather Strap (Beige) | 5 | Boar Leather Strap (Beige) ×12 | Client-crafted at level 30 |
+| ✅ | Boar Leather Strap (Blue) | 5 | Boar Leather Strap (Blue) ×12 | Client-crafted at level 30 |
+| ✅ | Boar Leather Strap (Brown) | 5 | Boar Leather Strap (Brown) ×12 | Client-crafted at level 30 |
+| ✅ | Boar Leather Strap (Red) | 5 | Boar Leather Strap (Red) ×12 | Client-crafted at level 30 |
+| ✅ | Boarskin Shoulder Guards | 5 | Boarskin Shoulder Guards | Client-crafted at level 30 |
+| ✅ | Fleece | 5 | Fleece ×3 | Client-crafted at level 30 |
+| ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Loam-brown Boar Leather | 5 | Loam-brown Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Loam-brown Boar Leather | 5 | Loam-brown Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Nakki Skin Cesti Covers | 5 | Nakki Skin Cesti Covers | Client-crafted at level 30 |
+| ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Toadskin Chest Guard | 5 | Toadskin Chest Guard | Client-crafted at level 30 |
+| ✅ | Toadskin Vamps (Brown) | 5 | Toadskin Vamps (Brown) ×12 | Client-crafted at level 30 |
 | ⬜ | Dated Leather Caligae | 3 | Dated Leather Caligae |  |
 | ⬜ | Dated Leather Caligae (Black) | 3 | Dated Leather Caligae (Black) |  |
 | ⬜ | Dated Leather Caligae (Green) | 3 | Dated Leather Caligae (Green) |  |
@@ -572,16 +619,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Leather Duckbills (Black) | 3 | Dated Leather Duckbills (Black) |  |
 | ⬜ | Dated Leather Duckbills (Green) | 3 | Dated Leather Duckbills (Green) |  |
 | ⬜ | Dated Leather Duckbills (Ochre) | 3 | Dated Leather Duckbills (Ochre) |  |
-| ⬜ | Dated Leather Duckbills (Red) | 3 | Dated Leather Duckbills (Red) |  |
 | ⬜ | Dated Leather Harness (Black) | 3 | Dated Leather Harness (Black) |  |
 | ⬜ | Dated Leather Harness (Green) | 3 | Dated Leather Harness (Green) |  |
 | ⬜ | Dated Leather Harness (Ochre) | 3 | Dated Leather Harness (Ochre) |  |
 | ⬜ | Dated Leather Harness (Red) | 3 | Dated Leather Harness (Red) |  |
-| ⬜ | Dated Leather Mitts | 3 | Dated Leather Mitts |  |
 | ⬜ | Dated Wind Brand | 3 | Dated Wind Brand |  |
 | ⬜ | Basilisk Leather Spetch | 4 | Basilisk Leather Spetch ×6 |  |
-| ⬜ | Boar Leather | 4 | Boar Leather |  |
-| ⬜ | Boar Leather | 4 | Boar Leather ×3 |  |
 | ⬜ | Boarskin Choker | 4 | Boarskin Choker |  |
 | ⬜ | Boarskin Crakows | 4 | Boarskin Crakows |  |
 | ⬜ | Boarskin Crakows (Brown) | 4 | Boarskin Crakows (Brown) |  |
@@ -622,8 +665,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Leather Armguards (Green) | 4 | Dated Leather Armguards (Green) |  |
 | ⬜ | Dated Leather Armguards (Ochre) | 4 | Dated Leather Armguards (Ochre) |  |
 | ⬜ | Dated Leather Armguards (Red) | 4 | Dated Leather Armguards (Red) |  |
-| ⬜ | Dated Leather Crakows (Green) | 4 | Dated Leather Crakows (Green) |  |
-| ⬜ | Dated Leather Crakows (Ochre) | 4 | Dated Leather Crakows (Ochre) |  |
 | ⬜ | Dated Leather Culottes | 4 | Dated Leather Culottes |  |
 | ⬜ | Dated Leather Culottes (Auburn) | 4 | Dated Leather Culottes (Auburn) |  |
 | ⬜ | Dated Leather Culottes (Blue) | 4 | Dated Leather Culottes (Blue) |  |
@@ -634,16 +675,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Leather Jerkin (Blue) | 4 | Dated Leather Jerkin (Blue) |  |
 | ⬜ | Dated Leather Jerkin (Brown) | 4 | Dated Leather Jerkin (Brown) |  |
 | ⬜ | Dated Leather Jerkin (Pink) | 4 | Dated Leather Jerkin (Pink) |  |
-| ⬜ | Dated Leather Leggings | 4 | Dated Leather Leggings |  |
-| ⬜ | Dated Leather Leggings (Blue) | 4 | Dated Leather Leggings (Blue) |  |
-| ⬜ | Dated Leather Leggings (Green) | 4 | Dated Leather Leggings (Green) |  |
-| ⬜ | Dated Leather Leggings (Red) | 4 | Dated Leather Leggings (Red) |  |
-| ⬜ | Dated Leather Leggings (Yellow) | 4 | Dated Leather Leggings (Yellow) |  |
-| ⬜ | Dated Leather Moccasins | 4 | Dated Leather Moccasins |  |
-| ⬜ | Dated Leather Pot Helm (Black) | 4 | Dated Leather Pot Helm (Black) |  |
-| ⬜ | Dated Leather Pot Helm (Green) | 4 | Dated Leather Pot Helm (Green) |  |
-| ⬜ | Dated Leather Pot Helm (Ochre) | 4 | Dated Leather Pot Helm (Ochre) |  |
-| ⬜ | Dated Leather Pot Helm (Red) | 4 | Dated Leather Pot Helm (Red) |  |
 | ⬜ | Dated Leather Targe | 4 | Dated Leather Targe |  |
 | ⬜ | Dated Leather Vambraces | 4 | Dated Leather Vambraces |  |
 | ⬜ | Dated Leather Vambraces (Black) | 4 | Dated Leather Vambraces (Black) |  |
@@ -662,10 +693,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Scouting Jacket (Green) | 4 | Dated Scouting Jacket (Green) |  |
 | ⬜ | Dated Scouting Jacket (Ochre) | 4 | Dated Scouting Jacket (Ochre) |  |
 | ⬜ | Dated Scouting Jacket (Red) | 4 | Dated Scouting Jacket (Red) |  |
-| ⬜ | Dated Tarred Leather Belt | 4 | Dated Tarred Leather Belt |  |
 | ⬜ | Dated Tarred Leather Hunting Belt | 4 | Dated Tarred Leather Hunting Belt |  |
 | ⬜ | Dated Tarred Leather Satchel Belt | 4 | Dated Tarred Leather Satchel Belt |  |
-| ⬜ | Dated Toadskin Cesti | 4 | Dated Toadskin Cesti |  |
 | ⬜ | Dated Toadskin Mitts | 4 | Dated Toadskin Mitts |  |
 | ⬜ | Dated Toadskin Shoes | 4 | Dated Toadskin Shoes |  |
 | ⬜ | Dated Toadskin Shoes (Brown) | 4 | Dated Toadskin Shoes (Brown) |  |
@@ -676,11 +705,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Toadskin Workboots (Pink) | 4 | Dated Toadskin Workboots (Pink) |  |
 | ⬜ | Dated Toadskin Wristguards | 4 | Dated Toadskin Wristguards |  |
 | ⬜ | Dated Toadskin Wristguards (Brown) | 4 | Dated Toadskin Wristguards (Brown) |  |
-| ⬜ | Dated Tracker's Hat | 4 | Dated Tracker's Hat |  |
-| ⬜ | Dated Tracker's Hat (Auburn) | 4 | Dated Tracker's Hat (Auburn) |  |
-| ⬜ | Dated Tracker's Hat (Blue) | 4 | Dated Tracker's Hat (Blue) |  |
-| ⬜ | Dated Tracker's Hat (Brown) | 4 | Dated Tracker's Hat (Brown) |  |
-| ⬜ | Dated Tracker's Hat (Pink) | 4 | Dated Tracker's Hat (Pink) |  |
 | ⬜ | Dated Voyager's Belt | 4 | Dated Voyager's Belt |  |
 | ⬜ | Dated Voyager's Belt (Green) | 4 | Dated Voyager's Belt (Green) |  |
 | ⬜ | Dated White Coral Wristbands | 4 | Dated White Coral Wristbands |  |
@@ -701,20 +725,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Raptor Leather Spetch | 4 | Raptor Leather Spetch ×6 |  |
 | ⬜ | Raptor Leather Strap | 4 | Raptor Leather Strap ×12 |  |
-| ⬜ | Toadskin Armguards | 4 | Toadskin Armguards |  |
-| ⬜ | Toadskin Armguards (Black) | 4 | Toadskin Armguards (Black) |  |
-| ⬜ | Toadskin Jacket | 4 | Toadskin Jacket |  |
-| ⬜ | Toadskin Jacket (Black) | 4 | Toadskin Jacket (Black) |  |
 | ⬜ | Vintage Chef's Belt | 4 | Vintage Chef's Belt |  |
 | ⬜ | Vintage Chef's Belt | 4 | Vintage Chef's Belt |  |
 | ⬜ | Basilisk Leather | 5 | Basilisk Leather ×4 |  |
-| ⬜ | Boar Leather | 5 | Boar Leather |  |
-| ⬜ | Boar Leather Spetch | 5 | Boar Leather Spetch ×6 |  |
-| ⬜ | Boar Leather Strap | 5 | Boar Leather Strap ×12 |  |
-| ⬜ | Boar Leather Strap (Beige) | 5 | Boar Leather Strap (Beige) ×12 |  |
-| ⬜ | Boar Leather Strap (Blue) | 5 | Boar Leather Strap (Blue) ×12 |  |
-| ⬜ | Boar Leather Strap (Brown) | 5 | Boar Leather Strap (Brown) ×12 |  |
-| ⬜ | Boar Leather Strap (Red) | 5 | Boar Leather Strap (Red) ×12 |  |
 | ⬜ | Boarskin Belt | 5 | Boarskin Belt |  |
 | ⬜ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) |  |
 | ⬜ | Boarskin Culottes | 5 | Boarskin Culottes |  |
@@ -753,7 +766,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Boarskin Moccasins | 5 | Boarskin Moccasins |  |
 | ⬜ | Boarskin Moccasins (Black) | 5 | Boarskin Moccasins (Black) |  |
 | ⬜ | Boarskin Pot Helm | 5 | Boarskin Pot Helm |  |
-| ⬜ | Boarskin Shoulder Guards | 5 | Boarskin Shoulder Guards |  |
 | ⬜ | Boarskin Skirt | 5 | Boarskin Skirt |  |
 | ⬜ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) |  |
 | ⬜ | Boarskin Smithy's Gloves | 5 | Boarskin Smithy's Gloves |  |
@@ -890,18 +902,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Fingerless Raptorskin Gloves of Toiling (Blue) | 5 | Fingerless Raptorskin Gloves of Toiling (Blue) |  |
 | ⬜ | Fingerless Raptorskin Gloves of Toiling (Red) | 5 | Fingerless Raptorskin Gloves of Toiling (Red) |  |
 | ⬜ | Fingerless Raptorskin Gloves of Toiling (White) | 5 | Fingerless Raptorskin Gloves of Toiling (White) |  |
-| ⬜ | Fleece | 5 | Fleece ×3 |  |
 | ⬜ | Gryphonskin Elbow Pads | 5 | Gryphonskin Elbow Pads |  |
 | ⬜ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads |  |
 | ⬜ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards |  |
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
 | ⬜ | Karakul Fleece | 5 | Karakul Fleece ×3 |  |
-| ⬜ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 |  |
-| ⬜ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 |  |
-| ⬜ | Loam-brown Boar Leather | 5 | Loam-brown Boar Leather ×4 |  |
-| ⬜ | Loam-brown Boar Leather | 5 | Loam-brown Boar Leather ×4 |  |
 | ⬜ | Militia Longboots | 5 | Militia Longboots |  |
-| ⬜ | Nakki Skin Cesti Covers | 5 | Nakki Skin Cesti Covers |  |
 | ⬜ | Peiste Cesti | 5 | Peiste Cesti |  |
 | ⬜ | Peiste Leather | 5 | Peiste Leather |  |
 | ⬜ | Peiste Leather | 5 | Peiste Leather ×3 |  |
@@ -933,14 +939,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Raptorskin Choker | 5 | Raptorskin Choker |  |
 | ⬜ | Raptorskin Satchel Belt | 5 | Raptorskin Satchel Belt |  |
 | ⬜ | Raptorskin Targe | 5 | Raptorskin Targe |  |
-| ⬜ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 |  |
-| ⬜ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
-| ⬜ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 |  |
-| ⬜ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 |  |
-| ⬜ | Toadskin Chest Guard | 5 | Toadskin Chest Guard |  |
-| ⬜ | Toadskin Vamps (Brown) | 5 | Toadskin Vamps (Brown) ×12 |  |
 | ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |
 | ⬜ | Vintage Hose | 5 | Vintage Hose |  |
 | ⬜ | Vintage Hose | 5 | Vintage Hose |  |
