@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-725 of 1053 working.
+760 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -554,6 +554,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Cotton Trunks (Green) | 4 | Cotton Trunks (Green) | Client-crafted at level 24 |
 | ✅ | Cotton Trunks (Yellow) | 4 | Cotton Trunks (Yellow) | Client-crafted at level 24 |
 | ✅ | Dark Brown Toad Leather | 4 | Dark Brown Toad Leather ×4 | Client-crafted at level 28 |
+| ✅ | Dated Bowyer's Bracers | 4 | Dated Bowyer's Bracers | Client-crafted at level 37 |
+| ✅ | Dated Bowyer's Bracers (Black) | 4 | Dated Bowyer's Bracers (Black) | Client-crafted at level 37 |
+| ✅ | Dated Bowyer's Bracers (Green) | 4 | Dated Bowyer's Bracers (Green) | Client-crafted at level 37 |
+| ✅ | Dated Bowyer's Bracers (Red) | 4 | Dated Bowyer's Bracers (Red) | Client-crafted at level 37 |
+| ✅ | Dated Bowyer's Bracers (Yellow) | 4 | Dated Bowyer's Bracers (Yellow) | Client-crafted at level 37 |
 | ✅ | Dated Canvas Breeches | 4 | Dated Canvas Breeches | Client-crafted at level 24 |
 | ✅ | Dated Canvas Breeches (Auburn) | 4 | Dated Canvas Breeches (Auburn) | Client-crafted at level 24 |
 | ✅ | Dated Canvas Breeches (Blue) | 4 | Dated Canvas Breeches (Blue) | Client-crafted at level 24 |
@@ -626,6 +631,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Tarred Leather Satchel Belt | 4 | Dated Tarred Leather Satchel Belt | Client-crafted at level 31 |
 | ✅ | Dated Tarred Leather Survival Belt | 4 | Dated Tarred Leather Survival Belt | Client-crafted at level 28 |
 | ✅ | Dated Toadskin Cesti | 4 | Dated Toadskin Cesti | Client-crafted at level 29 |
+| ✅ | Dated Toadskin Mitts | 4 | Dated Toadskin Mitts | Client-crafted at level 37 |
 | ✅ | Dated Toadskin Shoes | 4 | Dated Toadskin Shoes | Client-crafted at level 32 |
 | ✅ | Dated Toadskin Shoes (Brown) | 4 | Dated Toadskin Shoes (Brown) | Client-crafted at level 32 |
 | ✅ | Dated Toadskin Wristguards | 4 | Dated Toadskin Wristguards | Client-crafted at level 31 |
@@ -659,6 +665,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Marsh-green Nakki Leather | 4 | Marsh-green Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Nakki Leather | 4 | Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Peiste Leather Spetch | 4 | Peiste Leather Spetch ×6 | Client-crafted at level 35 |
+| ✅ | Raptor Leather Spetch | 4 | Raptor Leather Spetch ×6 | Client-crafted at level 38 |
+| ✅ | Raptor Leather Strap | 4 | Raptor Leather Strap ×12 | Client-crafted at level 38 |
 | ✅ | Raptor Sinew Bowstring | 4 | Raptor Sinew Bowstring | Client-crafted at level 23 |
 | ✅ | Raptor Sinew Cord | 4 | Raptor Sinew Cord ×12 | Client-crafted at level 23 |
 | ✅ | Toad Leather Spetch | 4 | Toad Leather Spetch ×6 | Client-crafted at level 27 |
@@ -693,6 +701,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Armored Jackboots (Green) | 5 | Dated Armored Jackboots (Green) | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Ochre) | 5 | Dated Armored Jackboots (Ochre) | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Red) | 5 | Dated Armored Jackboots (Red) | Client-crafted at level 36 |
+| ✅ | Dated Boarskin Himantes | 5 | Dated Boarskin Himantes | Client-crafted at level 37 |
+| ✅ | Dated Bowman's Hat | 5 | Dated Bowman's Hat | Client-crafted at level 38 |
+| ✅ | Dated Bowman's Hat (Black) | 5 | Dated Bowman's Hat (Black) | Client-crafted at level 38 |
+| ✅ | Dated Bowman's Hat (Green) | 5 | Dated Bowman's Hat (Green) | Client-crafted at level 38 |
+| ✅ | Dated Bowman's Hat (Red) | 5 | Dated Bowman's Hat (Red) | Client-crafted at level 38 |
+| ✅ | Dated Bowman's Hat (Yellow) | 5 | Dated Bowman's Hat (Yellow) | Client-crafted at level 37 |
 | ✅ | Dated Fingerless Toadskin Gloves (Black) | 5 | Dated Fingerless Toadskin Gloves (Black) | Client-crafted at level 37 |
 | ✅ | Dated Fingerless Toadskin Gloves (Green) | 5 | Dated Fingerless Toadskin Gloves (Green) | Client-crafted at level 37 |
 | ✅ | Dated Fingerless Toadskin Gloves (Ochre) | 5 | Dated Fingerless Toadskin Gloves (Ochre) | Client-crafted at level 37 |
@@ -708,7 +722,24 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Tarred Leather Thighboots | 5 | Dated Tarred Leather Thighboots | Client-crafted at level 36 |
 | ✅ | Dated Thick Smithy's Gloves | 5 | Dated Thick Smithy's Gloves | Client-crafted at level 36 |
 | ✅ | Dated Toadskin Crakows (Black) | 5 | Dated Toadskin Crakows (Black) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Crakows (Green) | 5 | Dated Toadskin Crakows (Green) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Crakows (Ochre) | 5 | Dated Toadskin Crakows (Ochre) | Client-crafted at level 37 |
 | ✅ | Dated Toadskin Crakows (Red) | 5 | Dated Toadskin Crakows (Red) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Leggings (Auburn) | 5 | Dated Toadskin Leggings (Auburn) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Leggings (Blue) | 5 | Dated Toadskin Leggings (Blue) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Leggings (Brown) | 5 | Dated Toadskin Leggings (Brown) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Leggings (Pink) | 5 | Dated Toadskin Leggings (Pink) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Moccasins | 5 | Dated Toadskin Moccasins | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Moccasins (Black) | 5 | Dated Toadskin Moccasins (Black) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Moccasins (Green) | 5 | Dated Toadskin Moccasins (Green) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Moccasins (Ochre) | 5 | Dated Toadskin Moccasins (Ochre) | Client-crafted at level 38 |
+| ✅ | Dated Toadskin Moccasins (Red) | 5 | Dated Toadskin Moccasins (Red) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Danburite) | 5 | Dated Toadskin Pot Helm (Danburite) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Fluorite) | 5 | Dated Toadskin Pot Helm (Fluorite) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Lapis Lazuli) | 5 | Dated Toadskin Pot Helm (Lapis Lazuli) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Malachite) | 5 | Dated Toadskin Pot Helm (Malachite) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Sphene) | 5 | Dated Toadskin Pot Helm (Sphene) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Pot Helm (Sunstone) | 5 | Dated Toadskin Pot Helm (Sunstone) | Client-crafted at level 37 |
 | ✅ | Dated Velveteen Hose | 5 | Dated Velveteen Hose | Client-crafted at level 31 |
 | ✅ | Dated Velveteen Hose (Black) | 5 | Dated Velveteen Hose (Black) | Client-crafted at level 31 |
 | ✅ | Dated Velveteen Hose (Green) | 5 | Dated Velveteen Hose (Green) | Client-crafted at level 31 |
@@ -717,6 +748,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Wrapped Ash Longbow | 5 | Dated Wrapped Ash Longbow | Client-crafted at level 37 |
 | ✅ | Dodore Leather | 5 | Dodore Leather | Client-crafted at level 37 |
 | ✅ | Fleece | 5 | Fleece ×3 | Client-crafted at level 30 |
+| ✅ | Karakul Fleece | 5 | Karakul Fleece ×3 | Client-crafted at level 38 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Loam-brown Boar Leather | 5 | Loam-brown Boar Leather ×4 | Client-crafted at level 30 |
@@ -725,6 +757,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Peiste Leather | 5 | Peiste Leather | Client-crafted at level 36 |
 | ✅ | Peiste Leather | 5 | Peiste Leather ×3 | Client-crafted at level 36 |
 | ✅ | Peiste Skin Cesti Covers | 5 | Peiste Skin Cesti Covers | Client-crafted at level 36 |
+| ✅ | Peisteskin Crakows | 5 | Peisteskin Crakows | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows (Blue) | 5 | Peisteskin Crakows (Blue) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows (Red) | 5 | Peisteskin Crakows (Red) | Client-crafted at level 38 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
@@ -736,11 +771,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Blue Coral Wristbands | 4 | Dated Blue Coral Wristbands |  |
 | ⬜ | Dated Blue Coral Wristbands (Black) | 4 | Dated Blue Coral Wristbands (Black) |  |
 | ⬜ | Dated Blue Coral Wristbands (Yellow) | 4 | Dated Blue Coral Wristbands (Yellow) |  |
-| ⬜ | Dated Bowyer's Bracers | 4 | Dated Bowyer's Bracers |  |
-| ⬜ | Dated Bowyer's Bracers (Black) | 4 | Dated Bowyer's Bracers (Black) |  |
-| ⬜ | Dated Bowyer's Bracers (Green) | 4 | Dated Bowyer's Bracers (Green) |  |
-| ⬜ | Dated Bowyer's Bracers (Red) | 4 | Dated Bowyer's Bracers (Red) |  |
-| ⬜ | Dated Bowyer's Bracers (Yellow) | 4 | Dated Bowyer's Bracers (Yellow) |  |
 | ⬜ | Dated Earth Brand | 4 | Dated Earth Brand |  |
 | ⬜ | Dated Padded Leather Duckbills | 4 | Dated Padded Leather Duckbills |  |
 | ⬜ | Dated Padded Leather Duckbills (Black) | 4 | Dated Padded Leather Duckbills (Black) |  |
@@ -750,7 +780,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Red Coral Wristbands | 4 | Dated Red Coral Wristbands |  |
 | ⬜ | Dated Red Coral Wristbands (Black) | 4 | Dated Red Coral Wristbands (Black) |  |
 | ⬜ | Dated Red Coral Wristbands (Yellow) | 4 | Dated Red Coral Wristbands (Yellow) |  |
-| ⬜ | Dated Toadskin Mitts | 4 | Dated Toadskin Mitts |  |
 | ⬜ | Dated Toadskin Workboots | 4 | Dated Toadskin Workboots |  |
 | ⬜ | Dated Toadskin Workboots (Auburn) | 4 | Dated Toadskin Workboots (Auburn) |  |
 | ⬜ | Dated Toadskin Workboots (Blue) | 4 | Dated Toadskin Workboots (Blue) |  |
@@ -760,8 +789,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
-| ⬜ | Raptor Leather Spetch | 4 | Raptor Leather Spetch ×6 |  |
-| ⬜ | Raptor Leather Strap | 4 | Raptor Leather Strap ×12 |  |
 | ⬜ | Boarskin Belt | 5 | Boarskin Belt |  |
 | ⬜ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) |  |
 | ⬜ | Boarskin Culottes | 5 | Boarskin Culottes |  |
@@ -825,14 +852,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) |  |
 | ⬜ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) |  |
 | ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
-| ⬜ | Dated Boarskin Himantes | 5 | Dated Boarskin Himantes |  |
 | ⬜ | Dated Boarskin Tool Belt | 5 | Dated Boarskin Tool Belt |  |
 | ⬜ | Dated Boarskin Tool Belt (Red) | 5 | Dated Boarskin Tool Belt (Red) |  |
-| ⬜ | Dated Bowman's Hat | 5 | Dated Bowman's Hat |  |
-| ⬜ | Dated Bowman's Hat (Black) | 5 | Dated Bowman's Hat (Black) |  |
-| ⬜ | Dated Bowman's Hat (Green) | 5 | Dated Bowman's Hat (Green) |  |
-| ⬜ | Dated Bowman's Hat (Red) | 5 | Dated Bowman's Hat (Red) |  |
-| ⬜ | Dated Bowman's Hat (Yellow) | 5 | Dated Bowman's Hat (Yellow) |  |
 | ⬜ | Dated Brass Vambraces | 5 | Dated Brass Vambraces |  |
 | ⬜ | Dated Brass Vambraces (Black) | 5 | Dated Brass Vambraces (Black) |  |
 | ⬜ | Dated Brass Vambraces (Green) | 5 | Dated Brass Vambraces (Green) |  |
@@ -861,27 +882,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Tarred Leather Jerkin (Red) | 5 | Dated Tarred Leather Jerkin (Red) |  |
 | ⬜ | Dated Tarred Leather Jerkin (Yellow) | 5 | Dated Tarred Leather Jerkin (Yellow) |  |
 | ⬜ | Dated Tarred Voyager's Belt | 5 | Dated Tarred Voyager's Belt |  |
-| ⬜ | Dated Toadskin Crakows (Green) | 5 | Dated Toadskin Crakows (Green) |  |
-| ⬜ | Dated Toadskin Crakows (Ochre) | 5 | Dated Toadskin Crakows (Ochre) |  |
 | ⬜ | Dated Toadskin Harness (Black) | 5 | Dated Toadskin Harness (Black) |  |
 | ⬜ | Dated Toadskin Harness (Green) | 5 | Dated Toadskin Harness (Green) |  |
 | ⬜ | Dated Toadskin Harness (Ochre) | 5 | Dated Toadskin Harness (Ochre) |  |
 | ⬜ | Dated Toadskin Harness (Red) | 5 | Dated Toadskin Harness (Red) |  |
-| ⬜ | Dated Toadskin Leggings (Auburn) | 5 | Dated Toadskin Leggings (Auburn) |  |
-| ⬜ | Dated Toadskin Leggings (Blue) | 5 | Dated Toadskin Leggings (Blue) |  |
-| ⬜ | Dated Toadskin Leggings (Brown) | 5 | Dated Toadskin Leggings (Brown) |  |
-| ⬜ | Dated Toadskin Leggings (Pink) | 5 | Dated Toadskin Leggings (Pink) |  |
-| ⬜ | Dated Toadskin Moccasins | 5 | Dated Toadskin Moccasins |  |
-| ⬜ | Dated Toadskin Moccasins (Black) | 5 | Dated Toadskin Moccasins (Black) |  |
-| ⬜ | Dated Toadskin Moccasins (Green) | 5 | Dated Toadskin Moccasins (Green) |  |
-| ⬜ | Dated Toadskin Moccasins (Ochre) | 5 | Dated Toadskin Moccasins (Ochre) |  |
-| ⬜ | Dated Toadskin Moccasins (Red) | 5 | Dated Toadskin Moccasins (Red) |  |
-| ⬜ | Dated Toadskin Pot Helm (Danburite) | 5 | Dated Toadskin Pot Helm (Danburite) |  |
-| ⬜ | Dated Toadskin Pot Helm (Fluorite) | 5 | Dated Toadskin Pot Helm (Fluorite) |  |
-| ⬜ | Dated Toadskin Pot Helm (Lapis Lazuli) | 5 | Dated Toadskin Pot Helm (Lapis Lazuli) |  |
-| ⬜ | Dated Toadskin Pot Helm (Malachite) | 5 | Dated Toadskin Pot Helm (Malachite) |  |
-| ⬜ | Dated Toadskin Pot Helm (Sphene) | 5 | Dated Toadskin Pot Helm (Sphene) |  |
-| ⬜ | Dated Toadskin Pot Helm (Sunstone) | 5 | Dated Toadskin Pot Helm (Sunstone) |  |
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Leather Doublet Back | 5 | Dodore Leather Doublet Back |  |
@@ -911,12 +915,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads |  |
 | ⬜ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards |  |
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
-| ⬜ | Karakul Fleece | 5 | Karakul Fleece ×3 |  |
 | ⬜ | Militia Longboots | 5 | Militia Longboots |  |
 | ⬜ | Peiste Cesti | 5 | Peiste Cesti |  |
-| ⬜ | Peisteskin Crakows | 5 | Peisteskin Crakows |  |
-| ⬜ | Peisteskin Crakows (Blue) | 5 | Peisteskin Crakows (Blue) |  |
-| ⬜ | Peisteskin Crakows (Red) | 5 | Peisteskin Crakows (Red) |  |
 | ⬜ | Peisteskin Crakows (White) | 5 | Peisteskin Crakows (White) |  |
 | ⬜ | Peisteskin Crakows of Invoking | 5 | Peisteskin Crakows of Invoking |  |
 | ⬜ | Peisteskin Crakows of Invoking (Blue) | 5 | Peisteskin Crakows of Invoking (Blue) |  |

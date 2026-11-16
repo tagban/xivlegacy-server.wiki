@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-129 of 531 working.
+166 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Bone Scales | 2 | Bone Scales | Client-crafted at level 10 |
 | ✅ | Brass Alembic | 2 | Brass Alembic | Client-crafted at level 14 |
 | ✅ | Brass Breastpin | 2 | Brass Breastpin | Client-crafted at level 14 |
+| ✅ | Brass Choker | 2 | Brass Choker | Client-crafted at level 18 |
 | ✅ | Brass Circlet (Danburite) | 2 | Brass Circlet (Danburite) | Client-crafted at level 17 |
 | ✅ | Brass Circlet (Fluorite) | 2 | Brass Circlet (Fluorite) | Client-crafted at level 17 |
 | ✅ | Brass Circlet (Lapis Lazuli) | 2 | Brass Circlet (Lapis Lazuli) | Client-crafted at level 17 |
@@ -89,6 +90,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Brass Ingot | 2 | Brass Ingot ×3 | Client-crafted at level 14 |
 | ✅ | Brass Knuckles | 2 | Brass Knuckles | Client-crafted at level 16 |
 | ✅ | Brass Pommel | 2 | Brass Pommel | Client-crafted at level 14 |
+| ✅ | Brass Reel | 2 | Brass Reel | Client-crafted at level 18 |
 | ✅ | Brass Ring | 2 | Brass Ring | Client-crafted at level 17 |
 | ✅ | Brass Rings | 2 | Brass Rings | Client-crafted at level 15 |
 | ✅ | Brass Rings | 2 | Brass Rings ×3 | Client-crafted at level 15 |
@@ -96,17 +98,29 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Brimstone | 2 | Brimstone | Client-crafted at level 10 |
 | ✅ | Bronze Ornamental Hammer | 2 | Bronze Ornamental Hammer | Client-crafted at level 12 |
 | ✅ | Chocobotail Saw | 2 | Chocobotail Saw | Client-crafted at level 16 |
+| ✅ | Danburite | 2 | Danburite | Client-crafted at level 18 |
 | ✅ | Dated Bone Armillae | 2 | Dated Bone Armillae | Client-crafted at level 12 |
+| ✅ | Dated Brass Choker | 2 | Dated Brass Choker | Client-crafted at level 18 |
+| ✅ | Dated Brass Circlet (Danburite) | 2 | Dated Brass Circlet (Danburite) | Client-crafted at level 20 |
+| ✅ | Dated Brass Circlet (Fluorite) | 2 | Dated Brass Circlet (Fluorite) | Client-crafted at level 20 |
+| ✅ | Dated Brass Circlet (Malachite) | 2 | Dated Brass Circlet (Malachite) | Client-crafted at level 20 |
+| ✅ | Dated Brass Circlet (Sphene) | 2 | Dated Brass Circlet (Sphene) | Client-crafted at level 20 |
+| ✅ | Dated Brass Circlet (Sunstone) | 2 | Dated Brass Circlet (Sunstone) | Client-crafted at level 20 |
+| ✅ | Dated Brass Wristlets | 2 | Dated Brass Wristlets | Client-crafted at level 18 |
 | ✅ | Dated Copper Earrings | 2 | Dated Copper Earrings | Client-crafted at level 9 |
 | ✅ | Dated Copper Ring | 2 | Dated Copper Ring | Client-crafted at level 10 |
 | ✅ | Dated Decorated Bone Staff | 2 | Dated Decorated Bone Staff | Client-crafted at level 15 |
 | ✅ | Dated Decorated Copper Scepter | 2 | Dated Decorated Copper Scepter | Client-crafted at level 10 |
 | ✅ | Dated Hedgemole Needle | 2 | Dated Hedgemole Needle | Client-crafted at level 11 |
+| ✅ | Dated Storm Axe | 2 | Dated Storm Axe | Client-crafted at level 19 |
 | ✅ | Decorated Bone Staff | 2 | Decorated Bone Staff | Client-crafted at level 11 |
 | ✅ | Decorated Copper Scepter | 2 | Decorated Copper Scepter | Client-crafted at level 17 |
 | ✅ | Fang Earrings | 2 | Fang Earrings | Client-crafted at level 14 |
 | ✅ | Fang Necklace | 2 | Fang Necklace | Client-crafted at level 16 |
 | ✅ | Flint Arrowheads | 2 | Flint Arrowheads ×12 | Client-crafted at level 12 |
+| ✅ | Fluorite | 2 | Fluorite | Client-crafted at level 18 |
+| ✅ | Lapis Lazuli | 2 | Lapis Lazuli | Client-crafted at level 18 |
+| ✅ | Malachite | 2 | Malachite | Client-crafted at level 18 |
 | ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
 | ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
 | ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 9 |
@@ -114,8 +128,14 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 10 |
 | ✅ | Marbled Eye | 2 | Marbled Eye | Client-crafted at level 10 |
 | ✅ | Ram Horn Sword Grip | 2 | Ram Horn Sword Grip | Client-crafted at level 12 |
+| ✅ | Silver Usagi Kabuto | 2 | Silver Usagi Kabuto | Client-crafted at level 19 |
+| ✅ | Sphene | 2 | Sphene | Client-crafted at level 18 |
+| ✅ | Sunstone | 2 | Sunstone | Client-crafted at level 18 |
 | ✅ | Tiny Crown | 2 | Tiny Crown | Client-crafted at level 15 |
+| ✅ | Brass Dish | 3 | Brass Dish | Client-crafted at level 18 |
+| ✅ | Brass Needle | 3 | Brass Needle | Client-crafted at level 19 |
 | ✅ | Dated Brass Cudgel | 3 | Dated Brass Cudgel | Client-crafted at level 17 |
+| ✅ | Dated Brass Dagger | 3 | Dated Brass Dagger | Client-crafted at level 18 |
 | ✅ | Dated Brass Earrings | 3 | Dated Brass Earrings | Client-crafted at level 17 |
 | ✅ | Dated Brass Magnifiers (Red) | 3 | Dated Brass Magnifiers (Red) | Client-crafted at level 16 |
 | ✅ | Dated Brass Ring | 3 | Dated Brass Ring | Client-crafted at level 17 |
@@ -129,44 +149,41 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Cotton Bandana (Green) | 3 | Dated Cotton Bandana (Green) | Client-crafted at level 15 |
 | ✅ | Dated Cotton Bandana (Red) | 3 | Dated Cotton Bandana (Red) | Client-crafted at level 15 |
 | ✅ | Dated Cotton Bandana (Yellow) | 3 | Dated Cotton Bandana (Yellow) | Client-crafted at level 15 |
+| ✅ | Dated Silver Scepter | 3 | Dated Silver Scepter | Client-crafted at level 20 |
 | ✅ | Dated Weathered Spectacles (Black) | 3 | Dated Weathered Spectacles (Black) | Client-crafted at level 15 |
 | ✅ | Dated Weathered Spectacles (Green) | 3 | Dated Weathered Spectacles (Green) | Client-crafted at level 15 |
 | ✅ | Electrum Nugget | 3 | Electrum Nugget ×8 | Client-tested (Goldsmith 31-40, recipe level 35): materials and crystals used, item received, exp granted. |
+| ✅ | Fang Harpoon Head | 3 | Fang Harpoon Head | Client-crafted at level 19 |
 | ✅ | Horn Sword Grip | 3 | Horn Sword Grip | Client-crafted at level 16 |
+| ✅ | Inferno Axe | 3 | Inferno Axe | Client-crafted at level 19 |
 | ✅ | Jackal Fang Fish Hook | 3 | Jackal Fang Fish Hook ×4 | Client-crafted at level 16 |
 | ✅ | Ragstone Whetstone | 3 | Ragstone Whetstone ×3 | Client-crafted at level 15 |
+| ✅ | Shell Arrowheads | 3 | Shell Arrowheads ×12 | Client-crafted at level 18 |
+| ✅ | Silver Arrowheads | 3 | Silver Arrowheads ×12 | Client-crafted at level 19 |
 | ✅ | Silver Axe Butt | 3 | Silver Axe Butt | Client-tested (Goldsmith 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
+| ✅ | Silver Breastpin | 3 | Silver Breastpin | Client-crafted at level 19 |
+| ✅ | Tortoiseshell Harpoon Butt | 3 | Tortoiseshell Harpoon Butt | Client-crafted at level 19 |
+| ✅ | Wind Brand | 3 | Wind Brand | Client-crafted at level 20 |
 | ✅ | Astral Eye | 4 | Astral Eye | Client-tested (Goldsmith 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
-| ⬜ | Brass Choker | 2 | Brass Choker |  |
-| ⬜ | Brass Reel | 2 | Brass Reel |  |
-| ⬜ | Danburite | 2 | Danburite |  |
-| ⬜ | Dated Brass Choker | 2 | Dated Brass Choker |  |
-| ⬜ | Dated Brass Circlet (Danburite) | 2 | Dated Brass Circlet (Danburite) |  |
-| ⬜ | Dated Brass Circlet (Fluorite) | 2 | Dated Brass Circlet (Fluorite) |  |
+| ✅ | Dated Brass Spectacles | 4 | Dated Brass Spectacles | Client-crafted at level 20 |
+| ✅ | Dated Brass Spectacles (Yellow) | 4 | Dated Brass Spectacles (Yellow) | Client-crafted at level 20 |
+| ✅ | Eye of Earth | 4 | Eye of Earth | Client-crafted at level 19 |
+| ✅ | Eye of Fire | 4 | Eye of Fire | Client-crafted at level 19 |
+| ✅ | Eye of Ice | 4 | Eye of Ice | Client-crafted at level 19 |
+| ✅ | Eye of Lightning | 4 | Eye of Lightning | Client-crafted at level 19 |
+| ✅ | Eye of Water | 4 | Eye of Water | Client-crafted at level 19 |
+| ✅ | Eye of Wind | 4 | Eye of Wind | Client-crafted at level 19 |
+| ✅ | Jadeite | 4 | Jadeite | Client-crafted at level 19 |
 | ⬜ | Dated Brass Circlet (Lapis Lazuli) | 2 | Dated Brass Circlet (Lapis Lazuli) |  |
-| ⬜ | Dated Brass Circlet (Malachite) | 2 | Dated Brass Circlet (Malachite) |  |
-| ⬜ | Dated Brass Circlet (Sphene) | 2 | Dated Brass Circlet (Sphene) |  |
-| ⬜ | Dated Brass Circlet (Sunstone) | 2 | Dated Brass Circlet (Sunstone) |  |
-| ⬜ | Dated Brass Wristlets | 2 | Dated Brass Wristlets |  |
-| ⬜ | Dated Storm Axe | 2 | Dated Storm Axe |  |
-| ⬜ | Fluorite | 2 | Fluorite |  |
-| ⬜ | Lapis Lazuli | 2 | Lapis Lazuli |  |
-| ⬜ | Malachite | 2 | Malachite |  |
 | ⬜ | Ragstone Wheel | 2 | Ragstone Wheel |  |
 | ⬜ | Silver Nugget | 2 | Silver Nugget ×12 |  |
 | ⬜ | Silver Nugget | 2 | Silver Nugget ×12 |  |
-| ⬜ | Silver Usagi Kabuto | 2 | Silver Usagi Kabuto |  |
-| ⬜ | Sphene | 2 | Sphene |  |
-| ⬜ | Sunstone | 2 | Sunstone |  |
 | ⬜ | Amethyst | 3 | Amethyst |  |
 | ⬜ | Aquamarine | 3 | Aquamarine |  |
-| ⬜ | Brass Dish | 3 | Brass Dish |  |
 | ⬜ | Brass Francisca | 3 | Brass Francisca ×24 |  |
 | ⬜ | Brass Hatchet | 3 | Brass Hatchet |  |
-| ⬜ | Brass Needle | 3 | Brass Needle |  |
 | ⬜ | Danburite Bracelets | 3 | Danburite Bracelets |  |
 | ⬜ | Danburite Choker | 3 | Danburite Choker |  |
-| ⬜ | Dated Brass Dagger | 3 | Dated Brass Dagger |  |
 | ⬜ | Dated Danburite Choker | 3 | Dated Danburite Choker |  |
 | ⬜ | Dated Darksilver Wristlets | 3 | Dated Darksilver Wristlets |  |
 | ⬜ | Dated Fluorite Choker | 3 | Dated Fluorite Choker |  |
@@ -182,14 +199,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Silver Circlet (Goshenite) | 3 | Dated Silver Circlet (Goshenite) |  |
 | ⬜ | Dated Silver Circlet (Heliodor) | 3 | Dated Silver Circlet (Heliodor) |  |
 | ⬜ | Dated Silver Circlet (Peridot) | 3 | Dated Silver Circlet (Peridot) |  |
-| ⬜ | Dated Silver Scepter | 3 | Dated Silver Scepter |  |
 | ⬜ | Dated Silver Wristlets | 3 | Dated Silver Wristlets |  |
 | ⬜ | Dated Sphene Choker | 3 | Dated Sphene Choker |  |
 | ⬜ | Dated Sunstone Choker | 3 | Dated Sunstone Choker |  |
 | ⬜ | Dated Tortoiseshell Hora | 3 | Dated Tortoiseshell Hora |  |
 | ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
 | ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
-| ⬜ | Fang Harpoon Head | 3 | Fang Harpoon Head |  |
 | ⬜ | Fluorite Bracelets | 3 | Fluorite Bracelets |  |
 | ⬜ | Fluorite Choker | 3 | Fluorite Choker |  |
 | ⬜ | Garnet | 3 | Garnet |  |
@@ -199,7 +214,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Horn Necklace | 3 | Horn Necklace |  |
 | ⬜ | Horn Ring | 3 | Horn Ring |  |
 | ⬜ | Ice Brand | 3 | Ice Brand |  |
-| ⬜ | Inferno Axe | 3 | Inferno Axe |  |
 | ⬜ | Iron Ornamental Hammer | 3 | Iron Ornamental Hammer |  |
 | ⬜ | Lapis Lazuli Bracelets | 3 | Lapis Lazuli Bracelets |  |
 | ⬜ | Lapis Lazuli Choker | 3 | Lapis Lazuli Choker |  |
@@ -209,9 +223,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Obsidian Arrowheads | 3 | Obsidian Arrowheads ×12 |  |
 | ⬜ | Pearl | 3 | Pearl |  |
 | ⬜ | Peridot | 3 | Peridot |  |
-| ⬜ | Shell Arrowheads | 3 | Shell Arrowheads ×12 |  |
-| ⬜ | Silver Arrowheads | 3 | Silver Arrowheads ×12 |  |
-| ⬜ | Silver Breastpin | 3 | Silver Breastpin |  |
 | ⬜ | Silver Circlet (Amethyst) | 3 | Silver Circlet (Amethyst) |  |
 | ⬜ | Silver Circlet (Aquamarine) | 3 | Silver Circlet (Aquamarine) |  |
 | ⬜ | Silver Circlet (Garnet) | 3 | Silver Circlet (Garnet) |  |
@@ -242,9 +253,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Spoon Lure | 3 | Spoon Lure ×3 |  |
 | ⬜ | Sunstone Bracelets | 3 | Sunstone Bracelets |  |
 | ⬜ | Sunstone Choker | 3 | Sunstone Choker |  |
-| ⬜ | Tortoiseshell Harpoon Butt | 3 | Tortoiseshell Harpoon Butt |  |
 | ⬜ | White Coral Breastpin | 3 | White Coral Breastpin |  |
-| ⬜ | Wind Brand | 3 | Wind Brand |  |
 | ⬜ | Wolf Fang Fish Hook | 3 | Wolf Fang Fish Hook ×4 |  |
 | ⬜ | Aldgoat Horn Bow Grip | 4 | Aldgoat Horn Bow Grip |  |
 | ⬜ | Aldgoat Horn Sword Grip | 4 | Aldgoat Horn Sword Grip |  |
@@ -265,8 +274,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Brass Knuckles | 4 | Dated Brass Knuckles |  |
 | ⬜ | Dated Brass Preserves (Green) | 4 | Dated Brass Preserves (Green) |  |
 | ⬜ | Dated Brass Preserves (Red) | 4 | Dated Brass Preserves (Red) |  |
-| ⬜ | Dated Brass Spectacles | 4 | Dated Brass Spectacles |  |
-| ⬜ | Dated Brass Spectacles (Yellow) | 4 | Dated Brass Spectacles (Yellow) |  |
 | ⬜ | Dated Canvas Bandana | 4 | Dated Canvas Bandana |  |
 | ⬜ | Dated Canvas Bandana (Auburn) | 4 | Dated Canvas Bandana (Auburn) |  |
 | ⬜ | Dated Canvas Bandana (Blue) | 4 | Dated Canvas Bandana (Blue) |  |
@@ -323,17 +330,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Earth Brand | 4 | Earth Brand |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot ×3 |  |
-| ⬜ | Eye of Earth | 4 | Eye of Earth |  |
-| ⬜ | Eye of Fire | 4 | Eye of Fire |  |
-| ⬜ | Eye of Ice | 4 | Eye of Ice |  |
-| ⬜ | Eye of Lightning | 4 | Eye of Lightning |  |
-| ⬜ | Eye of Water | 4 | Eye of Water |  |
-| ⬜ | Eye of Wind | 4 | Eye of Wind |  |
 | ⬜ | Fire Brand | 4 | Fire Brand |  |
 | ⬜ | Fluorite Earrings | 4 | Fluorite Earrings |  |
 | ⬜ | Fluorite Ring | 4 | Fluorite Ring |  |
 | ⬜ | Horn Armillae | 4 | Horn Armillae |  |
-| ⬜ | Jadeite | 4 | Jadeite |  |
 | ⬜ | Lapis Lazuli Earrings | 4 | Lapis Lazuli Earrings |  |
 | ⬜ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring |  |
 | ⬜ | Malachite Earrings | 4 | Malachite Earrings |  |
