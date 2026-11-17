@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-324 of 531 working.
+364 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -248,12 +248,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Aldgoat Horn Bow Grip | 4 | Aldgoat Horn Bow Grip | Client-crafted at level 24 |
 | ✅ | Aldgoat Horn Sword Grip | 4 | Aldgoat Horn Sword Grip | Client-crafted at level 24 |
 | ✅ | Astral Eye | 4 | Astral Eye | Client-tested (Goldsmith 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Basilisk Whetstone | 4 | Basilisk Whetstone ×3 | Client-crafted at level 37 |
 | ✅ | Blue Coral Breastpin | 4 | Blue Coral Breastpin | Client-crafted at level 34 |
 | ✅ | Crabshell Hora | 4 | Crabshell Hora | Client-crafted at level 31 |
 | ✅ | Danburite Earrings | 4 | Danburite Earrings | Client-crafted at level 29 |
 | ✅ | Danburite Ring | 4 | Danburite Ring | Client-crafted at level 29 |
 | ✅ | Darksilver Crossguard | 4 | Darksilver Crossguard | Client-crafted at level 28 |
 | ✅ | Darksilver Pommel | 4 | Darksilver Pommel | Client-crafted at level 28 |
+| ✅ | Dated Black Pearl Earrings | 4 | Dated Black Pearl Earrings | Client-crafted at level 37 |
+| ✅ | Dated Black Pearl Ring | 4 | Dated Black Pearl Ring | Client-crafted at level 37 |
 | ✅ | Dated Brand | 4 | Dated Brand | Client-crafted at level 21 |
 | ✅ | Dated Brass Knuckles | 4 | Dated Brass Knuckles | Client-crafted at level 21 |
 | ✅ | Dated Brass Preserves (Green) | 4 | Dated Brass Preserves (Green) | Client-crafted at level 24 |
@@ -268,11 +271,13 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Danburite Bracelets | 4 | Dated Danburite Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Danburite Earrings | 4 | Dated Danburite Earrings | Client-crafted at level 30 |
 | ✅ | Dated Danburite Ring | 4 | Dated Danburite Ring | Client-crafted at level 30 |
+| ✅ | Dated Darksilver Ring | 4 | Dated Darksilver Ring | Client-crafted at level 37 |
 | ✅ | Dated Decorated Horn Staff | 4 | Dated Decorated Horn Staff | Client-crafted at level 34 |
 | ✅ | Dated Decorated Silver Scepter | 4 | Dated Decorated Silver Scepter | Client-crafted at level 29 |
 | ✅ | Dated Fluorite Bracelets | 4 | Dated Fluorite Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Fluorite Earrings | 4 | Dated Fluorite Earrings | Client-crafted at level 30 |
 | ✅ | Dated Fluorite Ring | 4 | Dated Fluorite Ring | Client-crafted at level 30 |
+| ✅ | Dated Inferno Axe | 4 | Dated Inferno Axe | Client-crafted at level 34 |
 | ✅ | Dated Iron Magnifiers (Red) | 4 | Dated Iron Magnifiers (Red) | Client-crafted at level 25 |
 | ✅ | Dated Lapis Lazuli Bracelets | 4 | Dated Lapis Lazuli Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Lapis Lazuli Earrings | 4 | Dated Lapis Lazuli Earrings | Client-crafted at level 30 |
@@ -293,6 +298,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Sunstone Earrings | 4 | Dated Sunstone Earrings | Client-crafted at level 29 |
 | ✅ | Dated Sunstone Ring | 4 | Dated Sunstone Ring | Client-crafted at level 30 |
 | ✅ | Decorated Buckler | 4 | Decorated Buckler | Client-crafted at level 34 |
+| ✅ | Decorated Iron Scutum | 4 | Decorated Iron Scutum | Client-crafted at level 34 |
 | ✅ | Decorated Silver Scepter | 4 | Decorated Silver Scepter | Client-crafted at level 31 |
 | ✅ | Earth Brand | 4 | Earth Brand | Client-crafted at level 29 |
 | ✅ | Eye of Earth | 4 | Eye of Earth | Client-crafted at level 19 |
@@ -301,6 +307,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Eye of Lightning | 4 | Eye of Lightning | Client-crafted at level 19 |
 | ✅ | Eye of Water | 4 | Eye of Water | Client-crafted at level 19 |
 | ✅ | Eye of Wind | 4 | Eye of Wind | Client-crafted at level 19 |
+| ✅ | Fire Brand | 4 | Fire Brand | Client-crafted at level 34 |
 | ✅ | Fluorite Earrings | 4 | Fluorite Earrings | Client-crafted at level 29 |
 | ✅ | Fluorite Ring | 4 | Fluorite Ring | Client-crafted at level 29 |
 | ✅ | Horn Armillae | 4 | Horn Armillae | Client-crafted at level 29 |
@@ -309,8 +316,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring | Client-crafted at level 29 |
 | ✅ | Malachite Earrings | 4 | Malachite Earrings | Client-crafted at level 29 |
 | ✅ | Malachite Ring | 4 | Malachite Ring | Client-crafted at level 29 |
+| ✅ | Mythril Earrings | 4 | Mythril Earrings | Client-crafted at level 37 |
+| ✅ | Mythril Gorget | 4 | Mythril Gorget | Client-crafted at level 34 |
+| ✅ | Mythril Magnifiers | 4 | Mythril Magnifiers | Client-crafted at level 37 |
+| ✅ | Mythril Needle | 4 | Mythril Needle | Client-crafted at level 37 |
+| ✅ | Mythril Ring | 4 | Mythril Ring | Client-crafted at level 37 |
 | ✅ | Mythril Spectacles | 4 | Mythril Spectacles | Client-crafted at level 34 |
 | ✅ | Mythril Spectacles (Blue) | 4 | Mythril Spectacles (Blue) | Client-crafted at level 34 |
+| ✅ | Mythril Wristlets | 4 | Mythril Wristlets | Client-crafted at level 34 |
+| ✅ | Ogre Horn Sword Grip | 4 | Ogre Horn Sword Grip | Client-crafted at level 37 |
 | ✅ | Siltstone Wheel | 4 | Siltstone Wheel | Client-crafted at level 34 |
 | ✅ | Siltstone Whetstone | 4 | Siltstone Whetstone ×3 | Client-crafted at level 25 |
 | ✅ | Silver Choker | 4 | Silver Choker | Client-crafted at level 29 |
@@ -326,19 +340,42 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Tortoiseshell Harpoon Head | 4 | Tortoiseshell Harpoon Head | Client-crafted at level 29 |
 | ✅ | White Coral Arrowheads | 4 | White Coral Arrowheads ×12 | Client-crafted at level 31 |
 | ✅ | Wolf Earrings | 4 | Wolf Earrings | Client-crafted at level 34 |
+| ✅ | Wolf Necklace | 4 | Wolf Necklace | Client-crafted at level 37 |
 | ✅ | Yarzonshell Harpoon Butt | 4 | Yarzonshell Harpoon Butt | Client-crafted at level 29 |
+| ✅ | Amethyst Bracelets | 5 | Amethyst Bracelets | Client-crafted at level 37 |
+| ✅ | Amethyst Choker | 5 | Amethyst Choker | Client-crafted at level 37 |
+| ✅ | Aquamarine Bracelets | 5 | Aquamarine Bracelets | Client-crafted at level 37 |
+| ✅ | Aquamarine Choker | 5 | Aquamarine Choker | Client-crafted at level 37 |
+| ✅ | Blue Coral Arrowheads | 5 | Blue Coral Arrowheads ×12 | Client-crafted at level 37 |
 | ✅ | Dated Armored Cavalry Bow | 5 | Dated Armored Cavalry Bow | Client-crafted at level 34 |
 | ✅ | Dated Decorated Buckler | 5 | Dated Decorated Buckler | Client-crafted at level 31 |
+| ✅ | Dated Electrum Earrings | 5 | Dated Electrum Earrings | Client-crafted at level 37 |
 | ✅ | Dated Iron Preserves (Green) | 5 | Dated Iron Preserves (Green) | Client-crafted at level 34 |
+| ✅ | Dated Iron Preserves (Red) | 5 | Dated Iron Preserves (Red) | Client-crafted at level 34 |
+| ✅ | Dated Silver Magnifiers (Green) | 5 | Dated Silver Magnifiers (Green) | Client-crafted at level 34 |
 | ✅ | Dated Silver Spectacles | 5 | Dated Silver Spectacles | Client-crafted at level 30 |
 | ✅ | Dated Silver Spectacles (Yellow) | 5 | Dated Silver Spectacles (Yellow) | Client-crafted at level 30 |
+| ✅ | Garnet Bracelets | 5 | Garnet Bracelets | Client-crafted at level 37 |
+| ✅ | Garnet Choker | 5 | Garnet Choker | Client-crafted at level 37 |
+| ✅ | Goshenite Bracelets | 5 | Goshenite Bracelets | Client-crafted at level 37 |
+| ✅ | Goshenite Choker | 5 | Goshenite Choker | Client-crafted at level 37 |
+| ✅ | Heliodor Bracelets | 5 | Heliodor Bracelets | Client-crafted at level 37 |
+| ✅ | Heliodor Choker | 5 | Heliodor Choker | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Amber) | 5 | Mythril Circlet (Amber) | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Rubellite) | 5 | Mythril Circlet (Rubellite) | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Spinel) | 5 | Mythril Circlet (Spinel) | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Tourmaline) | 5 | Mythril Circlet (Tourmaline) | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Turquoise) | 5 | Mythril Circlet (Turquoise) | Client-crafted at level 37 |
+| ✅ | Mythril Circlet (Zircon) | 5 | Mythril Circlet (Zircon) | Client-crafted at level 37 |
+| ✅ | Nephrite Breastpin | 5 | Nephrite Breastpin | Client-crafted at level 37 |
+| ✅ | Pearl Bracelets | 5 | Pearl Bracelets | Client-crafted at level 37 |
+| ✅ | Pearl Choker | 5 | Pearl Choker | Client-crafted at level 37 |
+| ✅ | Peridot Bracelets | 5 | Peridot Bracelets | Client-crafted at level 37 |
+| ✅ | Peridot Choker | 5 | Peridot Choker | Client-crafted at level 37 |
 | ⬜ | Amber | 4 | Amber |  |
-| ⬜ | Basilisk Whetstone | 4 | Basilisk Whetstone ×3 |  |
 | ⬜ | Dated Amethyst Choker | 4 | Dated Amethyst Choker |  |
 | ⬜ | Dated Aquamarine Choker | 4 | Dated Aquamarine Choker |  |
 | ⬜ | Dated Black Pearl Bracelets | 4 | Dated Black Pearl Bracelets |  |
-| ⬜ | Dated Black Pearl Earrings | 4 | Dated Black Pearl Earrings |  |
-| ⬜ | Dated Black Pearl Ring | 4 | Dated Black Pearl Ring |  |
 | ⬜ | Dated Darksilver Circlet (Amethyst) | 4 | Dated Darksilver Circlet (Amethyst) |  |
 | ⬜ | Dated Darksilver Circlet (Aquamarine) | 4 | Dated Darksilver Circlet (Aquamarine) |  |
 | ⬜ | Dated Darksilver Circlet (Garnet) | 4 | Dated Darksilver Circlet (Garnet) |  |
@@ -346,7 +383,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Darksilver Circlet (Heliodor) | 4 | Dated Darksilver Circlet (Heliodor) |  |
 | ⬜ | Dated Darksilver Circlet (Peridot) | 4 | Dated Darksilver Circlet (Peridot) |  |
 | ⬜ | Dated Darksilver Head Knife | 4 | Dated Darksilver Head Knife |  |
-| ⬜ | Dated Darksilver Ring | 4 | Dated Darksilver Ring |  |
 | ⬜ | Dated Electrum Choker | 4 | Dated Electrum Choker |  |
 | ⬜ | Dated Electrum Wristlets | 4 | Dated Electrum Wristlets |  |
 | ⬜ | Dated Engraved Bhuj | 4 | Dated Engraved Bhuj |  |
@@ -354,42 +390,26 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Garnet Choker | 4 | Dated Garnet Choker |  |
 | ⬜ | Dated Goshenite Choker | 4 | Dated Goshenite Choker |  |
 | ⬜ | Dated Heliodor Choker | 4 | Dated Heliodor Choker |  |
-| ⬜ | Dated Inferno Axe | 4 | Dated Inferno Axe |  |
 | ⬜ | Dated Peridot Choker | 4 | Dated Peridot Choker |  |
 | ⬜ | Dated Thousand Needle | 4 | Dated Thousand Needle |  |
-| ⬜ | Decorated Iron Scutum | 4 | Decorated Iron Scutum |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot ×3 |  |
-| ⬜ | Fire Brand | 4 | Fire Brand |  |
-| ⬜ | Mythril Earrings | 4 | Mythril Earrings |  |
-| ⬜ | Mythril Gorget | 4 | Mythril Gorget |  |
 | ⬜ | Mythril Ingot | 4 | Mythril Ingot |  |
 | ⬜ | Mythril Ingot | 4 | Mythril Ingot ×3 |  |
-| ⬜ | Mythril Magnifiers | 4 | Mythril Magnifiers |  |
-| ⬜ | Mythril Needle | 4 | Mythril Needle |  |
 | ⬜ | Mythril Nugget | 4 | Mythril Nugget ×12 |  |
-| ⬜ | Mythril Ring | 4 | Mythril Ring |  |
 | ⬜ | Mythril Rings | 4 | Mythril Rings |  |
 | ⬜ | Mythril Rings | 4 | Mythril Rings ×3 |  |
-| ⬜ | Mythril Wristlets | 4 | Mythril Wristlets |  |
-| ⬜ | Ogre Horn Sword Grip | 4 | Ogre Horn Sword Grip |  |
 | ⬜ | Rose Gold Nugget | 4 | Rose Gold Nugget |  |
 | ⬜ | Rubellite | 4 | Rubellite |  |
 | ⬜ | Spinel | 4 | Spinel |  |
 | ⬜ | Tourmaline | 4 | Tourmaline |  |
 | ⬜ | Turquoise | 4 | Turquoise |  |
-| ⬜ | Wolf Necklace | 4 | Wolf Necklace |  |
 | ⬜ | Zircon | 4 | Zircon |  |
-| ⬜ | Amethyst Bracelets | 5 | Amethyst Bracelets |  |
-| ⬜ | Amethyst Choker | 5 | Amethyst Choker |  |
 | ⬜ | Amethyst Earrings | 5 | Amethyst Earrings |  |
 | ⬜ | Amethyst Ring | 5 | Amethyst Ring |  |
-| ⬜ | Aquamarine Bracelets | 5 | Aquamarine Bracelets |  |
-| ⬜ | Aquamarine Choker | 5 | Aquamarine Choker |  |
 | ⬜ | Aquamarine Earrings | 5 | Aquamarine Earrings |  |
 | ⬜ | Aquamarine Ring | 5 | Aquamarine Ring |  |
 | ⬜ | Astral Eye | 5 | Astral Eye |  |
-| ⬜ | Blue Coral Arrowheads | 5 | Blue Coral Arrowheads ×12 |  |
 | ⬜ | Boarskin Ringbands of Flames | 5 | Boarskin Ringbands of Flames |  |
 | ⬜ | Boarskin Ringbands of Frost | 5 | Boarskin Ringbands of Frost |  |
 | ⬜ | Boarskin Ringbands of Gales | 5 | Boarskin Ringbands of Gales |  |
@@ -415,7 +435,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Electrum Circlet (Tourmaline) | 5 | Dated Electrum Circlet (Tourmaline) |  |
 | ⬜ | Dated Electrum Circlet (Turquoise) | 5 | Dated Electrum Circlet (Turquoise) |  |
 | ⬜ | Dated Electrum Circlet (Zircon) | 5 | Dated Electrum Circlet (Zircon) |  |
-| ⬜ | Dated Electrum Earrings | 5 | Dated Electrum Earrings |  |
 | ⬜ | Dated Electrum Ring | 5 | Dated Electrum Ring |  |
 | ⬜ | Dated Garnet Earrings | 5 | Dated Garnet Earrings |  |
 | ⬜ | Dated Garnet Ring | 5 | Dated Garnet Ring |  |
@@ -423,7 +442,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Goshenite Ring | 5 | Dated Goshenite Ring |  |
 | ⬜ | Dated Heliodor Earrings | 5 | Dated Heliodor Earrings |  |
 | ⬜ | Dated Heliodor Ring | 5 | Dated Heliodor Ring |  |
-| ⬜ | Dated Iron Preserves (Red) | 5 | Dated Iron Preserves (Red) |  |
 | ⬜ | Dated Jade Hora | 5 | Dated Jade Hora |  |
 | ⬜ | Dated Jarl's Guisarme | 5 | Dated Jarl's Guisarme |  |
 | ⬜ | Dated Mythril Choker | 5 | Dated Mythril Choker |  |
@@ -433,7 +451,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Peridot Ring | 5 | Dated Peridot Ring |  |
 | ⬜ | Dated Plumed Yew Crook | 5 | Dated Plumed Yew Crook |  |
 | ⬜ | Dated Serpent Shield | 5 | Dated Serpent Shield |  |
-| ⬜ | Dated Silver Magnifiers (Green) | 5 | Dated Silver Magnifiers (Green) |  |
 | ⬜ | Dated Thunderstorm Axe | 5 | Dated Thunderstorm Axe |  |
 | ⬜ | Dated Water Brand | 5 | Dated Water Brand |  |
 | ⬜ | Electrum Gorget | 5 | Electrum Gorget |  |
@@ -441,35 +458,18 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Electrum Rings | 5 | Electrum Rings ×3 |  |
 | ⬜ | Electrum Scepter | 5 | Electrum Scepter |  |
 | ⬜ | Electrum Wristlets | 5 | Electrum Wristlets |  |
-| ⬜ | Garnet Bracelets | 5 | Garnet Bracelets |  |
-| ⬜ | Garnet Choker | 5 | Garnet Choker |  |
 | ⬜ | Garnet Earrings | 5 | Garnet Earrings |  |
 | ⬜ | Garnet Ring | 5 | Garnet Ring |  |
-| ⬜ | Goshenite Bracelets | 5 | Goshenite Bracelets |  |
-| ⬜ | Goshenite Choker | 5 | Goshenite Choker |  |
 | ⬜ | Goshenite Earrings | 5 | Goshenite Earrings |  |
 | ⬜ | Goshenite Ring | 5 | Goshenite Ring |  |
-| ⬜ | Heliodor Bracelets | 5 | Heliodor Bracelets |  |
-| ⬜ | Heliodor Choker | 5 | Heliodor Choker |  |
 | ⬜ | Heliodor Earrings | 5 | Heliodor Earrings |  |
 | ⬜ | Heliodor Ring | 5 | Heliodor Ring |  |
 | ⬜ | Horn Staff | 5 | Horn Staff |  |
 | ⬜ | Lightning Brand | 5 | Lightning Brand |  |
 | ⬜ | Militia Gorget | 5 | Militia Gorget |  |
 | ⬜ | Mythril Choker | 5 | Mythril Choker |  |
-| ⬜ | Mythril Circlet (Amber) | 5 | Mythril Circlet (Amber) |  |
-| ⬜ | Mythril Circlet (Rubellite) | 5 | Mythril Circlet (Rubellite) |  |
-| ⬜ | Mythril Circlet (Spinel) | 5 | Mythril Circlet (Spinel) |  |
-| ⬜ | Mythril Circlet (Tourmaline) | 5 | Mythril Circlet (Tourmaline) |  |
-| ⬜ | Mythril Circlet (Turquoise) | 5 | Mythril Circlet (Turquoise) |  |
-| ⬜ | Mythril Circlet (Zircon) | 5 | Mythril Circlet (Zircon) |  |
-| ⬜ | Nephrite Breastpin | 5 | Nephrite Breastpin |  |
-| ⬜ | Pearl Bracelets | 5 | Pearl Bracelets |  |
-| ⬜ | Pearl Choker | 5 | Pearl Choker |  |
 | ⬜ | Pearl Earrings | 5 | Pearl Earrings |  |
 | ⬜ | Pearl Ring | 5 | Pearl Ring |  |
-| ⬜ | Peridot Bracelets | 5 | Peridot Bracelets |  |
-| ⬜ | Peridot Choker | 5 | Peridot Choker |  |
 | ⬜ | Peridot Earrings | 5 | Peridot Earrings |  |
 | ⬜ | Peridot Ring | 5 | Peridot Ring |  |
 | ⬜ | Red Coral Arrowheads | 5 | Red Coral Arrowheads ×12 |  |

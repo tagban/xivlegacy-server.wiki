@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1935 of 2118 working.
+1989 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1900,10 +1900,64 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 46 |
+| ✅ | Felt Chausses | 6 | Felt Chausses | Client-crafted at level 48 |
+| ✅ | Felt Chausses (Blue) | 6 | Felt Chausses (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Chausses (Brown) | 6 | Felt Chausses (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Chausses (Green) | 6 | Felt Chausses (Green) | Client-crafted at level 48 |
+| ✅ | Felt Chausses (Red) | 6 | Felt Chausses (Red) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Dexterity | 6 | Felt Chausses of Dexterity | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Dexterity (Blue) | 6 | Felt Chausses of Dexterity (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Dexterity (Brown) | 6 | Felt Chausses of Dexterity (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Dexterity (Green) | 6 | Felt Chausses of Dexterity (Green) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Dexterity (Red) | 6 | Felt Chausses of Dexterity (Red) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Intelligence | 6 | Felt Chausses of Intelligence | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Intelligence (Blue) | 6 | Felt Chausses of Intelligence (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Intelligence (Brown) | 6 | Felt Chausses of Intelligence (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Intelligence (Green) | 6 | Felt Chausses of Intelligence (Green) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Intelligence (Red) | 6 | Felt Chausses of Intelligence (Red) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Vitality | 6 | Felt Chausses of Vitality | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Vitality (Blue) | 6 | Felt Chausses of Vitality (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Vitality (Brown) | 6 | Felt Chausses of Vitality (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Chausses of Vitality (Green) | 6 | Felt Chausses of Vitality (Green) | Client-crafted at level 49 |
+| ✅ | Felt Chausses of Vitality (Red) | 6 | Felt Chausses of Vitality (Red) | Client-crafted at level 49 |
 | ✅ | Felt Gown | 6 | Felt Gown | Client-crafted at level 48 |
 | ✅ | Felt Gown (Blue) | 6 | Felt Gown (Blue) | Client-crafted at level 48 |
 | ✅ | Felt Gown (Brown) | 6 | Felt Gown (Brown) | Client-crafted at level 48 |
 | ✅ | Felt Gown (Green) | 6 | Felt Gown (Green) | Client-crafted at level 48 |
+| ✅ | Felt Gown (Red) | 6 | Felt Gown (Red) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Intelligence | 6 | Felt Gown of Intelligence | Client-crafted at level 48 |
+| ✅ | Felt Gown of Intelligence (Blue) | 6 | Felt Gown of Intelligence (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Intelligence (Brown) | 6 | Felt Gown of Intelligence (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Intelligence (Green) | 6 | Felt Gown of Intelligence (Green) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Intelligence (Red) | 6 | Felt Gown of Intelligence (Red) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Vitality | 6 | Felt Gown of Vitality | Client-crafted at level 48 |
+| ✅ | Felt Gown of Vitality (Blue) | 6 | Felt Gown of Vitality (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Vitality (Brown) | 6 | Felt Gown of Vitality (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Vitality (Green) | 6 | Felt Gown of Vitality (Green) | Client-crafted at level 48 |
+| ✅ | Felt Gown of Vitality (Red) | 6 | Felt Gown of Vitality (Red) | Client-crafted at level 48 |
+| ✅ | Felt Gown of the Mind | 6 | Felt Gown of the Mind | Client-crafted at level 48 |
+| ✅ | Felt Gown of the Mind (Blue) | 6 | Felt Gown of the Mind (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Gown of the Mind (Brown) | 6 | Felt Gown of the Mind (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Gown of the Mind (Green) | 6 | Felt Gown of the Mind (Green) | Client-crafted at level 48 |
+| ✅ | Felt Gown of the Mind (Red) | 6 | Felt Gown of the Mind (Red) | Client-crafted at level 48 |
+| ✅ | Felt Halfgloves | 6 | Felt Halfgloves | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves (Blue) | 6 | Felt Halfgloves (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves (Brown) | 6 | Felt Halfgloves (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves (Green) | 6 | Felt Halfgloves (Green) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves (Red) | 6 | Felt Halfgloves (Red) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Dexterity | 6 | Felt Halfgloves of Dexterity | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Dexterity (Blue) | 6 | Felt Halfgloves of Dexterity (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Dexterity (Brown) | 6 | Felt Halfgloves of Dexterity (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Dexterity (Green) | 6 | Felt Halfgloves of Dexterity (Green) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Dexterity (Red) | 6 | Felt Halfgloves of Dexterity (Red) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Intelligence | 6 | Felt Halfgloves of Intelligence | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Intelligence (Blue) | 6 | Felt Halfgloves of Intelligence (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Intelligence (Brown) | 6 | Felt Halfgloves of Intelligence (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Intelligence (Green) | 6 | Felt Halfgloves of Intelligence (Green) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Intelligence (Red) | 6 | Felt Halfgloves of Intelligence (Red) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Vitality | 6 | Felt Halfgloves of Vitality | Client-crafted at level 49 |
+| ✅ | Felt Kecks | 6 | Felt Kecks | Client-crafted at level 48 |
+| ✅ | Felt Kecks (Blue) | 6 | Felt Kecks (Blue) | Client-crafted at level 48 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 46 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 46 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 46 |
@@ -2010,69 +2064,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Cavalier's Hat (Brown) | 6 | Felt Cavalier's Hat (Brown) |  |
 | ⬜ | Felt Cavalier's Hat (Green) | 6 | Felt Cavalier's Hat (Green) |  |
 | ⬜ | Felt Cavalier's Hat (Red) | 6 | Felt Cavalier's Hat (Red) |  |
-| ⬜ | Felt Chausses | 6 | Felt Chausses |  |
-| ⬜ | Felt Chausses (Blue) | 6 | Felt Chausses (Blue) |  |
-| ⬜ | Felt Chausses (Brown) | 6 | Felt Chausses (Brown) |  |
-| ⬜ | Felt Chausses (Green) | 6 | Felt Chausses (Green) |  |
-| ⬜ | Felt Chausses (Red) | 6 | Felt Chausses (Red) |  |
-| ⬜ | Felt Chausses of Dexterity | 6 | Felt Chausses of Dexterity |  |
-| ⬜ | Felt Chausses of Dexterity (Blue) | 6 | Felt Chausses of Dexterity (Blue) |  |
-| ⬜ | Felt Chausses of Dexterity (Brown) | 6 | Felt Chausses of Dexterity (Brown) |  |
-| ⬜ | Felt Chausses of Dexterity (Green) | 6 | Felt Chausses of Dexterity (Green) |  |
-| ⬜ | Felt Chausses of Dexterity (Red) | 6 | Felt Chausses of Dexterity (Red) |  |
-| ⬜ | Felt Chausses of Intelligence | 6 | Felt Chausses of Intelligence |  |
-| ⬜ | Felt Chausses of Intelligence (Blue) | 6 | Felt Chausses of Intelligence (Blue) |  |
-| ⬜ | Felt Chausses of Intelligence (Brown) | 6 | Felt Chausses of Intelligence (Brown) |  |
-| ⬜ | Felt Chausses of Intelligence (Green) | 6 | Felt Chausses of Intelligence (Green) |  |
-| ⬜ | Felt Chausses of Intelligence (Red) | 6 | Felt Chausses of Intelligence (Red) |  |
-| ⬜ | Felt Chausses of Vitality | 6 | Felt Chausses of Vitality |  |
-| ⬜ | Felt Chausses of Vitality (Blue) | 6 | Felt Chausses of Vitality (Blue) |  |
-| ⬜ | Felt Chausses of Vitality (Brown) | 6 | Felt Chausses of Vitality (Brown) |  |
-| ⬜ | Felt Chausses of Vitality (Green) | 6 | Felt Chausses of Vitality (Green) |  |
-| ⬜ | Felt Chausses of Vitality (Red) | 6 | Felt Chausses of Vitality (Red) |  |
 | ⬜ | Felt Gaskins | 6 | Felt Gaskins |  |
 | ⬜ | Felt Gaskins (Blue) | 6 | Felt Gaskins (Blue) |  |
 | ⬜ | Felt Gaskins (Brown) | 6 | Felt Gaskins (Brown) |  |
 | ⬜ | Felt Gaskins (Green) | 6 | Felt Gaskins (Green) |  |
 | ⬜ | Felt Gaskins (Red) | 6 | Felt Gaskins (Red) |  |
-| ⬜ | Felt Gown (Red) | 6 | Felt Gown (Red) |  |
-| ⬜ | Felt Gown of Intelligence | 6 | Felt Gown of Intelligence |  |
-| ⬜ | Felt Gown of Intelligence (Blue) | 6 | Felt Gown of Intelligence (Blue) |  |
-| ⬜ | Felt Gown of Intelligence (Brown) | 6 | Felt Gown of Intelligence (Brown) |  |
-| ⬜ | Felt Gown of Intelligence (Green) | 6 | Felt Gown of Intelligence (Green) |  |
-| ⬜ | Felt Gown of Intelligence (Red) | 6 | Felt Gown of Intelligence (Red) |  |
-| ⬜ | Felt Gown of Vitality | 6 | Felt Gown of Vitality |  |
-| ⬜ | Felt Gown of Vitality (Blue) | 6 | Felt Gown of Vitality (Blue) |  |
-| ⬜ | Felt Gown of Vitality (Brown) | 6 | Felt Gown of Vitality (Brown) |  |
-| ⬜ | Felt Gown of Vitality (Green) | 6 | Felt Gown of Vitality (Green) |  |
-| ⬜ | Felt Gown of Vitality (Red) | 6 | Felt Gown of Vitality (Red) |  |
-| ⬜ | Felt Gown of the Mind | 6 | Felt Gown of the Mind |  |
-| ⬜ | Felt Gown of the Mind (Blue) | 6 | Felt Gown of the Mind (Blue) |  |
-| ⬜ | Felt Gown of the Mind (Brown) | 6 | Felt Gown of the Mind (Brown) |  |
-| ⬜ | Felt Gown of the Mind (Green) | 6 | Felt Gown of the Mind (Green) |  |
-| ⬜ | Felt Gown of the Mind (Red) | 6 | Felt Gown of the Mind (Red) |  |
-| ⬜ | Felt Halfgloves | 6 | Felt Halfgloves |  |
-| ⬜ | Felt Halfgloves (Blue) | 6 | Felt Halfgloves (Blue) |  |
-| ⬜ | Felt Halfgloves (Brown) | 6 | Felt Halfgloves (Brown) |  |
-| ⬜ | Felt Halfgloves (Green) | 6 | Felt Halfgloves (Green) |  |
-| ⬜ | Felt Halfgloves (Red) | 6 | Felt Halfgloves (Red) |  |
-| ⬜ | Felt Halfgloves of Dexterity | 6 | Felt Halfgloves of Dexterity |  |
-| ⬜ | Felt Halfgloves of Dexterity (Blue) | 6 | Felt Halfgloves of Dexterity (Blue) |  |
-| ⬜ | Felt Halfgloves of Dexterity (Brown) | 6 | Felt Halfgloves of Dexterity (Brown) |  |
-| ⬜ | Felt Halfgloves of Dexterity (Green) | 6 | Felt Halfgloves of Dexterity (Green) |  |
-| ⬜ | Felt Halfgloves of Dexterity (Red) | 6 | Felt Halfgloves of Dexterity (Red) |  |
-| ⬜ | Felt Halfgloves of Intelligence | 6 | Felt Halfgloves of Intelligence |  |
-| ⬜ | Felt Halfgloves of Intelligence (Blue) | 6 | Felt Halfgloves of Intelligence (Blue) |  |
-| ⬜ | Felt Halfgloves of Intelligence (Brown) | 6 | Felt Halfgloves of Intelligence (Brown) |  |
-| ⬜ | Felt Halfgloves of Intelligence (Green) | 6 | Felt Halfgloves of Intelligence (Green) |  |
-| ⬜ | Felt Halfgloves of Intelligence (Red) | 6 | Felt Halfgloves of Intelligence (Red) |  |
-| ⬜ | Felt Halfgloves of Vitality | 6 | Felt Halfgloves of Vitality |  |
 | ⬜ | Felt Halfgloves of Vitality (Blue) | 6 | Felt Halfgloves of Vitality (Blue) |  |
 | ⬜ | Felt Halfgloves of Vitality (Brown) | 6 | Felt Halfgloves of Vitality (Brown) |  |
 | ⬜ | Felt Halfgloves of Vitality (Green) | 6 | Felt Halfgloves of Vitality (Green) |  |
 | ⬜ | Felt Halfgloves of Vitality (Red) | 6 | Felt Halfgloves of Vitality (Red) |  |
-| ⬜ | Felt Kecks | 6 | Felt Kecks |  |
-| ⬜ | Felt Kecks (Blue) | 6 | Felt Kecks (Blue) |  |
 | ⬜ | Felt Trousers | 6 | Felt Trousers |  |
 | ⬜ | Felt Trousers (Blue) | 6 | Felt Trousers (Blue) |  |
 | ⬜ | Felt Trousers (Brown) | 6 | Felt Trousers (Brown) |  |

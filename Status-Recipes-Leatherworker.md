@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-933 of 1053 working.
+980 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -862,6 +862,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Hose (Red) | 5 | Dated Velveteen Hose (Red) | Client-crafted at level 31 |
 | ✅ | Dated Velveteen Hose (Yellow) | 5 | Dated Velveteen Hose (Yellow) | Client-crafted at level 31 |
 | ✅ | Dated Wrapped Ash Longbow | 5 | Dated Wrapped Ash Longbow | Client-crafted at level 37 |
+| ✅ | Dodore Doublet | 5 | Dodore Doublet | Client-crafted at level 48 |
+| ✅ | Dodore Doublet | 5 | Dodore Doublet | Client-crafted at level 48 |
 | ✅ | Dodore Leather | 5 | Dodore Leather | Client-crafted at level 37 |
 | ✅ | Dodore Leather Doublet Back | 5 | Dodore Leather Doublet Back | Client-crafted at level 44 |
 | ✅ | Dodore Leather Doublet Front | 5 | Dodore Leather Doublet Front | Client-crafted at level 44 |
@@ -927,6 +929,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Raptorskin Targe | 5 | Raptorskin Targe | Client-crafted at level 42 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
+| ✅ | Silver Tricorne | 5 | Silver Tricorne | Client-crafted at level 48 |
+| ✅ | Silver Tricorne | 5 | Silver Tricorne | Client-crafted at level 48 |
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Toadskin Chest Guard | 5 | Toadskin Chest Guard | Client-crafted at level 30 |
@@ -935,29 +939,62 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
+| ✅ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves | Client-crafted at level 48 |
+| ✅ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves | Client-crafted at level 48 |
+| ✅ | Vintage Thighboots | 5 | Vintage Thighboots | Client-crafted at level 48 |
+| ✅ | Vintage Thighboots | 5 | Vintage Thighboots | Client-crafted at level 48 |
 | ✅ | Woolen Bracers | 5 | Woolen Bracers | Client-crafted at level 42 |
 | ✅ | Woolen Bracers (Red) | 5 | Woolen Bracers (Red) | Client-crafted at level 42 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 44 |
+| ✅ | Felt Bracers | 6 | Felt Bracers | Client-crafted at level 48 |
+| ✅ | Felt Bracers (Blue) | 6 | Felt Bracers (Blue) | Client-crafted at level 48 |
+| ✅ | Hunting Moccasins | 6 | Hunting Moccasins | Client-crafted at level 48 |
+| ✅ | Hunting Moccasins (White) | 6 | Hunting Moccasins (White) | Client-crafted at level 48 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 44 |
+| ✅ | Raptorskin Culottes | 6 | Raptorskin Culottes | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes (Black) | 6 | Raptorskin Culottes (Black) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes (Grey) | 6 | Raptorskin Culottes (Grey) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes (Purple) | 6 | Raptorskin Culottes (Purple) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes (Red) | 6 | Raptorskin Culottes (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Intelligence | 6 | Raptorskin Culottes of Intelligence | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Intelligence (Black) | 6 | Raptorskin Culottes of Intelligence (Black) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Intelligence (Grey) | 6 | Raptorskin Culottes of Intelligence (Grey) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Intelligence (Purple) | 6 | Raptorskin Culottes of Intelligence (Purple) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Intelligence (Red) | 6 | Raptorskin Culottes of Intelligence (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Piety | 6 | Raptorskin Culottes of Piety | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Piety (Black) | 6 | Raptorskin Culottes of Piety (Black) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Piety (Grey) | 6 | Raptorskin Culottes of Piety (Grey) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Piety (Purple) | 6 | Raptorskin Culottes of Piety (Purple) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of Piety (Red) | 6 | Raptorskin Culottes of Piety (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of the Mind | 6 | Raptorskin Culottes of the Mind | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of the Mind (Black) | 6 | Raptorskin Culottes of the Mind (Black) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of the Mind (Grey) | 6 | Raptorskin Culottes of the Mind (Grey) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of the Mind (Purple) | 6 | Raptorskin Culottes of the Mind (Purple) | Client-crafted at level 48 |
+| ✅ | Raptorskin Culottes of the Mind (Red) | 6 | Raptorskin Culottes of the Mind (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Harness | 6 | Raptorskin Harness | Client-crafted at level 45 |
+| ✅ | Raptorskin Harness (Blue) | 6 | Raptorskin Harness (Blue) | Client-crafted at level 45 |
+| ✅ | Raptorskin Harness (Red) | 6 | Raptorskin Harness (Red) | Client-crafted at level 45 |
+| ✅ | Raptorskin Harness (White) | 6 | Raptorskin Harness (White) | Client-crafted at level 45 |
+| ✅ | Raptorskin Smithy's Gloves | 6 | Raptorskin Smithy's Gloves | Client-crafted at level 45 |
+| ✅ | Raptorskin Smithy's Gloves (Blue) | 6 | Raptorskin Smithy's Gloves (Blue) | Client-crafted at level 45 |
+| ✅ | Raptorskin Smithy's Gloves (Green) | 6 | Raptorskin Smithy's Gloves (Green) | Client-crafted at level 45 |
+| ✅ | Raptorskin Smithy's Gloves (Grey) | 6 | Raptorskin Smithy's Gloves (Grey) | Client-crafted at level 45 |
+| ✅ | Raptorskin Subligar | 6 | Raptorskin Subligar | Client-crafted at level 45 |
+| ✅ | Raptorskin Subligar (Black) | 6 | Raptorskin Subligar (Black) | Client-crafted at level 45 |
+| ✅ | Raptorskin Thighboots | 6 | Raptorskin Thighboots | Client-crafted at level 45 |
+| ✅ | Raptorskin Thighboots (Blue) | 6 | Raptorskin Thighboots (Blue) | Client-crafted at level 45 |
+| ✅ | Raptorskin Thighboots (Green) | 6 | Raptorskin Thighboots (Green) | Client-crafted at level 45 |
+| ✅ | Raptorskin Thighboots (Grey) | 6 | Raptorskin Thighboots (Grey) | Client-crafted at level 45 |
+| ✅ | Raptorskin Wristbands | 6 | Raptorskin Wristbands | Client-crafted at level 45 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 44 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 44 |
 | ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
 | ⬜ | Dated Peiste Cesti | 5 | Dated Peiste Cesti |  |
-| ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
-| ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Gryphonskin Elbow Pads | 5 | Gryphonskin Elbow Pads |  |
 | ⬜ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads |  |
 | ⬜ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards |  |
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
-| ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
-| ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |
-| ⬜ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves |  |
-| ⬜ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves |  |
-| ⬜ | Vintage Thighboots | 5 | Vintage Thighboots |  |
-| ⬜ | Vintage Thighboots | 5 | Vintage Thighboots |  |
-| ⬜ | Felt Bracers | 6 | Felt Bracers |  |
-| ⬜ | Felt Bracers (Blue) | 6 | Felt Bracers (Blue) |  |
 | ⬜ | Gryphonskin Gloves | 6 | Gryphonskin Gloves |  |
 | ⬜ | Gryphonskin Gloves (Black) | 6 | Gryphonskin Gloves (Black) |  |
 | ⬜ | Gryphonskin Gloves (Red) | 6 | Gryphonskin Gloves (Red) |  |
@@ -981,33 +1018,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Gryphonskin Trousers (Yellow) | 6 | Gryphonskin Trousers (Yellow) |  |
 | ⬜ | Gryphonskin Tunic | 6 | Gryphonskin Tunic |  |
 | ⬜ | Hard Hippogryph Leather | 6 | Hard Hippogryph Leather |  |
-| ⬜ | Hunting Moccasins | 6 | Hunting Moccasins |  |
-| ⬜ | Hunting Moccasins (White) | 6 | Hunting Moccasins (White) |  |
 | ⬜ | Leatherworker's Hat | 6 | Leatherworker's Hat |  |
-| ⬜ | Raptorskin Culottes | 6 | Raptorskin Culottes |  |
-| ⬜ | Raptorskin Culottes (Black) | 6 | Raptorskin Culottes (Black) |  |
-| ⬜ | Raptorskin Culottes (Grey) | 6 | Raptorskin Culottes (Grey) |  |
-| ⬜ | Raptorskin Culottes (Purple) | 6 | Raptorskin Culottes (Purple) |  |
-| ⬜ | Raptorskin Culottes (Red) | 6 | Raptorskin Culottes (Red) |  |
-| ⬜ | Raptorskin Culottes of Intelligence | 6 | Raptorskin Culottes of Intelligence |  |
-| ⬜ | Raptorskin Culottes of Intelligence (Black) | 6 | Raptorskin Culottes of Intelligence (Black) |  |
-| ⬜ | Raptorskin Culottes of Intelligence (Grey) | 6 | Raptorskin Culottes of Intelligence (Grey) |  |
-| ⬜ | Raptorskin Culottes of Intelligence (Purple) | 6 | Raptorskin Culottes of Intelligence (Purple) |  |
-| ⬜ | Raptorskin Culottes of Intelligence (Red) | 6 | Raptorskin Culottes of Intelligence (Red) |  |
-| ⬜ | Raptorskin Culottes of Piety | 6 | Raptorskin Culottes of Piety |  |
-| ⬜ | Raptorskin Culottes of Piety (Black) | 6 | Raptorskin Culottes of Piety (Black) |  |
-| ⬜ | Raptorskin Culottes of Piety (Grey) | 6 | Raptorskin Culottes of Piety (Grey) |  |
-| ⬜ | Raptorskin Culottes of Piety (Purple) | 6 | Raptorskin Culottes of Piety (Purple) |  |
-| ⬜ | Raptorskin Culottes of Piety (Red) | 6 | Raptorskin Culottes of Piety (Red) |  |
-| ⬜ | Raptorskin Culottes of the Mind | 6 | Raptorskin Culottes of the Mind |  |
-| ⬜ | Raptorskin Culottes of the Mind (Black) | 6 | Raptorskin Culottes of the Mind (Black) |  |
-| ⬜ | Raptorskin Culottes of the Mind (Grey) | 6 | Raptorskin Culottes of the Mind (Grey) |  |
-| ⬜ | Raptorskin Culottes of the Mind (Purple) | 6 | Raptorskin Culottes of the Mind (Purple) |  |
-| ⬜ | Raptorskin Culottes of the Mind (Red) | 6 | Raptorskin Culottes of the Mind (Red) |  |
-| ⬜ | Raptorskin Harness | 6 | Raptorskin Harness |  |
-| ⬜ | Raptorskin Harness (Blue) | 6 | Raptorskin Harness (Blue) |  |
-| ⬜ | Raptorskin Harness (Red) | 6 | Raptorskin Harness (Red) |  |
-| ⬜ | Raptorskin Harness (White) | 6 | Raptorskin Harness (White) |  |
 | ⬜ | Raptorskin Jerkin | 6 | Raptorskin Jerkin |  |
 | ⬜ | Raptorskin Jerkin (Blue) | 6 | Raptorskin Jerkin (Blue) |  |
 | ⬜ | Raptorskin Jerkin (Brown) | 6 | Raptorskin Jerkin (Brown) |  |
@@ -1029,17 +1040,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Raptorskin Jerkin of Vitality (Green) | 6 | Raptorskin Jerkin of Vitality (Green) |  |
 | ⬜ | Raptorskin Jerkin of Vitality (Red) | 6 | Raptorskin Jerkin of Vitality (Red) |  |
 | ⬜ | Raptorskin Pot Helm | 6 | Raptorskin Pot Helm |  |
-| ⬜ | Raptorskin Smithy's Gloves | 6 | Raptorskin Smithy's Gloves |  |
-| ⬜ | Raptorskin Smithy's Gloves (Blue) | 6 | Raptorskin Smithy's Gloves (Blue) |  |
-| ⬜ | Raptorskin Smithy's Gloves (Green) | 6 | Raptorskin Smithy's Gloves (Green) |  |
-| ⬜ | Raptorskin Smithy's Gloves (Grey) | 6 | Raptorskin Smithy's Gloves (Grey) |  |
-| ⬜ | Raptorskin Subligar | 6 | Raptorskin Subligar |  |
-| ⬜ | Raptorskin Subligar (Black) | 6 | Raptorskin Subligar (Black) |  |
 | ⬜ | Raptorskin Survival Belt | 6 | Raptorskin Survival Belt |  |
-| ⬜ | Raptorskin Thighboots | 6 | Raptorskin Thighboots |  |
-| ⬜ | Raptorskin Thighboots (Blue) | 6 | Raptorskin Thighboots (Blue) |  |
-| ⬜ | Raptorskin Thighboots (Green) | 6 | Raptorskin Thighboots (Green) |  |
-| ⬜ | Raptorskin Thighboots (Grey) | 6 | Raptorskin Thighboots (Grey) |  |
 | ⬜ | Raptorskin Workboots | 6 | Raptorskin Workboots |  |
 | ⬜ | Raptorskin Workboots (Blue) | 6 | Raptorskin Workboots (Blue) |  |
 | ⬜ | Raptorskin Workboots (Brown) | 6 | Raptorskin Workboots (Brown) |  |
@@ -1060,4 +1061,3 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Raptorskin Workboots of the Mind (Brown) | 6 | Raptorskin Workboots of the Mind (Brown) |  |
 | ⬜ | Raptorskin Workboots of the Mind (Red) | 6 | Raptorskin Workboots of the Mind (Red) |  |
 | ⬜ | Raptorskin Workboots of the Mind (Yellow) | 6 | Raptorskin Workboots of the Mind (Yellow) |  |
-| ⬜ | Raptorskin Wristbands | 6 | Raptorskin Wristbands |  |
