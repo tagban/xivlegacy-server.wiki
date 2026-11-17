@@ -4,11 +4,33 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-5 of 329 working.
+27 of 329 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
-| ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-tested (Alchemist 1-10, recipe level 1): materials and crystals used, item received, exp granted. |
+| ✅ | Chalk | 1 | Chalk ×12 | Client-crafted at level 5 |
+| ✅ | Distilled Water | 1 | Distilled Water ×3 | Client-crafted at level 4 |
+| ✅ | Earth Shard | 1 | Earth Shard ×12 | Client-crafted at level 1 |
+| ✅ | Earth Shard | 1 | Earth Shard ×12 | Client-crafted at level 2 |
+| ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
+| ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
+| ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
+| ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 4 |
+| ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-crafted at level 1 |
+| ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-crafted at level 1 |
+| ✅ | Lightning Shard | 1 | Lightning Shard ×6 | Client-crafted at level 4 |
+| ✅ | Lightning Shard | 1 | Lightning Shard ×12 | Client-crafted at level 4 |
+| ✅ | Lightning Shard | 1 | Lightning Shard ×12 | Client-crafted at level 4 |
+| ✅ | Maple Syrup | 1 | Maple Syrup ×12 | Client-crafted at level 4 |
+| ✅ | Natron | 1 | Natron | Client-crafted at level 5 |
+| ✅ | Natron | 1 | Natron ×3 | Client-crafted at level 5 |
+| ✅ | Rye Flour | 1 | Rye Flour ×12 | Client-crafted at level 5 |
+| ✅ | Table Salt | 1 | Table Salt ×12 | Client-crafted at level 4 |
+| ✅ | Table Salt | 1 | Table Salt ×16 | Client-crafted at level 4 |
+| ✅ | Water Shard | 1 | Water Shard ×12 | Client-crafted at level 2 |
+| ✅ | Water Shard | 1 | Water Shard ×12 | Client-crafted at level 3 |
+| ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
+| ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
 | ✅ | Ice Crystal | 2 | Ice Crystal | Client-tested (Alchemist 11-20, recipe level 20): materials and crystals used, item received, exp granted. |
 | ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-tested (Alchemist 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
 | ✅ | Growth Formula Delta | 4 | Growth Formula Delta | Client-tested (Alchemist 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
@@ -18,42 +40,20 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Animal Glue | 1 | Animal Glue |  |
 | ⬜ | Beeswax | 1 | Beeswax ×12 |  |
 | ⬜ | Blood Drops | 1 | Blood Drops ×4 |  |
-| ⬜ | Chalk | 1 | Chalk ×12 |  |
 | ⬜ | Copper Dust | 1 | Copper Dust ×12 |  |
-| ⬜ | Distilled Water | 1 | Distilled Water ×3 |  |
-| ⬜ | Earth Shard | 1 | Earth Shard ×12 |  |
-| ⬜ | Earth Shard | 1 | Earth Shard ×12 |  |
-| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
-| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
-| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
-| ⬜ | Fire Shard | 1 | Fire Shard ×12 |  |
 | ⬜ | Fish Oil | 1 | Fish Oil |  |
 | ⬜ | Gelatin | 1 | Gelatin ×12 |  |
 | ⬜ | Growth Formula Alpha | 1 | Growth Formula Alpha |  |
 | ⬜ | Honey | 1 | Honey ×12 |  |
-| ⬜ | Ice Shard | 1 | Ice Shard ×12 |  |
 | ⬜ | Lead-grey Hemp Dye | 1 | Lead-grey Hemp Dye ×12 |  |
-| ⬜ | Lightning Shard | 1 | Lightning Shard ×6 |  |
-| ⬜ | Lightning Shard | 1 | Lightning Shard ×12 |  |
-| ⬜ | Lightning Shard | 1 | Lightning Shard ×12 |  |
-| ⬜ | Maple Syrup | 1 | Maple Syrup ×12 |  |
 | ⬜ | Mole-brown Hemp Dye | 1 | Mole-brown Hemp Dye ×12 |  |
-| ⬜ | Natron | 1 | Natron |  |
-| ⬜ | Natron | 1 | Natron ×3 |  |
 | ⬜ | Potion | 1 | Potion ×6 |  |
 | ⬜ | Quicksilver | 1 | Quicksilver ×2 |  |
 | ⬜ | Rubber Sole | 1 | Rubber Sole ×3 |  |
-| ⬜ | Rye Flour | 1 | Rye Flour ×12 |  |
 | ⬜ | Sand-beige Hemp Dye | 1 | Sand-beige Hemp Dye ×12 |  |
 | ⬜ | Slate-grey Sheep Leather Dye | 1 | Slate-grey Sheep Leather Dye ×12 |  |
 | ⬜ | Sunset Wheat Flour | 1 | Sunset Wheat Flour ×12 |  |
-| ⬜ | Table Salt | 1 | Table Salt ×12 |  |
-| ⬜ | Table Salt | 1 | Table Salt ×16 |  |
 | ⬜ | Taupe Sheep Leather Dye | 1 | Taupe Sheep Leather Dye ×12 |  |
-| ⬜ | Water Shard | 1 | Water Shard ×12 |  |
-| ⬜ | Water Shard | 1 | Water Shard ×12 |  |
-| ⬜ | Wind Shard | 1 | Wind Shard ×12 |  |
-| ⬜ | Wind Shard | 1 | Wind Shard ×12 |  |
 | ⬜ | Azure Lacquer | 2 | Azure Lacquer ×12 |  |
 | ⬜ | Beehive Chip | 2 | Beehive Chip ×12 |  |
 | ⬜ | Blinding Powder | 2 | Blinding Powder ×4 |  |

@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-2040 of 2118 working.
+2091 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1468,6 +1468,15 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Chef's Hat (Green) | 5 | Dated Chef's Hat (Green) | Client-crafted at level 43 |
 | ✅ | Dated Chef's Hat (Red) | 5 | Dated Chef's Hat (Red) | Client-crafted at level 43 |
 | ✅ | Dated Chef's Hat (Yellow) | 5 | Dated Chef's Hat (Yellow) | Client-crafted at level 43 |
+| ✅ | Dated Linen Bottom | 5 | Dated Linen Bottom | Client-crafted at level 50 |
+| ✅ | Dated Linen Bottom (Blue) | 5 | Dated Linen Bottom (Blue) | Client-crafted at level 50 |
+| ✅ | Dated Linen Bottom (Brown) | 5 | Dated Linen Bottom (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Bottom (Pink) | 5 | Dated Linen Bottom (Pink) | Client-crafted at level 50 |
+| ✅ | Dated Linen Bottom (Yellow) | 5 | Dated Linen Bottom (Yellow) | Client-crafted at level 50 |
+| ✅ | Dated Linen Coatee | 5 | Dated Linen Coatee | Client-crafted at level 50 |
+| ✅ | Dated Linen Coatee (Blue) | 5 | Dated Linen Coatee (Blue) | Client-crafted at level 50 |
+| ✅ | Dated Linen Coatee (Brown) | 5 | Dated Linen Coatee (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Coatee (Yellow) | 5 | Dated Linen Coatee (Yellow) | Client-crafted at level 50 |
 | ✅ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash | Client-crafted at level 48 |
 | ✅ | Dated Velveteen Acton | 5 | Dated Velveteen Acton | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Acton (Black) | 5 | Dated Velveteen Acton (Black) | Client-crafted at level 40 |
@@ -1577,6 +1586,8 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Coatee (Yellow) | 5 | Linen Coatee (Yellow) | Client-crafted at level 39 |
 | ✅ | Linen Coatee Body | 5 | Linen Coatee Body | Client-crafted at level 50 |
 | ✅ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) | Client-crafted at level 50 |
+| ✅ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) | Client-crafted at level 50 |
+| ✅ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) | Client-crafted at level 50 |
 | ✅ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) | Client-crafted at level 50 |
 | ✅ | Linen Coatee of Crafting | 5 | Linen Coatee of Crafting | Client-crafted at level 39 |
 | ✅ | Linen Coatee of Crafting (Blue) | 5 | Linen Coatee of Crafting (Blue) | Client-crafted at level 39 |
@@ -1923,6 +1934,16 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Beret of Vitality (Brown) | 6 | Felt Beret of Vitality (Brown) | Client-crafted at level 49 |
 | ✅ | Felt Beret of Vitality (Green) | 6 | Felt Beret of Vitality (Green) | Client-crafted at level 49 |
 | ✅ | Felt Beret of Vitality (Red) | 6 | Felt Beret of Vitality (Red) | Client-crafted at level 49 |
+| ✅ | Felt Bliaud | 6 | Felt Bliaud | Client-crafted at level 50 |
+| ✅ | Felt Bliaud (Blue) | 6 | Felt Bliaud (Blue) | Client-crafted at level 50 |
+| ✅ | Felt Bliaud (Brown) | 6 | Felt Bliaud (Brown) | Client-crafted at level 50 |
+| ✅ | Felt Bliaud (Green) | 6 | Felt Bliaud (Green) | Client-crafted at level 50 |
+| ✅ | Felt Bliaud (Red) | 6 | Felt Bliaud (Red) | Client-crafted at level 50 |
+| ✅ | Felt Cavalier's Hat | 6 | Felt Cavalier's Hat | Client-crafted at level 50 |
+| ✅ | Felt Cavalier's Hat (Blue) | 6 | Felt Cavalier's Hat (Blue) | Client-crafted at level 50 |
+| ✅ | Felt Cavalier's Hat (Brown) | 6 | Felt Cavalier's Hat (Brown) | Client-crafted at level 50 |
+| ✅ | Felt Cavalier's Hat (Green) | 6 | Felt Cavalier's Hat (Green) | Client-crafted at level 50 |
+| ✅ | Felt Cavalier's Hat (Red) | 6 | Felt Cavalier's Hat (Red) | Client-crafted at level 50 |
 | ✅ | Felt Chausses | 6 | Felt Chausses | Client-crafted at level 48 |
 | ✅ | Felt Chausses (Blue) | 6 | Felt Chausses (Blue) | Client-crafted at level 48 |
 | ✅ | Felt Chausses (Brown) | 6 | Felt Chausses (Brown) | Client-crafted at level 48 |
@@ -1943,6 +1964,11 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Chausses of Vitality (Brown) | 6 | Felt Chausses of Vitality (Brown) | Client-crafted at level 48 |
 | ✅ | Felt Chausses of Vitality (Green) | 6 | Felt Chausses of Vitality (Green) | Client-crafted at level 49 |
 | ✅ | Felt Chausses of Vitality (Red) | 6 | Felt Chausses of Vitality (Red) | Client-crafted at level 49 |
+| ✅ | Felt Gaskins | 6 | Felt Gaskins | Client-crafted at level 50 |
+| ✅ | Felt Gaskins (Blue) | 6 | Felt Gaskins (Blue) | Client-crafted at level 50 |
+| ✅ | Felt Gaskins (Brown) | 6 | Felt Gaskins (Brown) | Client-crafted at level 50 |
+| ✅ | Felt Gaskins (Green) | 6 | Felt Gaskins (Green) | Client-crafted at level 50 |
+| ✅ | Felt Gaskins (Red) | 6 | Felt Gaskins (Red) | Client-crafted at level 50 |
 | ✅ | Felt Gown | 6 | Felt Gown | Client-crafted at level 48 |
 | ✅ | Felt Gown (Blue) | 6 | Felt Gown (Blue) | Client-crafted at level 48 |
 | ✅ | Felt Gown (Brown) | 6 | Felt Gown (Brown) | Client-crafted at level 48 |
@@ -1985,6 +2011,11 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Halfgloves of Vitality (Red) | 6 | Felt Halfgloves of Vitality (Red) | Client-crafted at level 49 |
 | ✅ | Felt Kecks | 6 | Felt Kecks | Client-crafted at level 48 |
 | ✅ | Felt Kecks (Blue) | 6 | Felt Kecks (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Trousers | 6 | Felt Trousers | Client-crafted at level 50 |
+| ✅ | Felt Trousers (Blue) | 6 | Felt Trousers (Blue) | Client-crafted at level 50 |
+| ✅ | Felt Trousers (Brown) | 6 | Felt Trousers (Brown) | Client-crafted at level 50 |
+| ✅ | Felt Trousers (Green) | 6 | Felt Trousers (Green) | Client-crafted at level 50 |
+| ✅ | Felt Trousers (Red) | 6 | Felt Trousers (Red) | Client-crafted at level 50 |
 | ✅ | Felt Work Gloves | 6 | Felt Work Gloves | Client-crafted at level 49 |
 | ✅ | Felt Work Gloves (Blue) | 6 | Felt Work Gloves (Blue) | Client-crafted at level 49 |
 | ✅ | Felt Work Gloves (Brown) | 6 | Felt Work Gloves (Brown) | Client-crafted at level 49 |
@@ -2012,6 +2043,26 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Rainmaker's Tunic (Blue) | 6 | Rainmaker's Tunic (Blue) | Client-crafted at level 50 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 46 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 46 |
+| ✅ | Vanya Crakows | 6 | Vanya Crakows | Client-crafted at level 50 |
+| ✅ | Vanya Crakows (Black) | 6 | Vanya Crakows (Black) | Client-crafted at level 50 |
+| ✅ | Vanya Crakows (Purple) | 6 | Vanya Crakows (Purple) | Client-crafted at level 50 |
+| ✅ | Vanya Crakows (Red) | 6 | Vanya Crakows (Red) | Client-crafted at level 50 |
+| ✅ | Vanya Crakows (Yellow) | 6 | Vanya Crakows (Yellow) | Client-crafted at level 50 |
+| ✅ | Vanya Gloves | 6 | Vanya Gloves | Client-crafted at level 50 |
+| ✅ | Vanya Gloves (Black) | 6 | Vanya Gloves (Black) | Client-crafted at level 50 |
+| ✅ | Vanya Gloves (Purple) | 6 | Vanya Gloves (Purple) | Client-crafted at level 50 |
+| ✅ | Vanya Gloves (Red) | 6 | Vanya Gloves (Red) | Client-crafted at level 50 |
+| ✅ | Vanya Gloves (Yellow) | 6 | Vanya Gloves (Yellow) | Client-crafted at level 50 |
+| ✅ | Vanya Hat | 6 | Vanya Hat | Client-crafted at level 50 |
+| ✅ | Vanya Hat (Black) | 6 | Vanya Hat (Black) | Client-crafted at level 50 |
+| ✅ | Vanya Hat (Purple) | 6 | Vanya Hat (Purple) | Client-crafted at level 50 |
+| ✅ | Vanya Hat (Red) | 6 | Vanya Hat (Red) | Client-crafted at level 50 |
+| ✅ | Vanya Hat (Yellow) | 6 | Vanya Hat (Yellow) | Client-crafted at level 50 |
+| ✅ | Vanya Robe | 6 | Vanya Robe | Client-crafted at level 50 |
+| ✅ | Vanya Robe (Black) | 6 | Vanya Robe (Black) | Client-crafted at level 50 |
+| ✅ | Vanya Robe (Purple) | 6 | Vanya Robe (Purple) | Client-crafted at level 50 |
+| ✅ | Vanya Robe (Red) | 6 | Vanya Robe (Red) | Client-crafted at level 50 |
+| ✅ | Vanya Robe (Yellow) | 6 | Vanya Robe (Yellow) | Client-crafted at level 50 |
 | ✅ | Woolen Cowl | 6 | Woolen Cowl | Client-crafted at level 47 |
 | ✅ | Woolen Cowl (Black) | 6 | Woolen Cowl (Black) | Client-crafted at level 47 |
 | ✅ | Woolen Cowl (Grey) | 6 | Woolen Cowl (Grey) | Client-crafted at level 47 |
@@ -2049,16 +2100,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Slops of the Mind (Purple) | 6 | Woolen Slops of the Mind (Purple) | Client-crafted at level 47 |
 | ✅ | Woolen Slops of the Mind (Red) | 6 | Woolen Slops of the Mind (Red) | Client-crafted at level 47 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
-| ⬜ | Dated Linen Bottom | 5 | Dated Linen Bottom |  |
-| ⬜ | Dated Linen Bottom (Blue) | 5 | Dated Linen Bottom (Blue) |  |
-| ⬜ | Dated Linen Bottom (Brown) | 5 | Dated Linen Bottom (Brown) |  |
-| ⬜ | Dated Linen Bottom (Pink) | 5 | Dated Linen Bottom (Pink) |  |
-| ⬜ | Dated Linen Bottom (Yellow) | 5 | Dated Linen Bottom (Yellow) |  |
-| ⬜ | Dated Linen Coatee | 5 | Dated Linen Coatee |  |
-| ⬜ | Dated Linen Coatee (Blue) | 5 | Dated Linen Coatee (Blue) |  |
-| ⬜ | Dated Linen Coatee (Brown) | 5 | Dated Linen Coatee (Brown) |  |
 | ⬜ | Dated Linen Coatee (Pink) | 5 | Dated Linen Coatee (Pink) |  |
-| ⬜ | Dated Linen Coatee (Yellow) | 5 | Dated Linen Coatee (Yellow) |  |
 | ⬜ | Dated Linen Gaiters | 5 | Dated Linen Gaiters |  |
 | ⬜ | Dated Linen Gaiters (Blue) | 5 | Dated Linen Gaiters (Blue) |  |
 | ⬜ | Dated Linen Gaiters (Brown) | 5 | Dated Linen Gaiters (Brown) |  |
@@ -2074,54 +2116,12 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Brown) | 5 | Dated Linen Wedge Cap (Brown) |  |
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
-| ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
-| ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
 | ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
 | ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
 | ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
-| ⬜ | Felt Bliaud | 6 | Felt Bliaud |  |
-| ⬜ | Felt Bliaud (Blue) | 6 | Felt Bliaud (Blue) |  |
-| ⬜ | Felt Bliaud (Brown) | 6 | Felt Bliaud (Brown) |  |
-| ⬜ | Felt Bliaud (Green) | 6 | Felt Bliaud (Green) |  |
-| ⬜ | Felt Bliaud (Red) | 6 | Felt Bliaud (Red) |  |
-| ⬜ | Felt Cavalier's Hat | 6 | Felt Cavalier's Hat |  |
-| ⬜ | Felt Cavalier's Hat (Blue) | 6 | Felt Cavalier's Hat (Blue) |  |
-| ⬜ | Felt Cavalier's Hat (Brown) | 6 | Felt Cavalier's Hat (Brown) |  |
-| ⬜ | Felt Cavalier's Hat (Green) | 6 | Felt Cavalier's Hat (Green) |  |
-| ⬜ | Felt Cavalier's Hat (Red) | 6 | Felt Cavalier's Hat (Red) |  |
-| ⬜ | Felt Gaskins | 6 | Felt Gaskins |  |
-| ⬜ | Felt Gaskins (Blue) | 6 | Felt Gaskins (Blue) |  |
-| ⬜ | Felt Gaskins (Brown) | 6 | Felt Gaskins (Brown) |  |
-| ⬜ | Felt Gaskins (Green) | 6 | Felt Gaskins (Green) |  |
-| ⬜ | Felt Gaskins (Red) | 6 | Felt Gaskins (Red) |  |
-| ⬜ | Felt Trousers | 6 | Felt Trousers |  |
-| ⬜ | Felt Trousers (Blue) | 6 | Felt Trousers (Blue) |  |
-| ⬜ | Felt Trousers (Brown) | 6 | Felt Trousers (Brown) |  |
-| ⬜ | Felt Trousers (Green) | 6 | Felt Trousers (Green) |  |
-| ⬜ | Felt Trousers (Red) | 6 | Felt Trousers (Red) |  |
-| ⬜ | Vanya Crakows | 6 | Vanya Crakows |  |
-| ⬜ | Vanya Crakows (Black) | 6 | Vanya Crakows (Black) |  |
-| ⬜ | Vanya Crakows (Purple) | 6 | Vanya Crakows (Purple) |  |
-| ⬜ | Vanya Crakows (Red) | 6 | Vanya Crakows (Red) |  |
-| ⬜ | Vanya Crakows (Yellow) | 6 | Vanya Crakows (Yellow) |  |
-| ⬜ | Vanya Gloves | 6 | Vanya Gloves |  |
-| ⬜ | Vanya Gloves (Black) | 6 | Vanya Gloves (Black) |  |
-| ⬜ | Vanya Gloves (Purple) | 6 | Vanya Gloves (Purple) |  |
-| ⬜ | Vanya Gloves (Red) | 6 | Vanya Gloves (Red) |  |
-| ⬜ | Vanya Gloves (Yellow) | 6 | Vanya Gloves (Yellow) |  |
-| ⬜ | Vanya Hat | 6 | Vanya Hat |  |
-| ⬜ | Vanya Hat (Black) | 6 | Vanya Hat (Black) |  |
-| ⬜ | Vanya Hat (Purple) | 6 | Vanya Hat (Purple) |  |
-| ⬜ | Vanya Hat (Red) | 6 | Vanya Hat (Red) |  |
-| ⬜ | Vanya Hat (Yellow) | 6 | Vanya Hat (Yellow) |  |
-| ⬜ | Vanya Robe | 6 | Vanya Robe |  |
-| ⬜ | Vanya Robe (Black) | 6 | Vanya Robe (Black) |  |
-| ⬜ | Vanya Robe (Purple) | 6 | Vanya Robe (Purple) |  |
-| ⬜ | Vanya Robe (Red) | 6 | Vanya Robe (Red) |  |
-| ⬜ | Vanya Robe (Yellow) | 6 | Vanya Robe (Yellow) |  |
 | ⬜ | Vanya Sash | 6 | Vanya Sash |  |
 | ⬜ | Vanya Silk | 6 | Vanya Silk |  |
 | ⬜ | Vanya Silk Robe Lining | 6 | Vanya Silk Robe Lining |  |

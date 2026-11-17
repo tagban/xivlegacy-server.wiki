@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1029 of 1053 working.
+1053 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -779,6 +779,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boarskin Workboots of the Mind (Blue) | 5 | Boarskin Workboots of the Mind (Blue) | Client-crafted at level 43 |
 | ✅ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) | Client-crafted at level 43 |
 | ✅ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) | Client-crafted at level 43 |
+| ✅ | Coeurl Fur | 5 | Coeurl Fur | Client-crafted at level 49 |
 | ✅ | Dated Armored Jackboots | 5 | Dated Armored Jackboots | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Black) | 5 | Dated Armored Jackboots (Black) | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Green) | 5 | Dated Armored Jackboots (Green) | Client-crafted at level 36 |
@@ -890,6 +891,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Fingerless Raptorskin Gloves of Toiling (Red) | 5 | Fingerless Raptorskin Gloves of Toiling (Red) | Client-crafted at level 44 |
 | ✅ | Fingerless Raptorskin Gloves of Toiling (White) | 5 | Fingerless Raptorskin Gloves of Toiling (White) | Client-crafted at level 44 |
 | ✅ | Fleece | 5 | Fleece ×3 | Client-crafted at level 30 |
+| ✅ | Gryphonskin Elbow Pads | 5 | Gryphonskin Elbow Pads | Client-crafted at level 49 |
+| ✅ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads | Client-crafted at level 49 |
+| ✅ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards | Client-crafted at level 49 |
+| ✅ | Hippogryph Leather | 5 | Hippogryph Leather | Client-crafted at level 49 |
 | ✅ | Karakul Fleece | 5 | Karakul Fleece ×3 | Client-crafted at level 38 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
@@ -955,8 +960,27 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Gryphonskin Gloves (Red) | 6 | Gryphonskin Gloves (Red) | Client-crafted at level 49 |
 | ✅ | Gryphonskin Gloves (White) | 6 | Gryphonskin Gloves (White) | Client-crafted at level 49 |
 | ✅ | Gryphonskin Gloves (Yellow) | 6 | Gryphonskin Gloves (Yellow) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Jerkin | 6 | Gryphonskin Jerkin | Client-crafted at level 49 |
+| ✅ | Gryphonskin Jerkin (Black) | 6 | Gryphonskin Jerkin (Black) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Jerkin (Red) | 6 | Gryphonskin Jerkin (Red) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Jerkin (White) | 6 | Gryphonskin Jerkin (White) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Jerkin (Yellow) | 6 | Gryphonskin Jerkin (Yellow) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Shoulder Guards | 6 | Gryphonskin Shoulder Guards | Client-crafted at level 49 |
+| ✅ | Gryphonskin Thighboots | 6 | Gryphonskin Thighboots | Client-crafted at level 49 |
+| ✅ | Gryphonskin Thighboots (Black) | 6 | Gryphonskin Thighboots (Black) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Thighboots (Red) | 6 | Gryphonskin Thighboots (Red) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Thighboots (White) | 6 | Gryphonskin Thighboots (White) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Thighboots (Yellow) | 6 | Gryphonskin Thighboots (Yellow) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Trousers | 6 | Gryphonskin Trousers | Client-crafted at level 49 |
+| ✅ | Gryphonskin Trousers (Black) | 6 | Gryphonskin Trousers (Black) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Trousers (Red) | 6 | Gryphonskin Trousers (Red) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Trousers (White) | 6 | Gryphonskin Trousers (White) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Trousers (Yellow) | 6 | Gryphonskin Trousers (Yellow) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Tunic | 6 | Gryphonskin Tunic | Client-crafted at level 49 |
+| ✅ | Hard Hippogryph Leather | 6 | Hard Hippogryph Leather | Client-crafted at level 49 |
 | ✅ | Hunting Moccasins | 6 | Hunting Moccasins | Client-crafted at level 48 |
 | ✅ | Hunting Moccasins (White) | 6 | Hunting Moccasins (White) | Client-crafted at level 48 |
+| ✅ | Leatherworker's Hat | 6 | Leatherworker's Hat | Client-crafted at level 49 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 44 |
 | ✅ | Raptorskin Culottes | 6 | Raptorskin Culottes | Client-crafted at level 48 |
 | ✅ | Raptorskin Culottes (Black) | 6 | Raptorskin Culottes (Black) | Client-crafted at level 48 |
@@ -1037,27 +1061,3 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Raptorskin Wristbands | 6 | Raptorskin Wristbands | Client-crafted at level 45 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 44 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 44 |
-| ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
-| ⬜ | Gryphonskin Elbow Pads | 5 | Gryphonskin Elbow Pads |  |
-| ⬜ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads |  |
-| ⬜ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards |  |
-| ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
-| ⬜ | Gryphonskin Jerkin | 6 | Gryphonskin Jerkin |  |
-| ⬜ | Gryphonskin Jerkin (Black) | 6 | Gryphonskin Jerkin (Black) |  |
-| ⬜ | Gryphonskin Jerkin (Red) | 6 | Gryphonskin Jerkin (Red) |  |
-| ⬜ | Gryphonskin Jerkin (White) | 6 | Gryphonskin Jerkin (White) |  |
-| ⬜ | Gryphonskin Jerkin (Yellow) | 6 | Gryphonskin Jerkin (Yellow) |  |
-| ⬜ | Gryphonskin Shoulder Guards | 6 | Gryphonskin Shoulder Guards |  |
-| ⬜ | Gryphonskin Thighboots | 6 | Gryphonskin Thighboots |  |
-| ⬜ | Gryphonskin Thighboots (Black) | 6 | Gryphonskin Thighboots (Black) |  |
-| ⬜ | Gryphonskin Thighboots (Red) | 6 | Gryphonskin Thighboots (Red) |  |
-| ⬜ | Gryphonskin Thighboots (White) | 6 | Gryphonskin Thighboots (White) |  |
-| ⬜ | Gryphonskin Thighboots (Yellow) | 6 | Gryphonskin Thighboots (Yellow) |  |
-| ⬜ | Gryphonskin Trousers | 6 | Gryphonskin Trousers |  |
-| ⬜ | Gryphonskin Trousers (Black) | 6 | Gryphonskin Trousers (Black) |  |
-| ⬜ | Gryphonskin Trousers (Red) | 6 | Gryphonskin Trousers (Red) |  |
-| ⬜ | Gryphonskin Trousers (White) | 6 | Gryphonskin Trousers (White) |  |
-| ⬜ | Gryphonskin Trousers (Yellow) | 6 | Gryphonskin Trousers (Yellow) |  |
-| ⬜ | Gryphonskin Tunic | 6 | Gryphonskin Tunic |  |
-| ⬜ | Hard Hippogryph Leather | 6 | Hard Hippogryph Leather |  |
-| ⬜ | Leatherworker's Hat | 6 | Leatherworker's Hat |  |
