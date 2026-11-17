@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-75 of 329 working.
+112 of 329 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
 | ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 4 |
 | ✅ | Fish Oil | 1 | Fish Oil | Client-crafted at level 7 |
+| ✅ | Gelatin | 1 | Gelatin ×12 | Client-crafted at level 13 |
 | ✅ | Growth Formula Alpha | 1 | Growth Formula Alpha | Client-crafted at level 7 |
 | ✅ | Honey | 1 | Honey ×12 | Client-crafted at level 5 |
 | ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-crafted at level 1 |
@@ -49,19 +50,36 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Water Shard | 1 | Water Shard ×12 | Client-crafted at level 3 |
 | ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
 | ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
+| ✅ | Azure Lacquer | 2 | Azure Lacquer ×12 | Client-crafted at level 17 |
 | ✅ | Beehive Chip | 2 | Beehive Chip ×12 | Client-crafted at level 9 |
+| ✅ | Blinding Powder | 2 | Blinding Powder ×4 | Client-crafted at level 17 |
+| ✅ | Brown Enamel | 2 | Brown Enamel ×12 | Client-crafted at level 17 |
 | ✅ | Cherry Confetti | 2 | Cherry Confetti ×16 | Client-crafted at level 8 |
+| ✅ | Clear Glass Lens | 2 | Clear Glass Lens | Client-crafted at level 13 |
+| ✅ | Clear Glass Lens | 2 | Clear Glass Lens ×3 | Client-crafted at level 13 |
+| ✅ | Clove Oil | 2 | Clove Oil | Client-crafted at level 12 |
+| ✅ | Dated Blinding Dagger | 2 | Dated Blinding Dagger | Client-crafted at level 12 |
+| ✅ | Dated Oiled Bronze Pickaxe | 2 | Dated Oiled Bronze Pickaxe | Client-crafted at level 17 |
+| ✅ | Dated Silencing Dagger | 2 | Dated Silencing Dagger | Client-crafted at level 13 |
+| ✅ | Dawn Drops | 2 | Dawn Drops ×4 | Client-crafted at level 17 |
 | ✅ | Earth Shard | 2 | Earth Shard ×16 | Client-crafted at level 9 |
 | ✅ | Earth Shard | 2 | Earth Shard ×24 | Client-crafted at level 10 |
 | ✅ | Earth Shard | 2 | Earth Shard ×32 | Client-crafted at level 10 |
+| ✅ | Ether | 2 | Ether ×6 | Client-crafted at level 13 |
+| ✅ | Eye Drops | 2 | Eye Drops ×4 | Client-crafted at level 12 |
 | ✅ | Fire Shard | 2 | Fire Shard ×16 | Client-crafted at level 10 |
 | ✅ | Fire Shard | 2 | Fire Shard ×24 | Client-crafted at level 11 |
 | ✅ | Fire Shard | 2 | Fire Shard ×32 | Client-crafted at level 11 |
+| ✅ | Fish Glue | 2 | Fish Glue | Client-crafted at level 14 |
 | ✅ | Fish Oil | 2 | Fish Oil ×2 | Client-crafted at level 11 |
-| ✅ | Ice Crystal | 2 | Ice Crystal | Client-tested (Alchemist 11-20, recipe level 20): materials and crystals used, item received, exp granted. |
+| ✅ | Green Enamel | 2 | Green Enamel ×12 | Client-crafted at level 17 |
+| ✅ | Growth Formula Beta | 2 | Growth Formula Beta | Client-crafted at level 17 |
+| ✅ | Ice Crystal | 2 | Ice Crystal | Client-crafted at level 18 |
+| ✅ | Ice Crystal | 2 | Ice Crystal | Client-crafted at level 18 |
 | ✅ | Ice Shard | 2 | Ice Shard ×16 | Client-crafted at level 9 |
 | ✅ | Ice Shard | 2 | Ice Shard ×24 | Client-crafted at level 9 |
 | ✅ | Ice Shard | 2 | Ice Shard ×32 | Client-crafted at level 9 |
+| ✅ | Ironhide Unguent | 2 | Ironhide Unguent ×3 | Client-crafted at level 18 |
 | ✅ | Jellyfish Humours | 2 | Jellyfish Humours ×12 | Client-crafted at level 11 |
 | ✅ | Lanolin | 2 | Lanolin | Client-crafted at level 11 |
 | ✅ | Lanolin | 2 | Lanolin | Client-crafted at level 11 |
@@ -70,10 +88,20 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Lightning Shard | 2 | Lightning Shard ×16 | Client-crafted at level 11 |
 | ✅ | Lightning Shard | 2 | Lightning Shard ×24 | Client-crafted at level 11 |
 | ✅ | Lightning Shard | 2 | Lightning Shard ×32 | Client-crafted at level 11 |
+| ✅ | Midnight-black Dodo Leather Dye | 2 | Midnight-black Dodo Leather Dye ×12 | Client-crafted at level 17 |
 | ✅ | Olive Oil | 2 | Olive Oil ×12 | Client-crafted at level 12 |
 | ✅ | Peach Confetti | 2 | Peach Confetti ×16 | Client-crafted at level 8 |
+| ✅ | Potion of Dexterity | 2 | Potion of Dexterity ×4 | Client-crafted at level 14 |
+| ✅ | Potion of Intelligence | 2 | Potion of Intelligence ×4 | Client-crafted at level 13 |
+| ✅ | Potion of Mind | 2 | Potion of Mind ×4 | Client-crafted at level 12 |
+| ✅ | Potion of Piety | 2 | Potion of Piety ×4 | Client-crafted at level 12 |
+| ✅ | Potion of Vitality | 2 | Potion of Vitality ×4 | Client-crafted at level 17 |
+| ✅ | Potion of Vitality | 2 | Potion of Vitality ×4 | Client-crafted at level 17 |
+| ✅ | Potion of Vitality | 2 | Potion of Vitality ×4 | Client-crafted at level 17 |
 | ✅ | Rubber | 2 | Rubber | Client-crafted at level 9 |
 | ✅ | Rubber | 2 | Rubber ×3 | Client-crafted at level 9 |
+| ✅ | Rubber Band | 2 | Rubber Band ×3 | Client-crafted at level 12 |
+| ✅ | Vert Lacquer | 2 | Vert Lacquer ×12 | Client-crafted at level 17 |
 | ✅ | Water Shard | 2 | Water Shard ×16 | Client-crafted at level 10 |
 | ✅ | Water Shard | 2 | Water Shard ×24 | Client-crafted at level 10 |
 | ✅ | Water Shard | 2 | Water Shard ×32 | Client-crafted at level 10 |
@@ -81,51 +109,32 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Wind Shard | 2 | Wind Shard ×24 | Client-crafted at level 10 |
 | ✅ | Wind Shard | 2 | Wind Shard ×32 | Client-crafted at level 10 |
 | ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-tested (Alchemist 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
+| ✅ | Dated Fish Saw | 3 | Dated Fish Saw | Client-crafted at level 17 |
+| ✅ | Dated Oiled Bronze Hatchet | 3 | Dated Oiled Bronze Hatchet | Client-crafted at level 17 |
+| ✅ | Earth Potion | 3 | Earth Potion ×3 | Client-crafted at level 14 |
+| ✅ | Fire Potion | 3 | Fire Potion ×3 | Client-crafted at level 14 |
+| ✅ | Ice Potion | 3 | Ice Potion ×3 | Client-crafted at level 13 |
+| ✅ | Lavender Oil | 3 | Lavender Oil ×12 | Client-crafted at level 13 |
+| ✅ | Lightning Potion | 3 | Lightning Potion ×3 | Client-crafted at level 14 |
+| ✅ | Water Potion | 3 | Water Potion ×3 | Client-crafted at level 14 |
+| ✅ | Wind Potion | 3 | Wind Potion ×3 | Client-crafted at level 14 |
 | ✅ | Growth Formula Delta | 4 | Growth Formula Delta | Client-tested (Alchemist 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
 | ✅ | Disabling Powder | 5 | Disabling Powder ×4 | Client-tested (Alchemist 31-40, recipe level 33): materials and crystals used, item received, exp granted. |
-| ⬜ | Gelatin | 1 | Gelatin ×12 |  |
-| ⬜ | Azure Lacquer | 2 | Azure Lacquer ×12 |  |
-| ⬜ | Blinding Powder | 2 | Blinding Powder ×4 |  |
-| ⬜ | Brown Enamel | 2 | Brown Enamel ×12 |  |
 | ⬜ | Celeste-blue Cotton Dye | 2 | Celeste-blue Cotton Dye ×12 |  |
-| ⬜ | Clear Glass Lens | 2 | Clear Glass Lens |  |
-| ⬜ | Clear Glass Lens | 2 | Clear Glass Lens ×3 |  |
-| ⬜ | Clove Oil | 2 | Clove Oil |  |
 | ⬜ | Cornmeal | 2 | Cornmeal ×12 |  |
-| ⬜ | Dated Blinding Dagger | 2 | Dated Blinding Dagger |  |
-| ⬜ | Dated Oiled Bronze Pickaxe | 2 | Dated Oiled Bronze Pickaxe |  |
-| ⬜ | Dated Silencing Dagger | 2 | Dated Silencing Dagger |  |
-| ⬜ | Dawn Drops | 2 | Dawn Drops ×4 |  |
 | ⬜ | Earth Crystal | 2 | Earth Crystal |  |
-| ⬜ | Ether | 2 | Ether ×6 |  |
-| ⬜ | Eye Drops | 2 | Eye Drops ×4 |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
-| ⬜ | Fish Glue | 2 | Fish Glue |  |
-| ⬜ | Green Enamel | 2 | Green Enamel ×12 |  |
-| ⬜ | Growth Formula Beta | 2 | Growth Formula Beta |  |
-| ⬜ | Ice Crystal | 2 | Ice Crystal |  |
 | ⬜ | Illuminating Salts | 2 | Illuminating Salts ×4 |  |
-| ⬜ | Ironhide Unguent | 2 | Ironhide Unguent ×3 |  |
 | ⬜ | Lightning Crystal | 2 | Lightning Crystal |  |
 | ⬜ | Maize-yellow Cotton Dye | 2 | Maize-yellow Cotton Dye ×12 |  |
 | ⬜ | Mesa-red Cotton Dye | 2 | Mesa-red Cotton Dye ×12 |  |
-| ⬜ | Midnight-black Dodo Leather Dye | 2 | Midnight-black Dodo Leather Dye ×12 |  |
 | ⬜ | Olive-green Cotton Dye | 2 | Olive-green Cotton Dye ×12 |  |
-| ⬜ | Potion of Dexterity | 2 | Potion of Dexterity ×4 |  |
-| ⬜ | Potion of Intelligence | 2 | Potion of Intelligence ×4 |  |
-| ⬜ | Potion of Mind | 2 | Potion of Mind ×4 |  |
-| ⬜ | Potion of Piety | 2 | Potion of Piety ×4 |  |
 | ⬜ | Potion of Strength | 2 | Potion of Strength ×4 |  |
-| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
-| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
-| ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
-| ⬜ | Rubber Band | 2 | Rubber Band ×3 |  |
 | ⬜ | Silencing Powder | 2 | Silencing Powder ×4 |  |
 | ⬜ | Speaking Salts | 2 | Speaking Salts ×4 |  |
-| ⬜ | Vert Lacquer | 2 | Vert Lacquer ×12 |  |
 | ⬜ | Water Crystal | 2 | Water Crystal |  |
 | ⬜ | Wind Crystal | 2 | Wind Crystal |  |
 | ⬜ | Wind Crystal | 2 | Wind Crystal |  |
@@ -136,16 +145,12 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Crab Oil | 3 | Crab Oil |  |
 | ⬜ | Crab Oil | 3 | Crab Oil |  |
 | ⬜ | Crab Oil | 3 | Crab Oil ×3 |  |
-| ⬜ | Dated Fish Saw | 3 | Dated Fish Saw |  |
-| ⬜ | Dated Oiled Bronze Hatchet | 3 | Dated Oiled Bronze Hatchet |  |
 | ⬜ | Dated Paralyzing Dagger | 3 | Dated Paralyzing Dagger |  |
 | ⬜ | Dated Sleeping Dagger | 3 | Dated Sleeping Dagger |  |
 | ⬜ | Desert-yellow Buffalo Leather Dye | 3 | Desert-yellow Buffalo Leather Dye ×12 |  |
 | ⬜ | Earth Crystal | 3 | Earth Crystal ×2 |  |
 | ⬜ | Earth Crystal | 3 | Earth Crystal ×2 |  |
-| ⬜ | Earth Potion | 3 | Earth Potion ×3 |  |
 | ⬜ | Fire Crystal | 3 | Fire Crystal ×2 |  |
-| ⬜ | Fire Potion | 3 | Fire Potion ×3 |  |
 | ⬜ | Flame Receptacle | 3 | Flame Receptacle |  |
 | ⬜ | Hi-potion | 3 | Hi-potion ×4 |  |
 | ⬜ | Hi-potion of Intelligence | 3 | Hi-potion of Intelligence ×3 |  |
@@ -155,13 +160,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
 | ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
 | ⬜ | Ice Crystal | 3 | Ice Crystal ×2 |  |
-| ⬜ | Ice Potion | 3 | Ice Potion ×3 |  |
 | ⬜ | Ironhide Powder | 3 | Ironhide Powder ×4 |  |
 | ⬜ | Ironwill Unguent | 3 | Ironwill Unguent ×3 |  |
-| ⬜ | Lavender Oil | 3 | Lavender Oil ×12 |  |
 | ⬜ | Lightning Crystal | 3 | Lightning Crystal ×2 |  |
 | ⬜ | Lightning Crystal | 3 | Lightning Crystal ×2 |  |
-| ⬜ | Lightning Potion | 3 | Lightning Potion ×3 |  |
 | ⬜ | Maddening Dagger | 3 | Maddening Dagger |  |
 | ⬜ | Moss-green Buffalo Leather Dye | 3 | Moss-green Buffalo Leather Dye ×12 |  |
 | ⬜ | Orchard-brown Canvas Dye | 3 | Orchard-brown Canvas Dye ×12 |  |
@@ -178,11 +180,9 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Stimulating Salts | 3 | Stimulating Salts ×4 |  |
 | ⬜ | Sunset-auburn Canvas Dye | 3 | Sunset-auburn Canvas Dye ×12 |  |
 | ⬜ | Water Crystal | 3 | Water Crystal ×2 |  |
-| ⬜ | Water Potion | 3 | Water Potion ×3 |  |
 | ⬜ | Wind Crystal | 3 | Wind Crystal |  |
 | ⬜ | Wind Crystal | 3 | Wind Crystal ×2 |  |
 | ⬜ | Wind Crystal | 3 | Wind Crystal ×2 |  |
-| ⬜ | Wind Potion | 3 | Wind Potion ×3 |  |
 | ⬜ | Woad-blue Canvas Dye | 3 | Woad-blue Canvas Dye ×12 |  |
 | ⬜ | Black Glass Lens | 4 | Black Glass Lens ×4 |  |
 | ⬜ | Blinding Potion | 4 | Blinding Potion ×3 |  |

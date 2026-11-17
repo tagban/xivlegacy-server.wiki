@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-490 of 531 working.
+529 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -383,6 +383,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Aquamarine Choker | 5 | Aquamarine Choker | Client-crafted at level 37 |
 | ✅ | Aquamarine Earrings | 5 | Aquamarine Earrings | Client-crafted at level 37 |
 | ✅ | Aquamarine Ring | 5 | Aquamarine Ring | Client-crafted at level 38 |
+| ✅ | Astral Eye | 5 | Astral Eye | Client-crafted at level 48 |
 | ✅ | Blue Coral Arrowheads | 5 | Blue Coral Arrowheads ×12 | Client-crafted at level 37 |
 | ✅ | Boarskin Ringbands of Flames | 5 | Boarskin Ringbands of Flames | Client-crafted at level 44 |
 | ✅ | Boarskin Ringbands of Frost | 5 | Boarskin Ringbands of Frost | Client-crafted at level 44 |
@@ -421,7 +422,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Heliodor Ring | 5 | Dated Heliodor Ring | Client-crafted at level 41 |
 | ✅ | Dated Iron Preserves (Green) | 5 | Dated Iron Preserves (Green) | Client-crafted at level 34 |
 | ✅ | Dated Iron Preserves (Red) | 5 | Dated Iron Preserves (Red) | Client-crafted at level 34 |
+| ✅ | Dated Jade Hora | 5 | Dated Jade Hora | Client-crafted at level 48 |
 | ✅ | Dated Jarl's Guisarme | 5 | Dated Jarl's Guisarme | Client-crafted at level 41 |
+| ✅ | Dated Mythril Choker | 5 | Dated Mythril Choker | Client-crafted at level 47 |
+| ✅ | Dated Mythril Wristlets | 5 | Dated Mythril Wristlets | Client-crafted at level 48 |
 | ✅ | Dated Ornate Silver Scepter | 5 | Dated Ornate Silver Scepter | Client-crafted at level 41 |
 | ✅ | Dated Peridot Earrings | 5 | Dated Peridot Earrings | Client-crafted at level 41 |
 | ✅ | Dated Peridot Ring | 5 | Dated Peridot Ring | Client-crafted at level 41 |
@@ -470,16 +474,27 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Peridot Ring | 5 | Peridot Ring | Client-crafted at level 38 |
 | ✅ | Red Coral Arrowheads | 5 | Red Coral Arrowheads ×12 | Client-crafted at level 41 |
 | ✅ | Red Coral Breastpin | 5 | Red Coral Breastpin | Client-crafted at level 38 |
+| ✅ | Rose Gold Clasps | 5 | Rose Gold Clasps | Client-crafted at level 48 |
+| ✅ | Rose Gold Nugget | 5 | Rose Gold Nugget | Client-crafted at level 48 |
 | ✅ | Silver Chakram | 5 | Silver Chakram ×24 | Client-crafted at level 41 |
 | ✅ | Silver Francisca | 5 | Silver Francisca ×24 | Client-crafted at level 41 |
 | ✅ | Thousand Needle | 5 | Thousand Needle | Client-crafted at level 41 |
 | ✅ | Tortoiseshell Hora | 5 | Tortoiseshell Hora | Client-crafted at level 41 |
 | ✅ | Water Brand | 5 | Water Brand | Client-crafted at level 44 |
 | ✅ | Yarzonshell Harpoon Head | 5 | Yarzonshell Harpoon Head | Client-crafted at level 38 |
+| ✅ | Alchemist's Monocle | 6 | Alchemist's Monocle | Client-crafted at level 48 |
 | ✅ | Amber Bracelets | 6 | Amber Bracelets | Client-crafted at level 47 |
 | ✅ | Amber Choker | 6 | Amber Choker | Client-crafted at level 47 |
+| ✅ | Amber Earrings | 6 | Amber Earrings | Client-crafted at level 47 |
+| ✅ | Amber Ring | 6 | Amber Ring | Client-crafted at level 47 |
+| ✅ | Astrolabe Clinometer | 6 | Astrolabe Clinometer | Client-crafted at level 48 |
+| ✅ | Black Pearl Bracelets | 6 | Black Pearl Bracelets | Client-crafted at level 47 |
+| ✅ | Black Pearl Choker | 6 | Black Pearl Choker | Client-crafted at level 47 |
+| ✅ | Black Pearl Earrings | 6 | Black Pearl Earrings | Client-crafted at level 48 |
+| ✅ | Black Pearl Ring | 6 | Black Pearl Ring | Client-crafted at level 48 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 44 |
 | ✅ | Coral Necklace | 6 | Coral Necklace | Client-crafted at level 47 |
+| ✅ | Electrum Choker | 6 | Electrum Choker | Client-crafted at level 47 |
 | ✅ | Electrum Circlet (Amber) | 6 | Electrum Circlet (Amber) | Client-crafted at level 47 |
 | ✅ | Electrum Circlet (Rubellite) | 6 | Electrum Circlet (Rubellite) | Client-crafted at level 47 |
 | ✅ | Electrum Circlet (Spinel) | 6 | Electrum Circlet (Spinel) | Client-crafted at level 47 |
@@ -492,50 +507,35 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Electrum Monocle (White) | 6 | Electrum Monocle (White) | Client-crafted at level 47 |
 | ✅ | Electrum Needle | 6 | Electrum Needle | Client-crafted at level 47 |
 | ✅ | Electrum Ring | 6 | Electrum Ring | Client-crafted at level 47 |
+| ✅ | Gilded Rosewood Fishing Rod | 6 | Gilded Rosewood Fishing Rod | Client-crafted at level 47 |
+| ✅ | Goldsmith's Turban | 6 | Goldsmith's Turban | Client-crafted at level 48 |
+| ✅ | Ivory Staff | 6 | Ivory Staff | Client-crafted at level 47 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 44 |
+| ✅ | Radiant Astral Eye | 6 | Radiant Astral Eye | Client-crafted at level 48 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 44 |
+| ✅ | Rose Gold Circlet | 6 | Rose Gold Circlet | Client-crafted at level 48 |
+| ✅ | Rose Gold Earrings | 6 | Rose Gold Earrings | Client-crafted at level 48 |
+| ✅ | Rose Gold Ingot | 6 | Rose Gold Ingot | Client-crafted at level 48 |
+| ✅ | Rubellite Bracelets | 6 | Rubellite Bracelets | Client-crafted at level 47 |
+| ✅ | Rubellite Choker | 6 | Rubellite Choker | Client-crafted at level 47 |
+| ✅ | Rubellite Earrings | 6 | Rubellite Earrings | Client-crafted at level 48 |
+| ✅ | Rubellite Ring | 6 | Rubellite Ring | Client-crafted at level 48 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 44 |
+| ✅ | Spinel Bracelets | 6 | Spinel Bracelets | Client-crafted at level 47 |
 | ✅ | Spinel Choker | 6 | Spinel Choker | Client-crafted at level 47 |
+| ✅ | Spinel Earrings | 6 | Spinel Earrings | Client-crafted at level 48 |
+| ✅ | Spinel Ring | 6 | Spinel Ring | Client-crafted at level 48 |
+| ✅ | Tourmaline Bracelets | 6 | Tourmaline Bracelets | Client-crafted at level 47 |
+| ✅ | Tourmaline Choker | 6 | Tourmaline Choker | Client-crafted at level 47 |
+| ✅ | Tourmaline Earrings | 6 | Tourmaline Earrings | Client-crafted at level 48 |
+| ✅ | Tourmaline Ring | 6 | Tourmaline Ring | Client-crafted at level 48 |
+| ✅ | Turquoise Bracelets | 6 | Turquoise Bracelets | Client-crafted at level 47 |
+| ✅ | Turquoise Choker | 6 | Turquoise Choker | Client-crafted at level 47 |
+| ✅ | Turquoise Earrings | 6 | Turquoise Earrings | Client-crafted at level 48 |
+| ✅ | Turquoise Ring | 6 | Turquoise Ring | Client-crafted at level 48 |
 | ✅ | Zircon Bracelets | 6 | Zircon Bracelets | Client-crafted at level 47 |
 | ✅ | Zircon Choker | 6 | Zircon Choker | Client-crafted at level 47 |
-| ⬜ | Astral Eye | 5 | Astral Eye |  |
-| ⬜ | Dated Jade Hora | 5 | Dated Jade Hora |  |
-| ⬜ | Dated Mythril Choker | 5 | Dated Mythril Choker |  |
-| ⬜ | Dated Mythril Wristlets | 5 | Dated Mythril Wristlets |  |
-| ⬜ | Rose Gold Clasps | 5 | Rose Gold Clasps |  |
-| ⬜ | Rose Gold Nugget | 5 | Rose Gold Nugget |  |
-| ⬜ | Alchemist's Monocle | 6 | Alchemist's Monocle |  |
-| ⬜ | Amber Earrings | 6 | Amber Earrings |  |
-| ⬜ | Amber Ring | 6 | Amber Ring |  |
+| ✅ | Zircon Earrings | 6 | Zircon Earrings | Client-crafted at level 47 |
+| ✅ | Zircon Ring | 6 | Zircon Ring | Client-crafted at level 47 |
 | ⬜ | Astrolabe | 6 | Astrolabe |  |
-| ⬜ | Astrolabe Clinometer | 6 | Astrolabe Clinometer |  |
-| ⬜ | Black Pearl Bracelets | 6 | Black Pearl Bracelets |  |
-| ⬜ | Black Pearl Choker | 6 | Black Pearl Choker |  |
-| ⬜ | Black Pearl Earrings | 6 | Black Pearl Earrings |  |
-| ⬜ | Black Pearl Ring | 6 | Black Pearl Ring |  |
 | ⬜ | Blacksmith's Goggles | 6 | Blacksmith's Goggles |  |
-| ⬜ | Electrum Choker | 6 | Electrum Choker |  |
-| ⬜ | Gilded Rosewood Fishing Rod | 6 | Gilded Rosewood Fishing Rod |  |
-| ⬜ | Goldsmith's Turban | 6 | Goldsmith's Turban |  |
-| ⬜ | Ivory Staff | 6 | Ivory Staff |  |
-| ⬜ | Radiant Astral Eye | 6 | Radiant Astral Eye |  |
-| ⬜ | Rose Gold Circlet | 6 | Rose Gold Circlet |  |
-| ⬜ | Rose Gold Earrings | 6 | Rose Gold Earrings |  |
-| ⬜ | Rose Gold Ingot | 6 | Rose Gold Ingot |  |
-| ⬜ | Rubellite Bracelets | 6 | Rubellite Bracelets |  |
-| ⬜ | Rubellite Choker | 6 | Rubellite Choker |  |
-| ⬜ | Rubellite Earrings | 6 | Rubellite Earrings |  |
-| ⬜ | Rubellite Ring | 6 | Rubellite Ring |  |
-| ⬜ | Spinel Bracelets | 6 | Spinel Bracelets |  |
-| ⬜ | Spinel Earrings | 6 | Spinel Earrings |  |
-| ⬜ | Spinel Ring | 6 | Spinel Ring |  |
-| ⬜ | Tourmaline Bracelets | 6 | Tourmaline Bracelets |  |
-| ⬜ | Tourmaline Choker | 6 | Tourmaline Choker |  |
-| ⬜ | Tourmaline Earrings | 6 | Tourmaline Earrings |  |
-| ⬜ | Tourmaline Ring | 6 | Tourmaline Ring |  |
-| ⬜ | Turquoise Bracelets | 6 | Turquoise Bracelets |  |
-| ⬜ | Turquoise Choker | 6 | Turquoise Choker |  |
-| ⬜ | Turquoise Earrings | 6 | Turquoise Earrings |  |
-| ⬜ | Turquoise Ring | 6 | Turquoise Ring |  |
-| ⬜ | Zircon Earrings | 6 | Zircon Earrings |  |
-| ⬜ | Zircon Ring | 6 | Zircon Ring |  |

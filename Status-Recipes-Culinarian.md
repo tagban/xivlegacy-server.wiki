@@ -4,12 +4,32 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-24 of 177 working.
+59 of 177 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
+| ✅ | Boiled Crayfish | 1 | Boiled Crayfish ×6 | Client-crafted at level 5 |
+| ✅ | Boiled Crayfish | 1 | Boiled Crayfish ×6 | Client-crafted at level 6 |
+| ✅ | Boiled Crayfish | 1 | Boiled Crayfish ×6 | Client-crafted at level 6 |
+| ✅ | Boiled Egg | 1 | Boiled Egg ×6 | Client-crafted at level 5 |
+| ✅ | Braised Pipira | 1 | Braised Pipira ×6 | Client-crafted at level 7 |
+| ✅ | Chanterelle Saute | 1 | Chanterelle Saute ×6 | Client-crafted at level 6 |
+| ✅ | Crayfish Ball | 1 | Crayfish Ball ×24 | Client-crafted at level 5 |
 | ✅ | Exorcism Bean | 1 | Exorcism Bean ×16 | Client-crafted at level 3 |
+| ✅ | Flatbread | 1 | Flatbread ×6 | Client-crafted at level 6 |
+| ✅ | Frumenty | 1 | Frumenty ×6 | Client-crafted at level 5 |
+| ✅ | Grilled Carp | 1 | Grilled Carp ×6 | Client-crafted at level 5 |
+| ✅ | Grilled Trout | 1 | Grilled Trout ×6 | Client-crafted at level 7 |
+| ✅ | Jack-o'-lantern | 1 | Jack-o'-lantern ×6 | Client-crafted at level 8 |
+| ✅ | Kukuru Butter | 1 | Kukuru Butter ×12 | Client-crafted at level 7 |
+| ✅ | Kukuru Powder | 1 | Kukuru Powder ×12 | Client-crafted at level 8 |
 | ✅ | Maple Sugar | 1 | Maple Sugar ×6 | Client-crafted at level 1 |
+| ✅ | Marmot Steak | 1 | Marmot Steak ×6 | Client-crafted at level 6 |
+| ✅ | Mutton Stew | 1 | Mutton Stew ×6 | Client-crafted at level 8 |
+| ✅ | Orange Juice | 1 | Orange Juice ×6 | Client-crafted at level 7 |
+| ✅ | Ore Fruitcake | 1 | Ore Fruitcake ×6 | Client-crafted at level 8 |
+| ✅ | Princess Pudding | 1 | Princess Pudding ×6 | Client-crafted at level 6 |
+| ✅ | Raisins | 1 | Raisins ×6 | Client-crafted at level 5 |
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 1 |
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 1 |
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 2 |
@@ -20,7 +40,8 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
 | ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
-| ✅ | Salted Butter | 1 | Salted Butter ×6 | Client-tested (Culinarian 1-10, recipe level 5): materials and crystals used, item received, exp granted. |
+| ✅ | Salt Cod | 1 | Salt Cod ×6 | Client-crafted at level 5 |
+| ✅ | Salted Butter | 1 | Salted Butter ×6 | Client-crafted at level 6 |
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 2 |
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 2 |
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 3 |
@@ -28,35 +49,24 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 3 |
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 4 |
 | ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 4 |
+| ✅ | Sweet Cream | 1 | Sweet Cream ×6 | Client-crafted at level 5 |
+| ✅ | Tomato Sauce | 1 | Tomato Sauce ×12 | Client-crafted at level 8 |
+| ✅ | Tree Toad Legs | 1 | Tree Toad Legs ×6 | Client-crafted at level 7 |
+| ✅ | Zoni | 1 | Zoni ×6 | Client-crafted at level 8 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 9 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
 | ✅ | Dried Prunes | 3 | Dried Prunes ×4 | Client-tested (Culinarian 21-30, recipe level 21): materials and crystals used, item received, exp granted. |
 | ✅ | Sea Sand | 3 | Sea Sand | Client-tested (Culinarian 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
 | ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-tested (Culinarian 31-40, recipe level 37): materials and crystals used, item received, exp granted. |
 | ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-tested (Culinarian 41-50, recipe level 50): materials and crystals used, item received, exp granted. |
-| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
-| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
-| ⬜ | Boiled Crayfish | 1 | Boiled Crayfish ×6 |  |
-| ⬜ | Boiled Egg | 1 | Boiled Egg ×6 |  |
-| ⬜ | Braised Pipira | 1 | Braised Pipira ×6 |  |
-| ⬜ | Chanterelle Saute | 1 | Chanterelle Saute ×6 |  |
-| ⬜ | Crayfish Ball | 1 | Crayfish Ball ×24 |  |
-| ⬜ | Flatbread | 1 | Flatbread ×6 |  |
-| ⬜ | Frumenty | 1 | Frumenty ×6 |  |
-| ⬜ | Grilled Carp | 1 | Grilled Carp ×6 |  |
-| ⬜ | Grilled Trout | 1 | Grilled Trout ×6 |  |
-| ⬜ | Jack-o'-lantern | 1 | Jack-o'-lantern ×6 |  |
-| ⬜ | Kukuru Butter | 1 | Kukuru Butter ×12 |  |
-| ⬜ | Kukuru Powder | 1 | Kukuru Powder ×12 |  |
-| ⬜ | Marmot Steak | 1 | Marmot Steak ×6 |  |
-| ⬜ | Mutton Stew | 1 | Mutton Stew ×6 |  |
-| ⬜ | Orange Juice | 1 | Orange Juice ×6 |  |
-| ⬜ | Ore Fruitcake | 1 | Ore Fruitcake ×6 |  |
-| ⬜ | Princess Pudding | 1 | Princess Pudding ×6 |  |
-| ⬜ | Raisins | 1 | Raisins ×6 |  |
-| ⬜ | Salt Cod | 1 | Salt Cod ×6 |  |
-| ⬜ | Sweet Cream | 1 | Sweet Cream ×6 |  |
-| ⬜ | Tomato Sauce | 1 | Tomato Sauce ×12 |  |
-| ⬜ | Tree Toad Legs | 1 | Tree Toad Legs ×6 |  |
-| ⬜ | Zoni | 1 | Zoni ×6 |  |
 | ⬜ | Apple Tart | 2 | Apple Tart ×5 |  |
 | ⬜ | Bubble Chocolate | 2 | Bubble Chocolate ×5 |  |
 | ⬜ | Chicken and Mushrooms | 2 | Chicken and Mushrooms ×5 |  |
@@ -81,18 +91,8 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | River Sand | 2 | River Sand |  |
 | ⬜ | River Sand | 2 | River Sand |  |
 | ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
 | ⬜ | Roasted Nopales | 2 | Roasted Nopales ×5 |  |
 | ⬜ | Salmon Meuniere | 2 | Salmon Meuniere ×5 |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
 | ⬜ | Sea Sand | 2 | Sea Sand |  |
 | ⬜ | Sea Sand | 2 | Sea Sand |  |
 | ⬜ | Sea Sand | 2 | Sea Sand |  |
