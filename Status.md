@@ -15,7 +15,7 @@ What works in XIVLegacy today, as of **2026-11-17**. "Working" means it was play
 | [Dungeons](Status-Dungeons) | 53 | 12 | 3 | 7 | 75 | 71% |
 | [Recipes](Status-Recipes) | 5384 | 0 | 0 | 0 | 5384 | 100% |
 | [Gathering](Status-Gathering) | 15 | 99 | 0 | 0 | 114 | 13% |
-| [Zones](Status-Zones) | 81 | 5 | 25 | 0 | 111 | 73% |
+| [Zones](Status-Zones) | 85 | 1 | 25 | 0 | 111 | 77% |
 
 Untested does not mean broken: those rows share code with tested ones but have not been played one by one yet. Known problems and design questions are kept in STUCK.md in the server repository.
 
