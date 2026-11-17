@@ -16,6 +16,6 @@ Every recipe in gamedata_recipes (5,384, ported from Meteor). Synthesis works cl
 | [Goldsmith](Status-Recipes-Goldsmith) | 531 | 0 | 0 | 0 | 531 | 100% | Finished |
 | [Leatherworker](Status-Recipes-Leatherworker) | 1053 | 0 | 0 | 0 | 1053 | 100% | Finished |
 | [Weaver](Status-Recipes-Weaver) | 2118 | 0 | 0 | 0 | 2118 | 100% | Finished |
-| [Alchemist](Status-Recipes-Alchemist) | 198 | 0 | 0 | 131 | 329 | 60% | Under way |
-| [Culinarian](Status-Recipes-Culinarian) | 144 | 0 | 0 | 33 | 177 | 81% | Under way |
-| **All** | 5220 | 0 | 0 | 164 | 5384 | 97% | 6 of 8 classes finished |
+| [Alchemist](Status-Recipes-Alchemist) | 329 | 0 | 0 | 0 | 329 | 100% | Finished |
+| [Culinarian](Status-Recipes-Culinarian) | 177 | 0 | 0 | 0 | 177 | 100% | Finished |
+| **All** | 5384 | 0 | 0 | 0 | 5384 | 100% | 8 of 8 classes finished |

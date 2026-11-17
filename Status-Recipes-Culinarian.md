@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-144 of 177 working.
+177 of 177 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -129,15 +129,18 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
 | ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
 | ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
+| ✅ | Shepherd's Pie | 3 | Shepherd's Pie ×4 | Client-crafted at level 49 |
 | ✅ | Spinach Saute | 3 | Spinach Saute ×4 | Client-crafted at level 22 |
 | ✅ | Stone Soup | 3 | Stone Soup ×4 | Client-crafted at level 22 |
 | ✅ | Acorn Cookie | 4 | Acorn Cookie ×3 | Client-crafted at level 34 |
+| ✅ | Apple Juice | 4 | Apple Juice ×3 | Client-crafted at level 40 |
 | ✅ | Bass Ball | 4 | Bass Ball ×24 | Client-crafted at level 25 |
 | ✅ | Blood Currant Tart | 4 | Blood Currant Tart ×3 | Client-crafted at level 31 |
 | ✅ | Cawl Cennin | 4 | Cawl Cennin ×3 | Client-crafted at level 31 |
 | ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-crafted at level 37 |
 | ✅ | Knight's Bread | 4 | Knight's Bread ×3 | Client-crafted at level 37 |
 | ✅ | Mugwort Carp | 4 | Mugwort Carp ×3 | Client-crafted at level 37 |
+| ✅ | Raptor Stew | 4 | Raptor Stew ×3 | Client-crafted at level 37 |
 | ✅ | Ratatouille | 4 | Ratatouille ×3 | Client-crafted at level 37 |
 | ✅ | River Sand | 4 | River Sand | Client-crafted at level 19 |
 | ✅ | River Sand | 4 | River Sand | Client-crafted at level 19 |
@@ -147,41 +150,38 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sea Sand | 4 | Sea Sand | Client-crafted at level 19 |
 | ✅ | Smoked Raptor | 4 | Smoked Raptor ×3 | Client-crafted at level 34 |
 | ✅ | Starlight Log | 4 | Starlight Log ×3 | Client-crafted at level 31 |
+| ✅ | Stuffed Artichoke | 4 | Stuffed Artichoke ×3 | Client-crafted at level 37 |
 | ✅ | Tuna Miq'abob | 4 | Tuna Miq'abob ×3 | Client-crafted at level 31 |
+| ✅ | Bouillabaisse | 5 | Bouillabaisse ×2 | Client-crafted at level 49 |
+| ✅ | Button Mushroom Saute | 5 | Button Mushroom Saute ×2 |  |
+| ✅ | Buttons in a Blanket | 5 | Buttons in a Blanket ×2 | Client-crafted at level 49 |
+| ✅ | Crowned Cake | 5 | Crowned Cake ×2 | Client-crafted at level 49 |
+| ✅ | Deviled Eggs | 5 | Deviled Eggs ×2 | Client-crafted at level 46 |
+| ✅ | Dzemael Gratin | 5 | Dzemael Gratin ×2 |  |
+| ✅ | Fish Soup | 5 | Fish Soup ×2 |  |
 | ✅ | Herring Ball | 5 | Herring Ball ×24 | Client-crafted at level 37 |
+| ✅ | Jerked Beef | 5 | Jerked Beef ×2 | Client-crafted at level 40 |
+| ✅ | La Noscean Toast | 5 | La Noscean Toast ×2 | Client-crafted at level 46 |
+| ✅ | Landtrap Salad | 5 | Landtrap Salad ×2 | Client-crafted at level 49 |
+| ✅ | Militia Rations | 5 | Militia Rations |  |
+| ✅ | Mulled Tea | 5 | Mulled Tea ×2 | Client-crafted at level 49 |
+| ✅ | Pastry Fish | 5 | Pastry Fish ×2 | Client-crafted at level 46 |
 | ✅ | River Sand | 5 | River Sand | Client-crafted at level 28 |
+| ✅ | Rolanberry Cheese | 5 | Rolanberry Cheese ×2 |  |
+| ✅ | Rolanberry Lassi | 5 | Rolanberry Lassi ×2 | Client-crafted at level 46 |
+| ✅ | Salt Cod Puffs | 5 | Salt Cod Puffs ×2 | Client-crafted at level 40 |
 | ✅ | Sea Sand | 5 | Sea Sand | Client-crafted at level 28 |
-| ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-tested (Culinarian 41-50, recipe level 50): materials and crystals used, item received, exp granted. |
-| ⬜ | Shepherd's Pie | 3 | Shepherd's Pie ×4 | Client craft failed at level 19: no recipe list (message 40201) |
-| ⬜ | Apple Juice | 4 | Apple Juice ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Raptor Stew | 4 | Raptor Stew ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Stuffed Artichoke | 4 | Stuffed Artichoke ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Bouillabaisse | 5 | Bouillabaisse ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Button Mushroom Saute | 5 | Button Mushroom Saute ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Buttons in a Blanket | 5 | Buttons in a Blanket ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Crowned Cake | 5 | Crowned Cake ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Deviled Eggs | 5 | Deviled Eggs ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Dzemael Gratin | 5 | Dzemael Gratin ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Fish Soup | 5 | Fish Soup ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Jerked Beef | 5 | Jerked Beef ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | La Noscean Toast | 5 | La Noscean Toast ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Landtrap Salad | 5 | Landtrap Salad ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Militia Rations | 5 | Militia Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Mulled Tea | 5 | Mulled Tea ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Pastry Fish | 5 | Pastry Fish ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Rolanberry Cheese | 5 | Rolanberry Cheese ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Rolanberry Lassi | 5 | Rolanberry Lassi ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Salt Cod Puffs | 5 | Salt Cod Puffs ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Tomato Pie | 5 | Tomato Pie ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Apkallu Omelette | 6 | Apkallu Omelette ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Beef Stew | 6 | Beef Stew ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Blessed Rations | 6 | Blessed Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Eft Steak | 6 | Eft Steak ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Finger Sandwich | 6 | Finger Sandwich ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Fortified Rations | 6 | Fortified Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Lava Toad Legs | 6 | Lava Toad Legs ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Musked Rations | 6 | Musked Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Spiked Rations | 6 | Spiked Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
-| ⬜ | Trapper's Quiche | 6 | Trapper's Quiche ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ✅ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 |  |
+| ✅ | Stuffed Cabbage | 5 | Stuffed Cabbage ×2 |  |
+| ✅ | Tomato Pie | 5 | Tomato Pie ×2 |  |
+| ✅ | Apkallu Omelette | 6 | Apkallu Omelette ×2 | Client-crafted at level 49 |
+| ✅ | Beef Stew | 6 | Beef Stew ×2 | Client-crafted at level 49 |
+| ✅ | Blessed Rations | 6 | Blessed Rations |  |
+| ✅ | Eft Steak | 6 | Eft Steak ×2 | Client-crafted at level 49 |
+| ✅ | Finger Sandwich | 6 | Finger Sandwich ×2 | Client-crafted at level 49 |
+| ✅ | Fortified Rations | 6 | Fortified Rations |  |
+| ✅ | Lava Toad Legs | 6 | Lava Toad Legs ×2 | Client-crafted at level 49 |
+| ✅ | Musked Rations | 6 | Musked Rations |  |
+| ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-crafted at level 49 |
+| ✅ | Spiked Rations | 6 | Spiked Rations |  |
+| ✅ | Trapper's Quiche | 6 | Trapper's Quiche ×2 | Client-crafted at level 49 |
