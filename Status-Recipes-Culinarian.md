@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-103 of 177 working.
+109 of 177 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Zoni | 1 | Zoni ×6 | Client-crafted at level 8 |
 | ✅ | Apple Tart | 2 | Apple Tart ×5 | Client-crafted at level 15 |
 | ✅ | Bubble Chocolate | 2 | Bubble Chocolate ×5 | Client-crafted at level 11 |
+| ✅ | Chicken and Mushrooms | 2 | Chicken and Mushrooms ×5 | Client-crafted at level 19 |
 | ✅ | Cider Vinegar | 2 | Cider Vinegar ×6 | Client-crafted at level 15 |
 | ✅ | Cottage Cheese | 2 | Cottage Cheese ×5 | Client-crafted at level 16 |
 | ✅ | Dodo Omelette | 2 | Dodo Omelette ×5 | Client-crafted at level 11 |
@@ -63,6 +64,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Goby Ball | 2 | Goby Ball ×24 | Client-crafted at level 12 |
 | ✅ | Grilled Dodo | 2 | Grilled Dodo ×5 | Client-crafted at level 11 |
 | ✅ | Heart Chocolate | 2 | Heart Chocolate ×5 | Client-crafted at level 12 |
+| ✅ | Honey Muffin | 2 | Honey Muffin ×5 | Client-crafted at level 19 |
 | ✅ | Lentils & Chestnuts | 2 | Lentils & Chestnuts ×5 | Client-crafted at level 15 |
 | ✅ | Meat Miq'abob | 2 | Meat Miq'abob ×5 | Client-crafted at level 15 |
 | ✅ | Mole Loaf | 2 | Mole Loaf ×5 | Client-crafted at level 12 |
@@ -110,10 +112,12 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
 | ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
 | ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-tested (Culinarian 31-40, recipe level 37): materials and crystals used, item received, exp granted. |
+| ✅ | River Sand | 4 | River Sand | Client-crafted at level 19 |
+| ✅ | River Sand | 4 | River Sand | Client-crafted at level 19 |
+| ✅ | Sea Sand | 4 | Sea Sand | Client-crafted at level 19 |
+| ✅ | Sea Sand | 4 | Sea Sand | Client-crafted at level 19 |
 | ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-tested (Culinarian 41-50, recipe level 50): materials and crystals used, item received, exp granted. |
-| ⬜ | Chicken and Mushrooms | 2 | Chicken and Mushrooms ×5 |  |
 | ⬜ | Grape Juice | 2 | Grape Juice ×5 |  |
-| ⬜ | Honey Muffin | 2 | Honey Muffin ×5 |  |
 | ⬜ | Aldgoat Steak | 3 | Aldgoat Steak ×4 |  |
 | ⬜ | Alligator Salad | 3 | Alligator Salad ×4 |  |
 | ⬜ | Baked Sole | 3 | Baked Sole ×4 |  |
@@ -131,7 +135,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Orobon Stew | 3 | Orobon Stew ×4 |  |
 | ⬜ | Pea Soup | 3 | Pea Soup ×4 |  |
 | ⬜ | Roast Dodo | 3 | Roast Dodo ×4 |  |
-| ⬜ | Shepherd's Pie | 3 | Shepherd's Pie ×4 |  |
+| ⬜ | Shepherd's Pie | 3 | Shepherd's Pie ×4 | Client craft failed at level 19: no recipe list (message 40201) |
 | ⬜ | Spinach Saute | 3 | Spinach Saute ×4 |  |
 | ⬜ | Stone Soup | 3 | Stone Soup ×4 |  |
 | ⬜ | Acorn Cookie | 4 | Acorn Cookie ×3 |  |
@@ -143,12 +147,8 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Mugwort Carp | 4 | Mugwort Carp ×3 |  |
 | ⬜ | Raptor Stew | 4 | Raptor Stew ×3 |  |
 | ⬜ | Ratatouille | 4 | Ratatouille ×3 |  |
-| ⬜ | River Sand | 4 | River Sand |  |
-| ⬜ | River Sand | 4 | River Sand |  |
 | ⬜ | Sauerkraut | 4 | Sauerkraut ×3 |  |
 | ⬜ | Scrambled Eggs | 4 | Scrambled Eggs ×3 |  |
-| ⬜ | Sea Sand | 4 | Sea Sand |  |
-| ⬜ | Sea Sand | 4 | Sea Sand |  |
 | ⬜ | Smoked Raptor | 4 | Smoked Raptor ×3 |  |
 | ⬜ | Starlight Log | 4 | Starlight Log ×3 |  |
 | ⬜ | Stuffed Artichoke | 4 | Stuffed Artichoke ×3 |  |

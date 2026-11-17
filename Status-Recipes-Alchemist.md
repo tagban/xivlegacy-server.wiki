@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-158 of 329 working.
+165 of 329 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -115,6 +115,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Rubber | 2 | Rubber ×3 | Client-crafted at level 9 |
 | ✅ | Rubber Band | 2 | Rubber Band ×3 | Client-crafted at level 12 |
 | ✅ | Silencing Powder | 2 | Silencing Powder ×4 | Client-crafted at level 21 |
+| ✅ | Speaking Salts | 2 | Speaking Salts ×4 | Client-crafted at level 21 |
 | ✅ | Vert Lacquer | 2 | Vert Lacquer ×12 | Client-crafted at level 17 |
 | ✅ | Water Crystal | 2 | Water Crystal | Client-crafted at level 18 |
 | ✅ | Water Shard | 2 | Water Shard ×16 | Client-crafted at level 10 |
@@ -133,12 +134,18 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Earth Potion | 3 | Earth Potion ×3 | Client-crafted at level 14 |
 | ✅ | Fire Crystal | 3 | Fire Crystal ×2 | Client-crafted at level 20 |
 | ✅ | Fire Potion | 3 | Fire Potion ×3 | Client-crafted at level 14 |
+| ✅ | Flame Receptacle | 3 | Flame Receptacle | Client-crafted at level 21 |
 | ✅ | Ice Crystal | 3 | Ice Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Ice Potion | 3 | Ice Potion ×3 | Client-crafted at level 13 |
 | ✅ | Lavender Oil | 3 | Lavender Oil ×12 | Client-crafted at level 13 |
 | ✅ | Lightning Crystal | 3 | Lightning Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Lightning Crystal | 3 | Lightning Crystal ×2 | Client-crafted at level 20 |
 | ✅ | Lightning Potion | 3 | Lightning Potion ×3 | Client-crafted at level 14 |
+| ✅ | Maddening Dagger | 3 | Maddening Dagger | Client-crafted at level 21 |
+| ✅ | Moss-green Buffalo Leather Dye | 3 | Moss-green Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Oxblood-red Buffalo Leather Dye | 3 | Oxblood-red Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Sleeping Powder | 3 | Sleeping Powder ×4 | Client-crafted at level 21 |
+| ✅ | Soot-black Buffalo Leather Dye | 3 | Soot-black Buffalo Leather Dye ×12 | Client-crafted at level 21 |
 | ✅ | Water Crystal | 3 | Water Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Water Potion | 3 | Water Potion ×3 | Client-crafted at level 14 |
 | ✅ | Wind Crystal | 3 | Wind Crystal | Client-crafted at level 19 |
@@ -166,7 +173,6 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Wind Crystal | 4 | Wind Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Wind Crystal | 4 | Wind Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Disabling Powder | 5 | Disabling Powder ×4 | Client-tested (Alchemist 31-40, recipe level 33): materials and crystals used, item received, exp granted. |
-| ⬜ | Speaking Salts | 2 | Speaking Salts ×4 |  |
 | ⬜ | Black Glass Lens | 3 | Black Glass Lens |  |
 | ⬜ | Black Urushi | 3 | Black Urushi ×12 |  |
 | ⬜ | Blue Enamel | 3 | Blue Enamel ×12 |  |
@@ -177,7 +183,6 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Paralyzing Dagger | 3 | Dated Paralyzing Dagger |  |
 | ⬜ | Dated Sleeping Dagger | 3 | Dated Sleeping Dagger |  |
 | ⬜ | Desert-yellow Buffalo Leather Dye | 3 | Desert-yellow Buffalo Leather Dye ×12 |  |
-| ⬜ | Flame Receptacle | 3 | Flame Receptacle |  |
 | ⬜ | Hi-potion | 3 | Hi-potion ×4 |  |
 | ⬜ | Hi-potion of Intelligence | 3 | Hi-potion of Intelligence ×3 |  |
 | ⬜ | Hi-potion of Mind | 3 | Hi-potion of Mind ×3 |  |
@@ -187,10 +192,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
 | ⬜ | Ironhide Powder | 3 | Ironhide Powder ×4 |  |
 | ⬜ | Ironwill Unguent | 3 | Ironwill Unguent ×3 |  |
-| ⬜ | Maddening Dagger | 3 | Maddening Dagger |  |
-| ⬜ | Moss-green Buffalo Leather Dye | 3 | Moss-green Buffalo Leather Dye ×12 |  |
 | ⬜ | Orchard-brown Canvas Dye | 3 | Orchard-brown Canvas Dye ×12 |  |
-| ⬜ | Oxblood-red Buffalo Leather Dye | 3 | Oxblood-red Buffalo Leather Dye ×12 |  |
 | ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
 | ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
 | ⬜ | Purple Enamel | 3 | Purple Enamel ×12 |  |
@@ -198,8 +200,6 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Reviving Salts | 3 | Reviving Salts ×4 |  |
 | ⬜ | Rose-pink Canvas Dye | 3 | Rose-pink Canvas Dye ×12 |  |
 | ⬜ | Russet-brown Buffalo Leather Dye | 3 | Russet-brown Buffalo Leather Dye ×12 |  |
-| ⬜ | Sleeping Powder | 3 | Sleeping Powder ×4 |  |
-| ⬜ | Soot-black Buffalo Leather Dye | 3 | Soot-black Buffalo Leather Dye ×12 |  |
 | ⬜ | Stimulating Salts | 3 | Stimulating Salts ×4 |  |
 | ⬜ | Sunset-auburn Canvas Dye | 3 | Sunset-auburn Canvas Dye ×12 |  |
 | ⬜ | Woad-blue Canvas Dye | 3 | Woad-blue Canvas Dye ×12 |  |

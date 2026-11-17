@@ -51,7 +51,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Maple Dagger Grip | 1 | Maple Dagger Grip | Client-crafted at level 10 |
 | ✅ | Maple Fishing Rod | 1 | Maple Fishing Rod | Client-crafted at level 8 |
 | ✅ | Maple Hammer Grip | 1 | Maple Hammer Grip | Client-crafted at level 10 |
-| ✅ | Maple Hatchet Haft | 1 | Maple Hatchet Haft | Client-crafted at level 9 |
+| ✅ | Maple Hatchet Haft | 1 | Maple Hatchet Haft | Client-crafted at level 10 |
 | ✅ | Maple Head Knife Grip | 1 | Maple Head Knife Grip | Client-crafted at level 10 |
 | ✅ | Maple Knife Grip | 1 | Maple Knife Grip | Client-crafted at level 10 |
 | ✅ | Maple Longbow | 1 | Maple Longbow | Client-crafted at level 8 |
