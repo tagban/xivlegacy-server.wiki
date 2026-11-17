@@ -1,6 +1,6 @@
 # Levequests
 
-As of **2026-11-16**. Back to [[Status]].
+As of **2026-11-17**. Back to [[Status]].
 
 Every leve with a title in the 1.23b client's own leve sheets (361 of the 624 rows in gamedata_guildleves). Left out: rows the client titles "x" (blanks or leves retired before 1.23b), developer test rows (Kill 'em all!, dummy) and rows the client has no title for. Battle covers regional, faction (Operation) and Grand Company leves. Names are the client's titles, with the leve type in brackets. Since #227 the levemete hands out regional leves only (Sweep, Chase, Hunt, Gather, Round, Detect and Necrologos); faction leves wait for its faction menus, and Survive is blocked. Since #228 each Grand Company officer offers its company's leves at their camp. Working means that leve was played in the client; the other offered leves use the same code but were not played one by one.
 

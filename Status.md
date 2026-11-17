@@ -1,6 +1,6 @@
 # Status
 
-What works in XIVLegacy today, as of **2026-11-16**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
+What works in XIVLegacy today, as of **2026-11-17**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
@@ -13,7 +13,7 @@ What works in XIVLegacy today, as of **2026-11-16**. "Working" means it was play
 | [Item functions](Status-Item-functions) | 7 | 0 | 0 | 346 | 353 | 2% |
 | [Monster abilities](Status-Monster-abilities) | 63 | 1 | 0 | 432 | 496 | 13% |
 | [Dungeons](Status-Dungeons) | 53 | 12 | 3 | 7 | 75 | 71% |
-| [Recipes](Status-Recipes) | 4518 | 0 | 0 | 866 | 5384 | 84% |
+| [Recipes](Status-Recipes) | 4660 | 0 | 0 | 724 | 5384 | 87% |
 | [Gathering](Status-Gathering) | 15 | 99 | 0 | 0 | 114 | 13% |
 | [Zones](Status-Zones) | 81 | 5 | 25 | 0 | 111 | 73% |
 

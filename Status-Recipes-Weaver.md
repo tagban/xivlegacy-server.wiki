@@ -1,10 +1,10 @@
 # Recipes: Weaver
 
-As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
+As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1989 of 2118 working.
+2040 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1575,6 +1575,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Coatee (Brown) | 5 | Linen Coatee (Brown) | Client-crafted at level 39 |
 | ✅ | Linen Coatee (Red) | 5 | Linen Coatee (Red) | Client-crafted at level 39 |
 | ✅ | Linen Coatee (Yellow) | 5 | Linen Coatee (Yellow) | Client-crafted at level 39 |
+| ✅ | Linen Coatee Body | 5 | Linen Coatee Body | Client-crafted at level 50 |
+| ✅ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) | Client-crafted at level 50 |
+| ✅ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) | Client-crafted at level 50 |
 | ✅ | Linen Coatee of Crafting | 5 | Linen Coatee of Crafting | Client-crafted at level 39 |
 | ✅ | Linen Coatee of Crafting (Blue) | 5 | Linen Coatee of Crafting (Blue) | Client-crafted at level 39 |
 | ✅ | Linen Coatee of Crafting (Brown) | 5 | Linen Coatee of Crafting (Brown) | Client-crafted at level 39 |
@@ -1900,6 +1903,26 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 46 |
+| ✅ | Felt Beret | 6 | Felt Beret | Client-crafted at level 49 |
+| ✅ | Felt Beret (Blue) | 6 | Felt Beret (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Beret (Brown) | 6 | Felt Beret (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Beret (Green) | 6 | Felt Beret (Green) | Client-crafted at level 49 |
+| ✅ | Felt Beret (Red) | 6 | Felt Beret (Red) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Dexterity | 6 | Felt Beret of Dexterity | Client-crafted at level 49 |
+| ✅ | Felt Beret of Dexterity (Blue) | 6 | Felt Beret of Dexterity (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Dexterity (Brown) | 6 | Felt Beret of Dexterity (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Dexterity (Green) | 6 | Felt Beret of Dexterity (Green) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Dexterity (Red) | 6 | Felt Beret of Dexterity (Red) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Intelligence | 6 | Felt Beret of Intelligence | Client-crafted at level 49 |
+| ✅ | Felt Beret of Intelligence (Blue) | 6 | Felt Beret of Intelligence (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Intelligence (Brown) | 6 | Felt Beret of Intelligence (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Intelligence (Green) | 6 | Felt Beret of Intelligence (Green) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Intelligence (Red) | 6 | Felt Beret of Intelligence (Red) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Vitality | 6 | Felt Beret of Vitality | Client-crafted at level 49 |
+| ✅ | Felt Beret of Vitality (Blue) | 6 | Felt Beret of Vitality (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Vitality (Brown) | 6 | Felt Beret of Vitality (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Vitality (Green) | 6 | Felt Beret of Vitality (Green) | Client-crafted at level 49 |
+| ✅ | Felt Beret of Vitality (Red) | 6 | Felt Beret of Vitality (Red) | Client-crafted at level 49 |
 | ✅ | Felt Chausses | 6 | Felt Chausses | Client-crafted at level 48 |
 | ✅ | Felt Chausses (Blue) | 6 | Felt Chausses (Blue) | Client-crafted at level 48 |
 | ✅ | Felt Chausses (Brown) | 6 | Felt Chausses (Brown) | Client-crafted at level 48 |
@@ -1956,9 +1979,37 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Halfgloves of Intelligence (Green) | 6 | Felt Halfgloves of Intelligence (Green) | Client-crafted at level 49 |
 | ✅ | Felt Halfgloves of Intelligence (Red) | 6 | Felt Halfgloves of Intelligence (Red) | Client-crafted at level 49 |
 | ✅ | Felt Halfgloves of Vitality | 6 | Felt Halfgloves of Vitality | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Vitality (Blue) | 6 | Felt Halfgloves of Vitality (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Vitality (Brown) | 6 | Felt Halfgloves of Vitality (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Vitality (Green) | 6 | Felt Halfgloves of Vitality (Green) | Client-crafted at level 49 |
+| ✅ | Felt Halfgloves of Vitality (Red) | 6 | Felt Halfgloves of Vitality (Red) | Client-crafted at level 49 |
 | ✅ | Felt Kecks | 6 | Felt Kecks | Client-crafted at level 48 |
 | ✅ | Felt Kecks (Blue) | 6 | Felt Kecks (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Work Gloves | 6 | Felt Work Gloves | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves (Blue) | 6 | Felt Work Gloves (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves (Brown) | 6 | Felt Work Gloves (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves (Green) | 6 | Felt Work Gloves (Green) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves (Red) | 6 | Felt Work Gloves (Red) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Dexterity | 6 | Felt Work Gloves of Dexterity | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Dexterity (Blue) | 6 | Felt Work Gloves of Dexterity (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Dexterity (Brown) | 6 | Felt Work Gloves of Dexterity (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Dexterity (Green) | 6 | Felt Work Gloves of Dexterity (Green) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Dexterity (Red) | 6 | Felt Work Gloves of Dexterity (Red) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Strength | 6 | Felt Work Gloves of Strength | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Strength (Blue) | 6 | Felt Work Gloves of Strength (Blue) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Strength (Brown) | 6 | Felt Work Gloves of Strength (Brown) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Strength (Green) | 6 | Felt Work Gloves of Strength (Green) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Strength (Red) | 6 | Felt Work Gloves of Strength (Red) | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Vitality | 6 | Felt Work Gloves of Vitality | Client-crafted at level 49 |
+| ✅ | Felt Work Gloves of Vitality (Blue) | 6 | Felt Work Gloves of Vitality (Blue) | Client-crafted at level 50 |
+| ✅ | Felt Work Gloves of Vitality (Brown) | 6 | Felt Work Gloves of Vitality (Brown) | Client-crafted at level 50 |
+| ✅ | Felt Work Gloves of Vitality (Green) | 6 | Felt Work Gloves of Vitality (Green) | Client-crafted at level 50 |
+| ✅ | Felt Work Gloves of Vitality (Red) | 6 | Felt Work Gloves of Vitality (Red) | Client-crafted at level 50 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 46 |
+| ✅ | Rainmaker's Hat | 6 | Rainmaker's Hat | Client-crafted at level 50 |
+| ✅ | Rainmaker's Hat (Blue) | 6 | Rainmaker's Hat (Blue) | Client-crafted at level 50 |
+| ✅ | Rainmaker's Tunic | 6 | Rainmaker's Tunic | Client-crafted at level 50 |
+| ✅ | Rainmaker's Tunic (Blue) | 6 | Rainmaker's Tunic (Blue) | Client-crafted at level 50 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 46 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 46 |
 | ✅ | Woolen Cowl | 6 | Woolen Cowl | Client-crafted at level 47 |
@@ -2023,37 +2074,14 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Brown) | 5 | Dated Linen Wedge Cap (Brown) |  |
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
-| ⬜ | Linen Coatee Body | 5 | Linen Coatee Body |  |
-| ⬜ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) |  |
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
-| ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
 | ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
 | ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
 | ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
-| ⬜ | Felt Beret | 6 | Felt Beret |  |
-| ⬜ | Felt Beret (Blue) | 6 | Felt Beret (Blue) |  |
-| ⬜ | Felt Beret (Brown) | 6 | Felt Beret (Brown) |  |
-| ⬜ | Felt Beret (Green) | 6 | Felt Beret (Green) |  |
-| ⬜ | Felt Beret (Red) | 6 | Felt Beret (Red) |  |
-| ⬜ | Felt Beret of Dexterity | 6 | Felt Beret of Dexterity |  |
-| ⬜ | Felt Beret of Dexterity (Blue) | 6 | Felt Beret of Dexterity (Blue) |  |
-| ⬜ | Felt Beret of Dexterity (Brown) | 6 | Felt Beret of Dexterity (Brown) |  |
-| ⬜ | Felt Beret of Dexterity (Green) | 6 | Felt Beret of Dexterity (Green) |  |
-| ⬜ | Felt Beret of Dexterity (Red) | 6 | Felt Beret of Dexterity (Red) |  |
-| ⬜ | Felt Beret of Intelligence | 6 | Felt Beret of Intelligence |  |
-| ⬜ | Felt Beret of Intelligence (Blue) | 6 | Felt Beret of Intelligence (Blue) |  |
-| ⬜ | Felt Beret of Intelligence (Brown) | 6 | Felt Beret of Intelligence (Brown) |  |
-| ⬜ | Felt Beret of Intelligence (Green) | 6 | Felt Beret of Intelligence (Green) |  |
-| ⬜ | Felt Beret of Intelligence (Red) | 6 | Felt Beret of Intelligence (Red) |  |
-| ⬜ | Felt Beret of Vitality | 6 | Felt Beret of Vitality |  |
-| ⬜ | Felt Beret of Vitality (Blue) | 6 | Felt Beret of Vitality (Blue) |  |
-| ⬜ | Felt Beret of Vitality (Brown) | 6 | Felt Beret of Vitality (Brown) |  |
-| ⬜ | Felt Beret of Vitality (Green) | 6 | Felt Beret of Vitality (Green) |  |
-| ⬜ | Felt Beret of Vitality (Red) | 6 | Felt Beret of Vitality (Red) |  |
 | ⬜ | Felt Bliaud | 6 | Felt Bliaud |  |
 | ⬜ | Felt Bliaud (Blue) | 6 | Felt Bliaud (Blue) |  |
 | ⬜ | Felt Bliaud (Brown) | 6 | Felt Bliaud (Brown) |  |
@@ -2069,39 +2097,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Gaskins (Brown) | 6 | Felt Gaskins (Brown) |  |
 | ⬜ | Felt Gaskins (Green) | 6 | Felt Gaskins (Green) |  |
 | ⬜ | Felt Gaskins (Red) | 6 | Felt Gaskins (Red) |  |
-| ⬜ | Felt Halfgloves of Vitality (Blue) | 6 | Felt Halfgloves of Vitality (Blue) |  |
-| ⬜ | Felt Halfgloves of Vitality (Brown) | 6 | Felt Halfgloves of Vitality (Brown) |  |
-| ⬜ | Felt Halfgloves of Vitality (Green) | 6 | Felt Halfgloves of Vitality (Green) |  |
-| ⬜ | Felt Halfgloves of Vitality (Red) | 6 | Felt Halfgloves of Vitality (Red) |  |
 | ⬜ | Felt Trousers | 6 | Felt Trousers |  |
 | ⬜ | Felt Trousers (Blue) | 6 | Felt Trousers (Blue) |  |
 | ⬜ | Felt Trousers (Brown) | 6 | Felt Trousers (Brown) |  |
 | ⬜ | Felt Trousers (Green) | 6 | Felt Trousers (Green) |  |
 | ⬜ | Felt Trousers (Red) | 6 | Felt Trousers (Red) |  |
-| ⬜ | Felt Work Gloves | 6 | Felt Work Gloves |  |
-| ⬜ | Felt Work Gloves (Blue) | 6 | Felt Work Gloves (Blue) |  |
-| ⬜ | Felt Work Gloves (Brown) | 6 | Felt Work Gloves (Brown) |  |
-| ⬜ | Felt Work Gloves (Green) | 6 | Felt Work Gloves (Green) |  |
-| ⬜ | Felt Work Gloves (Red) | 6 | Felt Work Gloves (Red) |  |
-| ⬜ | Felt Work Gloves of Dexterity | 6 | Felt Work Gloves of Dexterity |  |
-| ⬜ | Felt Work Gloves of Dexterity (Blue) | 6 | Felt Work Gloves of Dexterity (Blue) |  |
-| ⬜ | Felt Work Gloves of Dexterity (Brown) | 6 | Felt Work Gloves of Dexterity (Brown) |  |
-| ⬜ | Felt Work Gloves of Dexterity (Green) | 6 | Felt Work Gloves of Dexterity (Green) |  |
-| ⬜ | Felt Work Gloves of Dexterity (Red) | 6 | Felt Work Gloves of Dexterity (Red) |  |
-| ⬜ | Felt Work Gloves of Strength | 6 | Felt Work Gloves of Strength |  |
-| ⬜ | Felt Work Gloves of Strength (Blue) | 6 | Felt Work Gloves of Strength (Blue) |  |
-| ⬜ | Felt Work Gloves of Strength (Brown) | 6 | Felt Work Gloves of Strength (Brown) |  |
-| ⬜ | Felt Work Gloves of Strength (Green) | 6 | Felt Work Gloves of Strength (Green) |  |
-| ⬜ | Felt Work Gloves of Strength (Red) | 6 | Felt Work Gloves of Strength (Red) |  |
-| ⬜ | Felt Work Gloves of Vitality | 6 | Felt Work Gloves of Vitality |  |
-| ⬜ | Felt Work Gloves of Vitality (Blue) | 6 | Felt Work Gloves of Vitality (Blue) |  |
-| ⬜ | Felt Work Gloves of Vitality (Brown) | 6 | Felt Work Gloves of Vitality (Brown) |  |
-| ⬜ | Felt Work Gloves of Vitality (Green) | 6 | Felt Work Gloves of Vitality (Green) |  |
-| ⬜ | Felt Work Gloves of Vitality (Red) | 6 | Felt Work Gloves of Vitality (Red) |  |
-| ⬜ | Rainmaker's Hat | 6 | Rainmaker's Hat |  |
-| ⬜ | Rainmaker's Hat (Blue) | 6 | Rainmaker's Hat (Blue) |  |
-| ⬜ | Rainmaker's Tunic | 6 | Rainmaker's Tunic |  |
-| ⬜ | Rainmaker's Tunic (Blue) | 6 | Rainmaker's Tunic (Blue) |  |
 | ⬜ | Vanya Crakows | 6 | Vanya Crakows |  |
 | ⬜ | Vanya Crakows (Black) | 6 | Vanya Crakows (Black) |  |
 | ⬜ | Vanya Crakows (Purple) | 6 | Vanya Crakows (Purple) |  |

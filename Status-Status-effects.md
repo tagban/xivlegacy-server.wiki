@@ -1,6 +1,6 @@
 # Status effects
 
-As of **2026-11-16**. Back to [[Status]].
+As of **2026-11-17**. Back to [[Status]].
 
 Every client status in server_statuseffects plus Well Fed (99; five server-only rows, the proc and EXP-chain counters, left out; names ending in 2 or 3 are separate client ids that share a name). Stat changes run since #112, every effect was audited in #126, and combat formulas read accuracy, evasion, potency and resistances since #128. Prevent-type statuses hold monsters (#95) and players (#126). Statuses the level 1-20 tests (#170) check are noted, but only client checks make a row Working.
 

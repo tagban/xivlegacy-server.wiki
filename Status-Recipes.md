@@ -1,6 +1,6 @@
 # Recipes
 
-As of **2026-11-16**. Back to [[Status]].
+As of **2026-11-17**. Back to [[Status]].
 
 Synthesis work: [#270](https://github.com/tagban/xivlegacy-server/pull/270), [#278](https://github.com/tagban/xivlegacy-server/pull/278), [#282](https://github.com/tagban/xivlegacy-server/pull/282). Untested rows: Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed.
 
@@ -13,9 +13,9 @@ Every recipe in gamedata_recipes (5,384, ported from Meteor). Synthesis works cl
 | [Carpenter](Status-Recipes-Carpenter) | 386 | 0 | 0 | 0 | 386 | 100% | Finished |
 | [Blacksmith](Status-Recipes-Blacksmith) | 389 | 0 | 0 | 0 | 389 | 100% | Finished |
 | [Armorer](Status-Recipes-Armorer) | 400 | 0 | 0 | 1 | 401 | 100% | Under way |
-| [Goldsmith](Status-Recipes-Goldsmith) | 364 | 0 | 0 | 167 | 531 | 69% | Under way |
-| [Leatherworker](Status-Recipes-Leatherworker) | 980 | 0 | 0 | 73 | 1053 | 93% | Under way |
-| [Weaver](Status-Recipes-Weaver) | 1989 | 0 | 0 | 129 | 2118 | 94% | Under way |
+| [Goldsmith](Status-Recipes-Goldsmith) | 406 | 0 | 0 | 125 | 531 | 76% | Under way |
+| [Leatherworker](Status-Recipes-Leatherworker) | 1029 | 0 | 0 | 24 | 1053 | 98% | Under way |
+| [Weaver](Status-Recipes-Weaver) | 2040 | 0 | 0 | 78 | 2118 | 96% | Under way |
 | [Alchemist](Status-Recipes-Alchemist) | 5 | 0 | 0 | 324 | 329 | 2% | Not started |
 | [Culinarian](Status-Recipes-Culinarian) | 5 | 0 | 0 | 172 | 177 | 3% | Not started |
-| **All** | 4518 | 0 | 0 | 866 | 5384 | 84% | 2 of 8 classes finished |
+| **All** | 4660 | 0 | 0 | 724 | 5384 | 87% | 2 of 8 classes finished |

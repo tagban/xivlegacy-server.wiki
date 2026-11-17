@@ -1,10 +1,10 @@
 # Recipes: Leatherworker
 
-As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
+As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-980 of 1053 working.
+1029 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -813,6 +813,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Subligar (Black) | 5 | Dated Leather Subligar (Black) | Client-crafted at level 32 |
 | ✅ | Dated Leather Subligar (Green) | 5 | Dated Leather Subligar (Green) | Client-crafted at level 32 |
 | ✅ | Dated Lightning Brand | 5 | Dated Lightning Brand | Client-crafted at level 42 |
+| ✅ | Dated Peiste Cesti | 5 | Dated Peiste Cesti | Client-crafted at level 49 |
 | ✅ | Dated Plumed Iron Hatchet | 5 | Dated Plumed Iron Hatchet | Client-crafted at level 42 |
 | ✅ | Dated Raptorskin Targe | 5 | Dated Raptorskin Targe | Client-crafted at level 45 |
 | ✅ | Dated Safari Belt | 5 | Dated Safari Belt | Client-crafted at level 37 |
@@ -935,6 +936,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Toadskin Chest Guard | 5 | Toadskin Chest Guard | Client-crafted at level 30 |
 | ✅ | Toadskin Vamps (Brown) | 5 | Toadskin Vamps (Brown) ×12 | Client-crafted at level 30 |
+| ✅ | Uraeus Leather | 5 | Uraeus Leather | Client-crafted at level 49 |
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
@@ -948,6 +950,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 44 |
 | ✅ | Felt Bracers | 6 | Felt Bracers | Client-crafted at level 48 |
 | ✅ | Felt Bracers (Blue) | 6 | Felt Bracers (Blue) | Client-crafted at level 48 |
+| ✅ | Gryphonskin Gloves | 6 | Gryphonskin Gloves | Client-crafted at level 49 |
+| ✅ | Gryphonskin Gloves (Black) | 6 | Gryphonskin Gloves (Black) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Gloves (Red) | 6 | Gryphonskin Gloves (Red) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Gloves (White) | 6 | Gryphonskin Gloves (White) | Client-crafted at level 49 |
+| ✅ | Gryphonskin Gloves (Yellow) | 6 | Gryphonskin Gloves (Yellow) | Client-crafted at level 49 |
 | ✅ | Hunting Moccasins | 6 | Hunting Moccasins | Client-crafted at level 48 |
 | ✅ | Hunting Moccasins (White) | 6 | Hunting Moccasins (White) | Client-crafted at level 48 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 44 |
@@ -975,31 +982,66 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Raptorskin Harness (Blue) | 6 | Raptorskin Harness (Blue) | Client-crafted at level 45 |
 | ✅ | Raptorskin Harness (Red) | 6 | Raptorskin Harness (Red) | Client-crafted at level 45 |
 | ✅ | Raptorskin Harness (White) | 6 | Raptorskin Harness (White) | Client-crafted at level 45 |
+| ✅ | Raptorskin Jerkin | 6 | Raptorskin Jerkin | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin (Blue) | 6 | Raptorskin Jerkin (Blue) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin (Brown) | 6 | Raptorskin Jerkin (Brown) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin (Green) | 6 | Raptorskin Jerkin (Green) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin (Red) | 6 | Raptorskin Jerkin (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Dexterity | 6 | Raptorskin Jerkin of Dexterity | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Dexterity (Blue) | 6 | Raptorskin Jerkin of Dexterity (Blue) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Dexterity (Brown) | 6 | Raptorskin Jerkin of Dexterity (Brown) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Dexterity (Green) | 6 | Raptorskin Jerkin of Dexterity (Green) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Dexterity (Red) | 6 | Raptorskin Jerkin of Dexterity (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Strength | 6 | Raptorskin Jerkin of Strength | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Strength (Blue) | 6 | Raptorskin Jerkin of Strength (Blue) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Strength (Brown) | 6 | Raptorskin Jerkin of Strength (Brown) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Strength (Green) | 6 | Raptorskin Jerkin of Strength (Green) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Strength (Red) | 6 | Raptorskin Jerkin of Strength (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Vitality | 6 | Raptorskin Jerkin of Vitality | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Vitality (Blue) | 6 | Raptorskin Jerkin of Vitality (Blue) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Vitality (Brown) | 6 | Raptorskin Jerkin of Vitality (Brown) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Vitality (Green) | 6 | Raptorskin Jerkin of Vitality (Green) | Client-crafted at level 48 |
+| ✅ | Raptorskin Jerkin of Vitality (Red) | 6 | Raptorskin Jerkin of Vitality (Red) | Client-crafted at level 48 |
+| ✅ | Raptorskin Pot Helm | 6 | Raptorskin Pot Helm | Client-crafted at level 49 |
 | ✅ | Raptorskin Smithy's Gloves | 6 | Raptorskin Smithy's Gloves | Client-crafted at level 45 |
 | ✅ | Raptorskin Smithy's Gloves (Blue) | 6 | Raptorskin Smithy's Gloves (Blue) | Client-crafted at level 45 |
 | ✅ | Raptorskin Smithy's Gloves (Green) | 6 | Raptorskin Smithy's Gloves (Green) | Client-crafted at level 45 |
 | ✅ | Raptorskin Smithy's Gloves (Grey) | 6 | Raptorskin Smithy's Gloves (Grey) | Client-crafted at level 45 |
 | ✅ | Raptorskin Subligar | 6 | Raptorskin Subligar | Client-crafted at level 45 |
 | ✅ | Raptorskin Subligar (Black) | 6 | Raptorskin Subligar (Black) | Client-crafted at level 45 |
+| ✅ | Raptorskin Survival Belt | 6 | Raptorskin Survival Belt | Client-crafted at level 48 |
 | ✅ | Raptorskin Thighboots | 6 | Raptorskin Thighboots | Client-crafted at level 45 |
 | ✅ | Raptorskin Thighboots (Blue) | 6 | Raptorskin Thighboots (Blue) | Client-crafted at level 45 |
 | ✅ | Raptorskin Thighboots (Green) | 6 | Raptorskin Thighboots (Green) | Client-crafted at level 45 |
 | ✅ | Raptorskin Thighboots (Grey) | 6 | Raptorskin Thighboots (Grey) | Client-crafted at level 45 |
+| ✅ | Raptorskin Workboots | 6 | Raptorskin Workboots | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots (Blue) | 6 | Raptorskin Workboots (Blue) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots (Brown) | 6 | Raptorskin Workboots (Brown) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots (Red) | 6 | Raptorskin Workboots (Red) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots (Yellow) | 6 | Raptorskin Workboots (Yellow) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Intelligence | 6 | Raptorskin Workboots of Intelligence | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Intelligence (Blue) | 6 | Raptorskin Workboots of Intelligence (Blue) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Intelligence (Brown) | 6 | Raptorskin Workboots of Intelligence (Brown) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Intelligence (Red) | 6 | Raptorskin Workboots of Intelligence (Red) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Intelligence (Yellow) | 6 | Raptorskin Workboots of Intelligence (Yellow) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Piety | 6 | Raptorskin Workboots of Piety | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Piety (Blue) | 6 | Raptorskin Workboots of Piety (Blue) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Piety (Brown) | 6 | Raptorskin Workboots of Piety (Brown) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Piety (Red) | 6 | Raptorskin Workboots of Piety (Red) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of Piety (Yellow) | 6 | Raptorskin Workboots of Piety (Yellow) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of the Mind | 6 | Raptorskin Workboots of the Mind | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of the Mind (Blue) | 6 | Raptorskin Workboots of the Mind (Blue) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of the Mind (Brown) | 6 | Raptorskin Workboots of the Mind (Brown) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of the Mind (Red) | 6 | Raptorskin Workboots of the Mind (Red) | Client-crafted at level 49 |
+| ✅ | Raptorskin Workboots of the Mind (Yellow) | 6 | Raptorskin Workboots of the Mind (Yellow) | Client-crafted at level 49 |
 | ✅ | Raptorskin Wristbands | 6 | Raptorskin Wristbands | Client-crafted at level 45 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 44 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 44 |
 | ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
-| ⬜ | Dated Peiste Cesti | 5 | Dated Peiste Cesti |  |
 | ⬜ | Gryphonskin Elbow Pads | 5 | Gryphonskin Elbow Pads |  |
 | ⬜ | Gryphonskin Knee Pads | 5 | Gryphonskin Knee Pads |  |
 | ⬜ | Gryphonskin Shin Guards | 5 | Gryphonskin Shin Guards |  |
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
-| ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |
-| ⬜ | Gryphonskin Gloves | 6 | Gryphonskin Gloves |  |
-| ⬜ | Gryphonskin Gloves (Black) | 6 | Gryphonskin Gloves (Black) |  |
-| ⬜ | Gryphonskin Gloves (Red) | 6 | Gryphonskin Gloves (Red) |  |
-| ⬜ | Gryphonskin Gloves (White) | 6 | Gryphonskin Gloves (White) |  |
-| ⬜ | Gryphonskin Gloves (Yellow) | 6 | Gryphonskin Gloves (Yellow) |  |
 | ⬜ | Gryphonskin Jerkin | 6 | Gryphonskin Jerkin |  |
 | ⬜ | Gryphonskin Jerkin (Black) | 6 | Gryphonskin Jerkin (Black) |  |
 | ⬜ | Gryphonskin Jerkin (Red) | 6 | Gryphonskin Jerkin (Red) |  |
@@ -1019,45 +1061,3 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Gryphonskin Tunic | 6 | Gryphonskin Tunic |  |
 | ⬜ | Hard Hippogryph Leather | 6 | Hard Hippogryph Leather |  |
 | ⬜ | Leatherworker's Hat | 6 | Leatherworker's Hat |  |
-| ⬜ | Raptorskin Jerkin | 6 | Raptorskin Jerkin |  |
-| ⬜ | Raptorskin Jerkin (Blue) | 6 | Raptorskin Jerkin (Blue) |  |
-| ⬜ | Raptorskin Jerkin (Brown) | 6 | Raptorskin Jerkin (Brown) |  |
-| ⬜ | Raptorskin Jerkin (Green) | 6 | Raptorskin Jerkin (Green) |  |
-| ⬜ | Raptorskin Jerkin (Red) | 6 | Raptorskin Jerkin (Red) |  |
-| ⬜ | Raptorskin Jerkin of Dexterity | 6 | Raptorskin Jerkin of Dexterity |  |
-| ⬜ | Raptorskin Jerkin of Dexterity (Blue) | 6 | Raptorskin Jerkin of Dexterity (Blue) |  |
-| ⬜ | Raptorskin Jerkin of Dexterity (Brown) | 6 | Raptorskin Jerkin of Dexterity (Brown) |  |
-| ⬜ | Raptorskin Jerkin of Dexterity (Green) | 6 | Raptorskin Jerkin of Dexterity (Green) |  |
-| ⬜ | Raptorskin Jerkin of Dexterity (Red) | 6 | Raptorskin Jerkin of Dexterity (Red) |  |
-| ⬜ | Raptorskin Jerkin of Strength | 6 | Raptorskin Jerkin of Strength |  |
-| ⬜ | Raptorskin Jerkin of Strength (Blue) | 6 | Raptorskin Jerkin of Strength (Blue) |  |
-| ⬜ | Raptorskin Jerkin of Strength (Brown) | 6 | Raptorskin Jerkin of Strength (Brown) |  |
-| ⬜ | Raptorskin Jerkin of Strength (Green) | 6 | Raptorskin Jerkin of Strength (Green) |  |
-| ⬜ | Raptorskin Jerkin of Strength (Red) | 6 | Raptorskin Jerkin of Strength (Red) |  |
-| ⬜ | Raptorskin Jerkin of Vitality | 6 | Raptorskin Jerkin of Vitality |  |
-| ⬜ | Raptorskin Jerkin of Vitality (Blue) | 6 | Raptorskin Jerkin of Vitality (Blue) |  |
-| ⬜ | Raptorskin Jerkin of Vitality (Brown) | 6 | Raptorskin Jerkin of Vitality (Brown) |  |
-| ⬜ | Raptorskin Jerkin of Vitality (Green) | 6 | Raptorskin Jerkin of Vitality (Green) |  |
-| ⬜ | Raptorskin Jerkin of Vitality (Red) | 6 | Raptorskin Jerkin of Vitality (Red) |  |
-| ⬜ | Raptorskin Pot Helm | 6 | Raptorskin Pot Helm |  |
-| ⬜ | Raptorskin Survival Belt | 6 | Raptorskin Survival Belt |  |
-| ⬜ | Raptorskin Workboots | 6 | Raptorskin Workboots |  |
-| ⬜ | Raptorskin Workboots (Blue) | 6 | Raptorskin Workboots (Blue) |  |
-| ⬜ | Raptorskin Workboots (Brown) | 6 | Raptorskin Workboots (Brown) |  |
-| ⬜ | Raptorskin Workboots (Red) | 6 | Raptorskin Workboots (Red) |  |
-| ⬜ | Raptorskin Workboots (Yellow) | 6 | Raptorskin Workboots (Yellow) |  |
-| ⬜ | Raptorskin Workboots of Intelligence | 6 | Raptorskin Workboots of Intelligence |  |
-| ⬜ | Raptorskin Workboots of Intelligence (Blue) | 6 | Raptorskin Workboots of Intelligence (Blue) |  |
-| ⬜ | Raptorskin Workboots of Intelligence (Brown) | 6 | Raptorskin Workboots of Intelligence (Brown) |  |
-| ⬜ | Raptorskin Workboots of Intelligence (Red) | 6 | Raptorskin Workboots of Intelligence (Red) |  |
-| ⬜ | Raptorskin Workboots of Intelligence (Yellow) | 6 | Raptorskin Workboots of Intelligence (Yellow) |  |
-| ⬜ | Raptorskin Workboots of Piety | 6 | Raptorskin Workboots of Piety |  |
-| ⬜ | Raptorskin Workboots of Piety (Blue) | 6 | Raptorskin Workboots of Piety (Blue) |  |
-| ⬜ | Raptorskin Workboots of Piety (Brown) | 6 | Raptorskin Workboots of Piety (Brown) |  |
-| ⬜ | Raptorskin Workboots of Piety (Red) | 6 | Raptorskin Workboots of Piety (Red) |  |
-| ⬜ | Raptorskin Workboots of Piety (Yellow) | 6 | Raptorskin Workboots of Piety (Yellow) |  |
-| ⬜ | Raptorskin Workboots of the Mind | 6 | Raptorskin Workboots of the Mind |  |
-| ⬜ | Raptorskin Workboots of the Mind (Blue) | 6 | Raptorskin Workboots of the Mind (Blue) |  |
-| ⬜ | Raptorskin Workboots of the Mind (Brown) | 6 | Raptorskin Workboots of the Mind (Brown) |  |
-| ⬜ | Raptorskin Workboots of the Mind (Red) | 6 | Raptorskin Workboots of the Mind (Red) |  |
-| ⬜ | Raptorskin Workboots of the Mind (Yellow) | 6 | Raptorskin Workboots of the Mind (Yellow) |  |

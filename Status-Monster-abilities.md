@@ -1,6 +1,6 @@
 # Monster abilities
 
-As of **2026-11-16**. Back to [[Status]].
+As of **2026-11-17**. Back to [[Status]].
 
 Every monster move in server_battle_commands (476 client moves, classJob 0) with its family and level gate from the monster skill lists (#146-#148), plus monster AI and dungeon rows. Moves forced with !usemove in the client (#161, #165) are Working; a wider sweep (#164) left no per-move record, so the rest are Untested. Dungeons: Toto-Rak's three bosses are placed; the other seven bosses have pools and move lists but are not placed yet.
 
