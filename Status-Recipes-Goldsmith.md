@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-529 of 531 working.
+531 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -487,11 +487,13 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Amber Choker | 6 | Amber Choker | Client-crafted at level 47 |
 | ✅ | Amber Earrings | 6 | Amber Earrings | Client-crafted at level 47 |
 | ✅ | Amber Ring | 6 | Amber Ring | Client-crafted at level 47 |
+| ✅ | Astrolabe | 6 | Astrolabe | Client-crafted at level 48 |
 | ✅ | Astrolabe Clinometer | 6 | Astrolabe Clinometer | Client-crafted at level 48 |
 | ✅ | Black Pearl Bracelets | 6 | Black Pearl Bracelets | Client-crafted at level 47 |
 | ✅ | Black Pearl Choker | 6 | Black Pearl Choker | Client-crafted at level 47 |
 | ✅ | Black Pearl Earrings | 6 | Black Pearl Earrings | Client-crafted at level 48 |
 | ✅ | Black Pearl Ring | 6 | Black Pearl Ring | Client-crafted at level 48 |
+| ✅ | Blacksmith's Goggles | 6 | Blacksmith's Goggles | Client-crafted at level 48 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 44 |
 | ✅ | Coral Necklace | 6 | Coral Necklace | Client-crafted at level 47 |
 | ✅ | Electrum Choker | 6 | Electrum Choker | Client-crafted at level 47 |
@@ -537,5 +539,3 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Zircon Choker | 6 | Zircon Choker | Client-crafted at level 47 |
 | ✅ | Zircon Earrings | 6 | Zircon Earrings | Client-crafted at level 47 |
 | ✅ | Zircon Ring | 6 | Zircon Ring | Client-crafted at level 47 |
-| ⬜ | Astrolabe | 6 | Astrolabe |  |
-| ⬜ | Blacksmith's Goggles | 6 | Blacksmith's Goggles |  |

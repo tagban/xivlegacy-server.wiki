@@ -12,10 +12,10 @@ Every recipe in gamedata_recipes (5,384, ported from Meteor). Synthesis works cl
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Carpenter](Status-Recipes-Carpenter) | 386 | 0 | 0 | 0 | 386 | 100% | Finished |
 | [Blacksmith](Status-Recipes-Blacksmith) | 389 | 0 | 0 | 0 | 389 | 100% | Finished |
-| [Armorer](Status-Recipes-Armorer) | 400 | 0 | 0 | 1 | 401 | 100% | Under way |
-| [Goldsmith](Status-Recipes-Goldsmith) | 529 | 0 | 0 | 2 | 531 | 100% | Under way |
+| [Armorer](Status-Recipes-Armorer) | 401 | 0 | 0 | 0 | 401 | 100% | Finished |
+| [Goldsmith](Status-Recipes-Goldsmith) | 531 | 0 | 0 | 0 | 531 | 100% | Finished |
 | [Leatherworker](Status-Recipes-Leatherworker) | 1053 | 0 | 0 | 0 | 1053 | 100% | Finished |
-| [Weaver](Status-Recipes-Weaver) | 2117 | 0 | 0 | 1 | 2118 | 100% | Under way |
-| [Alchemist](Status-Recipes-Alchemist) | 112 | 0 | 0 | 217 | 329 | 34% | Under way |
-| [Culinarian](Status-Recipes-Culinarian) | 59 | 0 | 0 | 118 | 177 | 33% | Under way |
-| **All** | 5045 | 0 | 0 | 339 | 5384 | 94% | 3 of 8 classes finished |
+| [Weaver](Status-Recipes-Weaver) | 2118 | 0 | 0 | 0 | 2118 | 100% | Finished |
+| [Alchemist](Status-Recipes-Alchemist) | 158 | 0 | 0 | 171 | 329 | 48% | Under way |
+| [Culinarian](Status-Recipes-Culinarian) | 103 | 0 | 0 | 74 | 177 | 58% | Under way |
+| **All** | 5139 | 0 | 0 | 245 | 5384 | 95% | 6 of 8 classes finished |

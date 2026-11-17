@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-2117 of 2118 working.
+2118 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -641,6 +641,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Canvas Robe Back (Blue) | 3 | Canvas Robe Back (Blue) | Client-crafted at level 29 |
 | ✅ | Canvas Robe Back (Brown) | 3 | Canvas Robe Back (Brown) | Client-crafted at level 29 |
 | ✅ | Canvas Robe Back (Pink) | 3 | Canvas Robe Back (Pink) | Client-crafted at level 29 |
+| ✅ | Canvas Robe Front | 3 | Canvas Robe Front | Client-crafted at level 45 |
 | ✅ | Canvas Robe Front (Auburn) | 3 | Canvas Robe Front (Auburn) | Client-crafted at level 30 |
 | ✅ | Canvas Robe Front (Blue) | 3 | Canvas Robe Front (Blue) | Client-crafted at level 30 |
 | ✅ | Canvas Robe Front (Brown) | 3 | Canvas Robe Front (Brown) | Client-crafted at level 30 |
@@ -2125,4 +2126,3 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Slops of the Mind (Black) | 6 | Woolen Slops of the Mind (Black) | Client-crafted at level 47 |
 | ✅ | Woolen Slops of the Mind (Purple) | 6 | Woolen Slops of the Mind (Purple) | Client-crafted at level 47 |
 | ✅ | Woolen Slops of the Mind (Red) | 6 | Woolen Slops of the Mind (Red) | Client-crafted at level 47 |
-| ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |

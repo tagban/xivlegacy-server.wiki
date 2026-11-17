@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-59 of 177 working.
+103 of 177 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -53,6 +53,24 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Tomato Sauce | 1 | Tomato Sauce ×12 | Client-crafted at level 8 |
 | ✅ | Tree Toad Legs | 1 | Tree Toad Legs ×6 | Client-crafted at level 7 |
 | ✅ | Zoni | 1 | Zoni ×6 | Client-crafted at level 8 |
+| ✅ | Apple Tart | 2 | Apple Tart ×5 | Client-crafted at level 15 |
+| ✅ | Bubble Chocolate | 2 | Bubble Chocolate ×5 | Client-crafted at level 11 |
+| ✅ | Cider Vinegar | 2 | Cider Vinegar ×6 | Client-crafted at level 15 |
+| ✅ | Cottage Cheese | 2 | Cottage Cheese ×5 | Client-crafted at level 16 |
+| ✅ | Dodo Omelette | 2 | Dodo Omelette ×5 | Client-crafted at level 11 |
+| ✅ | Eel Pie | 2 | Eel Pie ×5 | Client-crafted at level 16 |
+| ✅ | Goby Ball | 2 | Goby Ball ×24 | Client-crafted at level 11 |
+| ✅ | Goby Ball | 2 | Goby Ball ×24 | Client-crafted at level 12 |
+| ✅ | Grilled Dodo | 2 | Grilled Dodo ×5 | Client-crafted at level 11 |
+| ✅ | Heart Chocolate | 2 | Heart Chocolate ×5 | Client-crafted at level 12 |
+| ✅ | Lentils & Chestnuts | 2 | Lentils & Chestnuts ×5 | Client-crafted at level 15 |
+| ✅ | Meat Miq'abob | 2 | Meat Miq'abob ×5 | Client-crafted at level 15 |
+| ✅ | Mole Loaf | 2 | Mole Loaf ×5 | Client-crafted at level 12 |
+| ✅ | Parsnip Salad | 2 | Parsnip Salad ×5 | Client-crafted at level 12 |
+| ✅ | Pearl Chocolate | 2 | Pearl Chocolate ×5 | Client-crafted at level 11 |
+| ✅ | Pie Dough | 2 | Pie Dough ×6 | Client-crafted at level 11 |
+| ✅ | Rabbit Pie | 2 | Rabbit Pie ×5 | Client-crafted at level 12 |
+| ✅ | Raw Oyster | 2 | Raw Oyster ×5 | Client-crafted at level 16 |
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
@@ -61,50 +79,41 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 9 |
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
 | ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 10 |
+| ✅ | River Sand | 2 | River Sand | Client-crafted at level 11 |
+| ✅ | Roasted Nopales | 2 | Roasted Nopales ×5 | Client-crafted at level 16 |
+| ✅ | Salmon Meuniere | 2 | Salmon Meuniere ×5 | Client-crafted at level 19 |
 | ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 9 |
 | ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 10 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 11 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 11 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 11 |
+| ✅ | Sea Sand | 2 | Sea Sand | Client-crafted at level 11 |
+| ✅ | Snowflake Peak | 2 | Snowflake Peak ×5 | Client-crafted at level 15 |
+| ✅ | Sweet Rice Cake | 2 | Sweet Rice Cake ×5 | Client-crafted at level 12 |
+| ✅ | Walnut Bread | 2 | Walnut Bread ×5 | Client-crafted at level 16 |
+| ✅ | White Chocolate | 2 | White Chocolate ×5 | Client-crafted at level 12 |
+| ✅ | Crab Ball | 3 | Crab Ball ×24 | Client-crafted at level 16 |
 | ✅ | Dried Prunes | 3 | Dried Prunes ×4 | Client-tested (Culinarian 21-30, recipe level 21): materials and crystals used, item received, exp granted. |
-| ✅ | Sea Sand | 3 | Sea Sand | Client-tested (Culinarian 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
+| ✅ | River Sand | 3 | River Sand | Client-crafted at level 15 |
+| ✅ | River Sand | 3 | River Sand | Client-crafted at level 15 |
+| ✅ | River Sand | 3 | River Sand | Client-crafted at level 15 |
+| ✅ | River Sand | 3 | River Sand | Client-crafted at level 15 |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
+| ✅ | Sea Sand | 3 | Sea Sand | Client-crafted at level 15 |
 | ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-tested (Culinarian 31-40, recipe level 37): materials and crystals used, item received, exp granted. |
 | ✅ | Pineapple Juice | 6 | Pineapple Juice ×2 | Client-tested (Culinarian 41-50, recipe level 50): materials and crystals used, item received, exp granted. |
-| ⬜ | Apple Tart | 2 | Apple Tart ×5 |  |
-| ⬜ | Bubble Chocolate | 2 | Bubble Chocolate ×5 |  |
 | ⬜ | Chicken and Mushrooms | 2 | Chicken and Mushrooms ×5 |  |
-| ⬜ | Cider Vinegar | 2 | Cider Vinegar ×6 |  |
-| ⬜ | Cottage Cheese | 2 | Cottage Cheese ×5 |  |
-| ⬜ | Dodo Omelette | 2 | Dodo Omelette ×5 |  |
-| ⬜ | Eel Pie | 2 | Eel Pie ×5 |  |
-| ⬜ | Goby Ball | 2 | Goby Ball ×24 |  |
-| ⬜ | Goby Ball | 2 | Goby Ball ×24 |  |
 | ⬜ | Grape Juice | 2 | Grape Juice ×5 |  |
-| ⬜ | Grilled Dodo | 2 | Grilled Dodo ×5 |  |
-| ⬜ | Heart Chocolate | 2 | Heart Chocolate ×5 |  |
 | ⬜ | Honey Muffin | 2 | Honey Muffin ×5 |  |
-| ⬜ | Lentils & Chestnuts | 2 | Lentils & Chestnuts ×5 |  |
-| ⬜ | Meat Miq'abob | 2 | Meat Miq'abob ×5 |  |
-| ⬜ | Mole Loaf | 2 | Mole Loaf ×5 |  |
-| ⬜ | Parsnip Salad | 2 | Parsnip Salad ×5 |  |
-| ⬜ | Pearl Chocolate | 2 | Pearl Chocolate ×5 |  |
-| ⬜ | Pie Dough | 2 | Pie Dough ×6 |  |
-| ⬜ | Rabbit Pie | 2 | Rabbit Pie ×5 |  |
-| ⬜ | Raw Oyster | 2 | Raw Oyster ×5 |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | River Sand | 2 | River Sand |  |
-| ⬜ | Roasted Nopales | 2 | Roasted Nopales ×5 |  |
-| ⬜ | Salmon Meuniere | 2 | Salmon Meuniere ×5 |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Sea Sand | 2 | Sea Sand |  |
-| ⬜ | Snowflake Peak | 2 | Snowflake Peak ×5 |  |
-| ⬜ | Sweet Rice Cake | 2 | Sweet Rice Cake ×5 |  |
-| ⬜ | Walnut Bread | 2 | Walnut Bread ×5 |  |
-| ⬜ | White Chocolate | 2 | White Chocolate ×5 |  |
 | ⬜ | Aldgoat Steak | 3 | Aldgoat Steak ×4 |  |
 | ⬜ | Alligator Salad | 3 | Alligator Salad ×4 |  |
 | ⬜ | Baked Sole | 3 | Baked Sole ×4 |  |
@@ -112,7 +121,6 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Chamomile Tea | 3 | Chamomile Tea ×4 |  |
 | ⬜ | Chicken Stock | 3 | Chicken Stock ×12 |  |
 | ⬜ | Cornbread | 3 | Cornbread ×4 |  |
-| ⬜ | Crab Ball | 3 | Crab Ball ×24 |  |
 | ⬜ | Crumpet | 3 | Crumpet ×4 |  |
 | ⬜ | Dark Pretzel | 3 | Dark Pretzel ×4 |  |
 | ⬜ | Dark Vinegar | 3 | Dark Vinegar ×6 |  |
@@ -122,15 +130,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Mustard Eggs | 3 | Mustard Eggs ×5 |  |
 | ⬜ | Orobon Stew | 3 | Orobon Stew ×4 |  |
 | ⬜ | Pea Soup | 3 | Pea Soup ×4 |  |
-| ⬜ | River Sand | 3 | River Sand |  |
-| ⬜ | River Sand | 3 | River Sand |  |
-| ⬜ | River Sand | 3 | River Sand |  |
-| ⬜ | River Sand | 3 | River Sand |  |
 | ⬜ | Roast Dodo | 3 | Roast Dodo ×4 |  |
-| ⬜ | Sea Sand | 3 | Sea Sand |  |
-| ⬜ | Sea Sand | 3 | Sea Sand |  |
-| ⬜ | Sea Sand | 3 | Sea Sand |  |
-| ⬜ | Sea Sand | 3 | Sea Sand |  |
 | ⬜ | Shepherd's Pie | 3 | Shepherd's Pie ×4 |  |
 | ⬜ | Spinach Saute | 3 | Spinach Saute ×4 |  |
 | ⬜ | Stone Soup | 3 | Stone Soup ×4 |  |

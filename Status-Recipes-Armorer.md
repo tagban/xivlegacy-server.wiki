@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-400 of 401 working.
+401 of 401 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -336,6 +336,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Mythril-plated Jackboots | 5 | Mythril-plated Jackboots | Client-crafted at level 40 |
 | ✅ | Mythril-plated Jackboots (White) | 5 | Mythril-plated Jackboots (White) | Client-crafted at level 40 |
 | ✅ | Reinforced Mythril Elmo | 5 | Reinforced Mythril Elmo | Client-crafted at level 43 |
+| ✅ | Steel Celata | 5 | Steel Celata | Client-crafted at level 48 |
 | ✅ | Steel Celata (Blue) | 5 | Steel Celata (Blue) | Client-crafted at level 37 |
 | ✅ | Steel Cuirass | 5 | Steel Cuirass | Client-crafted at level 37 |
 | ✅ | Steel Cuirass (Blue) | 5 | Steel Cuirass (Blue) | Client-crafted at level 37 |
@@ -408,4 +409,3 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Reinforced Pavis | 6 | Reinforced Pavis | Client-crafted at level 44 |
 | ✅ | Spiked Pavis | 6 | Spiked Pavis | Client-crafted at level 44 |
 | ✅ | Thermal Alembic | 6 | Thermal Alembic | Client-crafted at level 47 |
-| ⬜ | Steel Celata | 5 | Steel Celata | Client craft failed at level 37: no recipe list (message 40201) |
