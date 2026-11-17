@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-800 of 1053 working.
+847 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -568,6 +568,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Canvas Breeches (Brown) | 4 | Dated Canvas Breeches (Brown) | Client-crafted at level 24 |
 | ✅ | Dated Canvas Breeches (Pink) | 4 | Dated Canvas Breeches (Pink) | Client-crafted at level 24 |
 | ✅ | Dated Dodoskin Skirt | 4 | Dated Dodoskin Skirt | Client-crafted at level 28 |
+| ✅ | Dated Earth Brand | 4 | Dated Earth Brand | Client-crafted at level 42 |
 | ✅ | Dated Fingerless Leather Gloves (Black) | 4 | Dated Fingerless Leather Gloves (Black) | Client-crafted at level 29 |
 | ✅ | Dated Fingerless Leather Gloves (Green) | 4 | Dated Fingerless Leather Gloves (Green) | Client-crafted at level 29 |
 | ✅ | Dated Fingerless Leather Gloves (Ochre) | 4 | Dated Fingerless Leather Gloves (Ochre) | Client-crafted at level 29 |
@@ -703,8 +704,40 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boar Leather Strap (Blue) | 5 | Boar Leather Strap (Blue) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Brown) | 5 | Boar Leather Strap (Brown) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Red) | 5 | Boar Leather Strap (Red) ×12 | Client-crafted at level 30 |
+| ✅ | Boarskin Culottes | 5 | Boarskin Culottes | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes (Black) | 5 | Boarskin Culottes (Black) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes (Grey) | 5 | Boarskin Culottes (Grey) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes (Red) | 5 | Boarskin Culottes (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Culottes of Intelligence | 5 | Boarskin Culottes of Intelligence | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Intelligence (Black) | 5 | Boarskin Culottes of Intelligence (Black) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Intelligence (Grey) | 5 | Boarskin Culottes of Intelligence (Grey) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Intelligence (Red) | 5 | Boarskin Culottes of Intelligence (Red) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Piety | 5 | Boarskin Culottes of Piety | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Piety (Black) | 5 | Boarskin Culottes of Piety (Black) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Piety (Grey) | 5 | Boarskin Culottes of Piety (Grey) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of Piety (Red) | 5 | Boarskin Culottes of Piety (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Culottes of the Mind | 5 | Boarskin Culottes of the Mind | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of the Mind (Black) | 5 | Boarskin Culottes of the Mind (Black) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of the Mind (Grey) | 5 | Boarskin Culottes of the Mind (Grey) | Client-crafted at level 42 |
+| ✅ | Boarskin Culottes of the Mind (Red) | 5 | Boarskin Culottes of the Mind (Red) | Client-crafted at level 42 |
 | ✅ | Boarskin Himantes Covers | 5 | Boarskin Himantes Covers | Client-crafted at level 31 |
+| ✅ | Boarskin Jerkin | 5 | Boarskin Jerkin | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin (Black) | 5 | Boarskin Jerkin (Black) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin (Grey) | 5 | Boarskin Jerkin (Grey) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin (Red) | 5 | Boarskin Jerkin (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Dexterity | 5 | Boarskin Jerkin of Dexterity | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Dexterity (Black) | 5 | Boarskin Jerkin of Dexterity (Black) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Dexterity (Grey) | 5 | Boarskin Jerkin of Dexterity (Grey) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Dexterity (Red) | 5 | Boarskin Jerkin of Dexterity (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Strength | 5 | Boarskin Jerkin of Strength | Client-crafted at level 43 |
 | ✅ | Boarskin Shoulder Guards | 5 | Boarskin Shoulder Guards | Client-crafted at level 30 |
+| ✅ | Boarskin Smithy's Gloves | 5 | Boarskin Smithy's Gloves | Client-crafted at level 42 |
+| ✅ | Boarskin Smithy's Gloves (Red) | 5 | Boarskin Smithy's Gloves (Red) | Client-crafted at level 42 |
+| ✅ | Boarskin Survival Belt | 5 | Boarskin Survival Belt | Client-crafted at level 43 |
+| ✅ | Boarskin Thighboots | 5 | Boarskin Thighboots | Client-crafted at level 42 |
+| ✅ | Boarskin Thighboots (Red) | 5 | Boarskin Thighboots (Red) | Client-crafted at level 42 |
+| ✅ | Boarskin Tool Belt | 5 | Boarskin Tool Belt | Client-crafted at level 42 |
+| ✅ | Boarskin Tool Belt (Red) | 5 | Boarskin Tool Belt (Red) | Client-crafted at level 42 |
 | ✅ | Dated Armored Jackboots | 5 | Dated Armored Jackboots | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Black) | 5 | Dated Armored Jackboots (Black) | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Green) | 5 | Dated Armored Jackboots (Green) | Client-crafted at level 36 |
@@ -716,6 +749,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Bowman's Hat (Green) | 5 | Dated Bowman's Hat (Green) | Client-crafted at level 38 |
 | ✅ | Dated Bowman's Hat (Red) | 5 | Dated Bowman's Hat (Red) | Client-crafted at level 38 |
 | ✅ | Dated Bowman's Hat (Yellow) | 5 | Dated Bowman's Hat (Yellow) | Client-crafted at level 37 |
+| ✅ | Dated Brass Vambraces | 5 | Dated Brass Vambraces | Client-crafted at level 42 |
+| ✅ | Dated Brass Vambraces (Black) | 5 | Dated Brass Vambraces (Black) | Client-crafted at level 42 |
+| ✅ | Dated Brass Vambraces (Green) | 5 | Dated Brass Vambraces (Green) | Client-crafted at level 42 |
+| ✅ | Dated Brass Vambraces (Ochre) | 5 | Dated Brass Vambraces (Ochre) | Client-crafted at level 42 |
+| ✅ | Dated Brass Vambraces (Red) | 5 | Dated Brass Vambraces (Red) | Client-crafted at level 42 |
 | ✅ | Dated Fingerless Toadskin Gloves (Black) | 5 | Dated Fingerless Toadskin Gloves (Black) | Client-crafted at level 37 |
 | ✅ | Dated Fingerless Toadskin Gloves (Green) | 5 | Dated Fingerless Toadskin Gloves (Green) | Client-crafted at level 37 |
 | ✅ | Dated Fingerless Toadskin Gloves (Ochre) | 5 | Dated Fingerless Toadskin Gloves (Ochre) | Client-crafted at level 37 |
@@ -727,6 +765,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Skirt (Red) | 5 | Dated Leather Skirt (Red) | Client-crafted at level 36 |
 | ✅ | Dated Leather Subligar (Black) | 5 | Dated Leather Subligar (Black) | Client-crafted at level 32 |
 | ✅ | Dated Leather Subligar (Green) | 5 | Dated Leather Subligar (Green) | Client-crafted at level 32 |
+| ✅ | Dated Lightning Brand | 5 | Dated Lightning Brand | Client-crafted at level 42 |
 | ✅ | Dated Plumed Iron Hatchet | 5 | Dated Plumed Iron Hatchet | Client-crafted at level 42 |
 | ✅ | Dated Safari Belt | 5 | Dated Safari Belt | Client-crafted at level 37 |
 | ✅ | Dated Tarred Leather Thighboots | 5 | Dated Tarred Leather Thighboots | Client-crafted at level 36 |
@@ -735,6 +774,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Toadskin Crakows (Green) | 5 | Dated Toadskin Crakows (Green) | Client-crafted at level 37 |
 | ✅ | Dated Toadskin Crakows (Ochre) | 5 | Dated Toadskin Crakows (Ochre) | Client-crafted at level 37 |
 | ✅ | Dated Toadskin Crakows (Red) | 5 | Dated Toadskin Crakows (Red) | Client-crafted at level 37 |
+| ✅ | Dated Toadskin Harness (Black) | 5 | Dated Toadskin Harness (Black) | Client-crafted at level 42 |
+| ✅ | Dated Toadskin Harness (Green) | 5 | Dated Toadskin Harness (Green) | Client-crafted at level 42 |
+| ✅ | Dated Toadskin Harness (Ochre) | 5 | Dated Toadskin Harness (Ochre) | Client-crafted at level 42 |
+| ✅ | Dated Toadskin Harness (Red) | 5 | Dated Toadskin Harness (Red) | Client-crafted at level 42 |
 | ✅ | Dated Toadskin Leggings (Auburn) | 5 | Dated Toadskin Leggings (Auburn) | Client-crafted at level 38 |
 | ✅ | Dated Toadskin Leggings (Blue) | 5 | Dated Toadskin Leggings (Blue) | Client-crafted at level 38 |
 | ✅ | Dated Toadskin Leggings (Brown) | 5 | Dated Toadskin Leggings (Brown) | Client-crafted at level 38 |
@@ -793,11 +836,13 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Peisteskin Crakows of Toiling (Red) | 5 | Peisteskin Crakows of Toiling (Red) | Client-crafted at level 38 |
 | ✅ | Peisteskin Crakows of Toiling (White) | 5 | Peisteskin Crakows of Toiling (White) | Client-crafted at level 38 |
 | ✅ | Peisteskin Harness | 5 | Peisteskin Harness | Client-crafted at level 42 |
+| ✅ | Peisteskin Harness (Black) | 5 | Peisteskin Harness (Black) | Client-crafted at level 42 |
 | ✅ | Peisteskin Hunting Belt | 5 | Peisteskin Hunting Belt | Client-crafted at level 42 |
 | ✅ | Peisteskin Subligar | 5 | Peisteskin Subligar | Client-crafted at level 42 |
 | ✅ | Peisteskin Subligar (Black) | 5 | Peisteskin Subligar (Black) | Client-crafted at level 42 |
 | ✅ | Raptor Leather | 5 | Raptor Leather | Client-crafted at level 39 |
 | ✅ | Raptor Leather | 5 | Raptor Leather ×3 | Client-crafted at level 39 |
+| ✅ | Raptorskin Targe | 5 | Raptorskin Targe | Client-crafted at level 42 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
@@ -808,7 +853,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
-| ⬜ | Dated Earth Brand | 4 | Dated Earth Brand |  |
+| ✅ | Woolen Bracers | 5 | Woolen Bracers | Client-crafted at level 42 |
+| ✅ | Woolen Bracers (Red) | 5 | Woolen Bracers (Red) | Client-crafted at level 42 |
 | ⬜ | Dated Red Coral Wristbands | 4 | Dated Red Coral Wristbands |  |
 | ⬜ | Dated Red Coral Wristbands (Black) | 4 | Dated Red Coral Wristbands (Black) |  |
 | ⬜ | Dated Red Coral Wristbands (Yellow) | 4 | Dated Red Coral Wristbands (Yellow) |  |
@@ -822,31 +868,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Boarskin Belt | 5 | Boarskin Belt |  |
 | ⬜ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) |  |
-| ⬜ | Boarskin Culottes | 5 | Boarskin Culottes |  |
-| ⬜ | Boarskin Culottes (Black) | 5 | Boarskin Culottes (Black) |  |
-| ⬜ | Boarskin Culottes (Grey) | 5 | Boarskin Culottes (Grey) |  |
-| ⬜ | Boarskin Culottes (Red) | 5 | Boarskin Culottes (Red) |  |
-| ⬜ | Boarskin Culottes of Intelligence | 5 | Boarskin Culottes of Intelligence |  |
-| ⬜ | Boarskin Culottes of Intelligence (Black) | 5 | Boarskin Culottes of Intelligence (Black) |  |
-| ⬜ | Boarskin Culottes of Intelligence (Grey) | 5 | Boarskin Culottes of Intelligence (Grey) |  |
-| ⬜ | Boarskin Culottes of Intelligence (Red) | 5 | Boarskin Culottes of Intelligence (Red) |  |
-| ⬜ | Boarskin Culottes of Piety | 5 | Boarskin Culottes of Piety |  |
-| ⬜ | Boarskin Culottes of Piety (Black) | 5 | Boarskin Culottes of Piety (Black) |  |
-| ⬜ | Boarskin Culottes of Piety (Grey) | 5 | Boarskin Culottes of Piety (Grey) |  |
-| ⬜ | Boarskin Culottes of Piety (Red) | 5 | Boarskin Culottes of Piety (Red) |  |
-| ⬜ | Boarskin Culottes of the Mind | 5 | Boarskin Culottes of the Mind |  |
-| ⬜ | Boarskin Culottes of the Mind (Black) | 5 | Boarskin Culottes of the Mind (Black) |  |
-| ⬜ | Boarskin Culottes of the Mind (Grey) | 5 | Boarskin Culottes of the Mind (Grey) |  |
-| ⬜ | Boarskin Culottes of the Mind (Red) | 5 | Boarskin Culottes of the Mind (Red) |  |
-| ⬜ | Boarskin Jerkin | 5 | Boarskin Jerkin |  |
-| ⬜ | Boarskin Jerkin (Black) | 5 | Boarskin Jerkin (Black) |  |
-| ⬜ | Boarskin Jerkin (Grey) | 5 | Boarskin Jerkin (Grey) |  |
-| ⬜ | Boarskin Jerkin (Red) | 5 | Boarskin Jerkin (Red) |  |
-| ⬜ | Boarskin Jerkin of Dexterity | 5 | Boarskin Jerkin of Dexterity |  |
-| ⬜ | Boarskin Jerkin of Dexterity (Black) | 5 | Boarskin Jerkin of Dexterity (Black) |  |
-| ⬜ | Boarskin Jerkin of Dexterity (Grey) | 5 | Boarskin Jerkin of Dexterity (Grey) |  |
-| ⬜ | Boarskin Jerkin of Dexterity (Red) | 5 | Boarskin Jerkin of Dexterity (Red) |  |
-| ⬜ | Boarskin Jerkin of Strength | 5 | Boarskin Jerkin of Strength |  |
 | ⬜ | Boarskin Jerkin of Strength (Black) | 5 | Boarskin Jerkin of Strength (Black) |  |
 | ⬜ | Boarskin Jerkin of Strength (Grey) | 5 | Boarskin Jerkin of Strength (Grey) |  |
 | ⬜ | Boarskin Jerkin of Strength (Red) | 5 | Boarskin Jerkin of Strength (Red) |  |
@@ -859,13 +880,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Boarskin Pot Helm | 5 | Boarskin Pot Helm |  |
 | ⬜ | Boarskin Skirt | 5 | Boarskin Skirt |  |
 | ⬜ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) |  |
-| ⬜ | Boarskin Smithy's Gloves | 5 | Boarskin Smithy's Gloves |  |
-| ⬜ | Boarskin Smithy's Gloves (Red) | 5 | Boarskin Smithy's Gloves (Red) |  |
-| ⬜ | Boarskin Survival Belt | 5 | Boarskin Survival Belt |  |
-| ⬜ | Boarskin Thighboots | 5 | Boarskin Thighboots |  |
-| ⬜ | Boarskin Thighboots (Red) | 5 | Boarskin Thighboots (Red) |  |
-| ⬜ | Boarskin Tool Belt | 5 | Boarskin Tool Belt |  |
-| ⬜ | Boarskin Tool Belt (Red) | 5 | Boarskin Tool Belt (Red) |  |
 | ⬜ | Boarskin Workboots | 5 | Boarskin Workboots |  |
 | ⬜ | Boarskin Workboots (Blue) | 5 | Boarskin Workboots (Blue) |  |
 | ⬜ | Boarskin Workboots (Brown) | 5 | Boarskin Workboots (Brown) |  |
@@ -885,16 +899,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
 | ⬜ | Dated Boarskin Tool Belt | 5 | Dated Boarskin Tool Belt |  |
 | ⬜ | Dated Boarskin Tool Belt (Red) | 5 | Dated Boarskin Tool Belt (Red) |  |
-| ⬜ | Dated Brass Vambraces | 5 | Dated Brass Vambraces |  |
-| ⬜ | Dated Brass Vambraces (Black) | 5 | Dated Brass Vambraces (Black) |  |
-| ⬜ | Dated Brass Vambraces (Green) | 5 | Dated Brass Vambraces (Green) |  |
-| ⬜ | Dated Brass Vambraces (Ochre) | 5 | Dated Brass Vambraces (Ochre) |  |
-| ⬜ | Dated Brass Vambraces (Red) | 5 | Dated Brass Vambraces (Red) |  |
 | ⬜ | Dated Harrier's Jacket (Black) | 5 | Dated Harrier's Jacket (Black) |  |
 | ⬜ | Dated Harrier's Jacket (Green) | 5 | Dated Harrier's Jacket (Green) |  |
 | ⬜ | Dated Harrier's Jacket (Ochre) | 5 | Dated Harrier's Jacket (Ochre) |  |
 | ⬜ | Dated Harrier's Jacket (Red) | 5 | Dated Harrier's Jacket (Red) |  |
-| ⬜ | Dated Lightning Brand | 5 | Dated Lightning Brand |  |
 | ⬜ | Dated Peiste Cesti | 5 | Dated Peiste Cesti |  |
 | ⬜ | Dated Raptorskin Targe | 5 | Dated Raptorskin Targe |  |
 | ⬜ | Dated Spiked Leather Armguards (Black) | 5 | Dated Spiked Leather Armguards (Black) |  |
@@ -912,10 +920,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Tarred Leather Jerkin (Red) | 5 | Dated Tarred Leather Jerkin (Red) |  |
 | ⬜ | Dated Tarred Leather Jerkin (Yellow) | 5 | Dated Tarred Leather Jerkin (Yellow) |  |
 | ⬜ | Dated Tarred Voyager's Belt | 5 | Dated Tarred Voyager's Belt |  |
-| ⬜ | Dated Toadskin Harness (Black) | 5 | Dated Toadskin Harness (Black) |  |
-| ⬜ | Dated Toadskin Harness (Green) | 5 | Dated Toadskin Harness (Green) |  |
-| ⬜ | Dated Toadskin Harness (Ochre) | 5 | Dated Toadskin Harness (Ochre) |  |
-| ⬜ | Dated Toadskin Harness (Red) | 5 | Dated Toadskin Harness (Red) |  |
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Leather Doublet Back | 5 | Dodore Leather Doublet Back |  |
@@ -938,11 +942,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
 | ⬜ | Militia Longboots | 5 | Militia Longboots |  |
 | ⬜ | Peiste Cesti | 5 | Peiste Cesti |  |
-| ⬜ | Peisteskin Harness (Black) | 5 | Peisteskin Harness (Black) |  |
 | ⬜ | Raptorskin Artisan's Belt | 5 | Raptorskin Artisan's Belt |  |
 | ⬜ | Raptorskin Choker | 5 | Raptorskin Choker |  |
 | ⬜ | Raptorskin Satchel Belt | 5 | Raptorskin Satchel Belt |  |
-| ⬜ | Raptorskin Targe | 5 | Raptorskin Targe |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |
@@ -950,8 +952,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves |  |
 | ⬜ | Vintage Thighboots | 5 | Vintage Thighboots |  |
 | ⬜ | Vintage Thighboots | 5 | Vintage Thighboots |  |
-| ⬜ | Woolen Bracers | 5 | Woolen Bracers |  |
-| ⬜ | Woolen Bracers (Red) | 5 | Woolen Bracers (Red) |  |
 | ⬜ | Blessed Decoy | 6 | Blessed Decoy |  |
 | ⬜ | Felt Bracers | 6 | Felt Bracers |  |
 | ⬜ | Felt Bracers (Blue) | 6 | Felt Bracers (Blue) |  |

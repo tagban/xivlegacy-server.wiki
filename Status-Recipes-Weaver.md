@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1783 of 2118 working.
+1833 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1198,6 +1198,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Padded Leather Workboots (Ochre) | 4 | Dated Padded Leather Workboots (Ochre) | Client-crafted at level 38 |
 | ✅ | Dated Padded Leather Workboots (Red) | 4 | Dated Padded Leather Workboots (Red) | Client-crafted at level 38 |
 | ✅ | Dated Tarred Canvas Sash | 4 | Dated Tarred Canvas Sash | Client-crafted at level 34 |
+| ✅ | Dated Tarred Leather Trousers | 4 | Dated Tarred Leather Trousers | Client-crafted at level 45 |
+| ✅ | Dated Tarred Leather Trousers (Auburn) | 4 | Dated Tarred Leather Trousers (Auburn) | Client-crafted at level 45 |
+| ✅ | Dated Tarred Leather Trousers (Blue) | 4 | Dated Tarred Leather Trousers (Blue) | Client-crafted at level 45 |
+| ✅ | Dated Tarred Leather Trousers (Brown) | 4 | Dated Tarred Leather Trousers (Brown) | Client-crafted at level 45 |
+| ✅ | Dated Tarred Leather Trousers (Pink) | 4 | Dated Tarred Leather Trousers (Pink) | Client-crafted at level 45 |
 | ✅ | Dated Tracker's Tunic | 4 | Dated Tracker's Tunic | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Auburn) | 4 | Dated Tracker's Tunic (Auburn) | Client-crafted at level 32 |
 | ✅ | Dated Tracker's Tunic (Blue) | 4 | Dated Tracker's Tunic (Blue) | Client-crafted at level 32 |
@@ -1326,7 +1331,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Yarn | 4 | Linen Yarn | Client-crafted at level 38 |
 | ✅ | Linen Yarn | 4 | Linen Yarn ×3 | Client-crafted at level 38 |
 | ✅ | Raven-black Velveteen | 4 | Raven-black Velveteen ×3 | Client-crafted at level 33 |
-| ✅ | Twinthread | 4 | Twinthread | Client-tested (Weaver 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Twinthread | 4 | Twinthread | Client-crafted at level 45 |
+| ✅ | Twinthread | 4 | Twinthread | Client-crafted at level 45 |
+| ✅ | Twinthread | 4 | Twinthread | Client-crafted at level 45 |
+| ✅ | Twinthread | 4 | Twinthread | Client-crafted at level 45 |
 | ✅ | Undyed Linen | 4 | Undyed Linen | Client-crafted at level 40 |
 | ✅ | Undyed Linen | 4 | Undyed Linen ×3 | Client-crafted at level 40 |
 | ✅ | Velveteen Acton Body | 4 | Velveteen Acton Body | Client-crafted at level 35 |
@@ -1442,6 +1450,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Velveteen Tunic Front (Yellow) | 4 | Velveteen Tunic Front (Yellow) | Client-crafted at level 33 |
 | ✅ | Vintage Chef's Apron | 4 | Vintage Chef's Apron | Client-crafted at level 37 |
 | ✅ | Vintage Chef's Apron | 4 | Vintage Chef's Apron | Client-crafted at level 37 |
+| ✅ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee | Client-crafted at level 45 |
+| ✅ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee | Client-crafted at level 45 |
 | ✅ | Vulture Fly | 4 | Vulture Fly ×3 | Client-crafted at level 38 |
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
@@ -1505,6 +1515,22 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Turban (Red) | 5 | Dated Velveteen Turban (Red) | Client-crafted at level 38 |
 | ✅ | Dated Velveteen Turban (Yellow) | 5 | Dated Velveteen Turban (Yellow) | Client-crafted at level 38 |
 | ✅ | Deepsea-blue Linen | 5 | Deepsea-blue Linen ×3 | Client-crafted at level 40 |
+| ✅ | Eagle Fletchings | 5 | Eagle Fletchings ×12 | Client-crafted at level 46 |
+| ✅ | Felt Coif | 5 | Felt Coif | Client-crafted at level 45 |
+| ✅ | Felt Coif (Black) | 5 | Felt Coif (Black) | Client-crafted at level 45 |
+| ✅ | Felt Coif (Grey) | 5 | Felt Coif (Grey) | Client-crafted at level 45 |
+| ✅ | Felt Coif (Purple) | 5 | Felt Coif (Purple) | Client-crafted at level 45 |
+| ✅ | Felt Coif (Red) | 5 | Felt Coif (Red) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Casting | 5 | Felt Coif of Casting | Client-crafted at level 45 |
+| ✅ | Felt Coif of Casting (Black) | 5 | Felt Coif of Casting (Black) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Casting (Grey) | 5 | Felt Coif of Casting (Grey) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Casting (Purple) | 5 | Felt Coif of Casting (Purple) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Casting (Red) | 5 | Felt Coif of Casting (Red) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Toiling | 5 | Felt Coif of Toiling | Client-crafted at level 45 |
+| ✅ | Felt Coif of Toiling (Black) | 5 | Felt Coif of Toiling (Black) | Client-crafted at level 45 |
+| ✅ | Felt Coif of Toiling (Grey) | 5 | Felt Coif of Toiling (Grey) | Client-crafted at level 46 |
+| ✅ | Felt Coif of Toiling (Purple) | 5 | Felt Coif of Toiling (Purple) | Client-crafted at level 46 |
+| ✅ | Felt Coif of Toiling (Red) | 5 | Felt Coif of Toiling (Red) | Client-crafted at level 46 |
 | ✅ | Floral Pink Linen | 5 | Floral Pink Linen ×3 | Client-crafted at level 40 |
 | ✅ | Karakul Yarn | 5 | Karakul Yarn ×12 | Client-crafted at level 45 |
 | ✅ | Linen Bottom | 5 | Linen Bottom | Client-crafted at level 39 |
@@ -1622,6 +1648,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Wedge Cap of Gathering (Brown) | 5 | Linen Wedge Cap of Gathering (Brown) | Client-crafted at level 38 |
 | ✅ | Linen Wedge Cap of Gathering (Red) | 5 | Linen Wedge Cap of Gathering (Red) | Client-crafted at level 38 |
 | ✅ | Linen Wedge Cap of Gathering (Yellow) | 5 | Linen Wedge Cap of Gathering (Yellow) | Client-crafted at level 38 |
+| ✅ | Militia Leggings | 5 | Militia Leggings | Client-crafted at level 46 |
 | ✅ | Ranger's Hat | 5 | Ranger's Hat | Client-crafted at level 45 |
 | ✅ | Ranger's Hat (Red) | 5 | Ranger's Hat (Red) | Client-crafted at level 45 |
 | ✅ | Ranger's Tunic | 5 | Ranger's Tunic | Client-crafted at level 45 |
@@ -1629,6 +1656,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 | Client-crafted at level 40 |
 | ✅ | Shale-brown Linen | 5 | Shale-brown Linen ×3 | Client-crafted at level 40 |
 | ✅ | Swan Fletchings | 5 | Swan Fletchings ×12 | Client-crafted at level 40 |
+| ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth | Client-crafted at level 46 |
+| ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth ×3 | Client-crafted at level 46 |
 | ✅ | Velveteen Shirt Back | 5 | Velveteen Shirt Back | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Black) | 5 | Velveteen Shirt Back (Black) | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Green) | 5 | Velveteen Shirt Back (Green) | Client-crafted at level 34 |
@@ -1659,6 +1688,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Beret of Vitality (Black) | 5 | Woolen Beret of Vitality (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Beret of Vitality (Grey) | 5 | Woolen Beret of Vitality (Grey) | Client-crafted at level 44 |
 | ✅ | Woolen Beret of Vitality (Purple) | 5 | Woolen Beret of Vitality (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Bliaud | 5 | Woolen Bliaud | Client-crafted at level 45 |
+| ✅ | Woolen Bliaud (Purple) | 5 | Woolen Bliaud (Purple) | Client-crafted at level 45 |
+| ✅ | Woolen Cavalier's Hat | 5 | Woolen Cavalier's Hat | Client-crafted at level 45 |
+| ✅ | Woolen Cavalier's Hat (Purple) | 5 | Woolen Cavalier's Hat (Purple) | Client-crafted at level 45 |
 | ✅ | Woolen Chausses | 5 | Woolen Chausses | Client-crafted at level 44 |
 | ✅ | Woolen Chausses (Black) | 5 | Woolen Chausses (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Chausses (Grey) | 5 | Woolen Chausses (Grey) | Client-crafted at level 44 |
@@ -1685,6 +1718,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) | Client-crafted at level 41 |
 | ✅ | Woolen Gaskins | 5 | Woolen Gaskins | Client-crafted at level 45 |
+| ✅ | Woolen Gaskins (Purple) | 5 | Woolen Gaskins (Purple) | Client-crafted at level 45 |
 | ✅ | Woolen Gown | 5 | Woolen Gown | Client-crafted at level 43 |
 | ✅ | Woolen Gown (Black) | 5 | Woolen Gown (Black) | Client-crafted at level 43 |
 | ✅ | Woolen Gown (Grey) | 5 | Woolen Gown (Grey) | Client-crafted at level 43 |
@@ -1765,8 +1799,20 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Shirt of Invoking (Grey) | 5 | Woolen Shirt of Invoking (Grey) | Client-crafted at level 41 |
 | ✅ | Woolen Shirt of Invoking (Purple) | 5 | Woolen Shirt of Invoking (Purple) | Client-crafted at level 41 |
 | ✅ | Woolen Shirt of Invoking (Red) | 5 | Woolen Shirt of Invoking (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Smock | 5 | Woolen Smock | Client-crafted at level 46 |
+| ✅ | Woolen Smock (Black) | 5 | Woolen Smock (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Smock (Grey) | 5 | Woolen Smock (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of Piety | 5 | Woolen Smock of Piety | Client-crafted at level 46 |
+| ✅ | Woolen Smock of Piety (Black) | 5 | Woolen Smock of Piety (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of the Mind | 5 | Woolen Smock of the Mind | Client-crafted at level 46 |
+| ✅ | Woolen Smock of the Mind (Black) | 5 | Woolen Smock of the Mind (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of the Mind (Grey) | 5 | Woolen Smock of the Mind (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of the Mind (Purple) | 5 | Woolen Smock of the Mind (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of the Mind (Red) | 5 | Woolen Smock of the Mind (Red) | Client-crafted at level 46 |
 | ✅ | Woolen Tights | 5 | Woolen Tights | Client-crafted at level 42 |
 | ✅ | Woolen Tights (Black) | 5 | Woolen Tights (Black) | Client-crafted at level 42 |
+| ✅ | Woolen Trousers | 5 | Woolen Trousers | Client-crafted at level 45 |
+| ✅ | Woolen Trousers (Purple) | 5 | Woolen Trousers (Purple) | Client-crafted at level 45 |
 | ✅ | Woolen Turban | 5 | Woolen Turban | Client-crafted at level 41 |
 | ✅ | Woolen Turban (Grey) | 5 | Woolen Turban (Grey) | Client-crafted at level 41 |
 | ✅ | Woolen Turban (Purple) | 5 | Woolen Turban (Purple) | Client-crafted at level 41 |
@@ -1791,17 +1837,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Work Gloves of Vitality (Black) | 5 | Woolen Work Gloves of Vitality (Black) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
+| ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 46 |
+| ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 46 |
+| ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 46 |
+| ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 46 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
-| ⬜ | Dated Tarred Leather Trousers | 4 | Dated Tarred Leather Trousers |  |
-| ⬜ | Dated Tarred Leather Trousers (Auburn) | 4 | Dated Tarred Leather Trousers (Auburn) |  |
-| ⬜ | Dated Tarred Leather Trousers (Blue) | 4 | Dated Tarred Leather Trousers (Blue) |  |
-| ⬜ | Dated Tarred Leather Trousers (Brown) | 4 | Dated Tarred Leather Trousers (Brown) |  |
-| ⬜ | Dated Tarred Leather Trousers (Pink) | 4 | Dated Tarred Leather Trousers (Pink) |  |
-| ⬜ | Twinthread | 4 | Twinthread |  |
-| ⬜ | Twinthread | 4 | Twinthread |  |
-| ⬜ | Twinthread | 4 | Twinthread |  |
-| ⬜ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee |  |
-| ⬜ | Vintage Seneschal Coatee | 4 | Vintage Seneschal Coatee |  |
 | ⬜ | Dated Linen Bottom | 5 | Dated Linen Bottom |  |
 | ⬜ | Dated Linen Bottom (Blue) | 5 | Dated Linen Bottom (Blue) |  |
 | ⬜ | Dated Linen Bottom (Brown) | 5 | Dated Linen Bottom (Brown) |  |
@@ -1828,22 +1868,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
 | ⬜ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash |  |
-| ⬜ | Eagle Fletchings | 5 | Eagle Fletchings ×12 |  |
-| ⬜ | Felt Coif | 5 | Felt Coif |  |
-| ⬜ | Felt Coif (Black) | 5 | Felt Coif (Black) |  |
-| ⬜ | Felt Coif (Grey) | 5 | Felt Coif (Grey) |  |
-| ⬜ | Felt Coif (Purple) | 5 | Felt Coif (Purple) |  |
-| ⬜ | Felt Coif (Red) | 5 | Felt Coif (Red) |  |
-| ⬜ | Felt Coif of Casting | 5 | Felt Coif of Casting |  |
-| ⬜ | Felt Coif of Casting (Black) | 5 | Felt Coif of Casting (Black) |  |
-| ⬜ | Felt Coif of Casting (Grey) | 5 | Felt Coif of Casting (Grey) |  |
-| ⬜ | Felt Coif of Casting (Purple) | 5 | Felt Coif of Casting (Purple) |  |
-| ⬜ | Felt Coif of Casting (Red) | 5 | Felt Coif of Casting (Red) |  |
-| ⬜ | Felt Coif of Toiling | 5 | Felt Coif of Toiling |  |
-| ⬜ | Felt Coif of Toiling (Black) | 5 | Felt Coif of Toiling (Black) |  |
-| ⬜ | Felt Coif of Toiling (Grey) | 5 | Felt Coif of Toiling (Grey) |  |
-| ⬜ | Felt Coif of Toiling (Purple) | 5 | Felt Coif of Toiling (Purple) |  |
-| ⬜ | Felt Coif of Toiling (Red) | 5 | Felt Coif of Toiling (Red) |  |
 | ⬜ | Felt Hat | 5 | Felt Hat |  |
 | ⬜ | Felt Hat (Blue) | 5 | Felt Hat (Blue) |  |
 | ⬜ | Felt Hat (Brown) | 5 | Felt Hat (Brown) |  |
@@ -1879,12 +1903,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
-| ⬜ | Militia Leggings | 5 | Militia Leggings |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt ×3 |  |
-| ⬜ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth |  |
-| ⬜ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth ×3 |  |
 | ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
 | ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
 | ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
@@ -1892,10 +1913,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vintage Coif | 5 | Vintage Coif |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
-| ⬜ | Woolen Bliaud | 5 | Woolen Bliaud |  |
-| ⬜ | Woolen Bliaud (Purple) | 5 | Woolen Bliaud (Purple) |  |
-| ⬜ | Woolen Cavalier's Hat | 5 | Woolen Cavalier's Hat |  |
-| ⬜ | Woolen Cavalier's Hat (Purple) | 5 | Woolen Cavalier's Hat (Purple) |  |
 | ⬜ | Woolen Deerstalker | 5 | Woolen Deerstalker |  |
 | ⬜ | Woolen Deerstalker (Black) | 5 | Woolen Deerstalker (Black) |  |
 | ⬜ | Woolen Deerstalker (Grey) | 5 | Woolen Deerstalker (Grey) |  |
@@ -1916,25 +1933,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Deerstalker of Piety (Grey) | 5 | Woolen Deerstalker of Piety (Grey) |  |
 | ⬜ | Woolen Deerstalker of Piety (Purple) | 5 | Woolen Deerstalker of Piety (Purple) |  |
 | ⬜ | Woolen Deerstalker of Piety (Red) | 5 | Woolen Deerstalker of Piety (Red) |  |
-| ⬜ | Woolen Gaskins (Purple) | 5 | Woolen Gaskins (Purple) |  |
-| ⬜ | Woolen Smock | 5 | Woolen Smock |  |
-| ⬜ | Woolen Smock (Black) | 5 | Woolen Smock (Black) |  |
-| ⬜ | Woolen Smock (Grey) | 5 | Woolen Smock (Grey) |  |
 | ⬜ | Woolen Smock (Purple) | 5 | Woolen Smock (Purple) |  |
 | ⬜ | Woolen Smock (Red) | 5 | Woolen Smock (Red) |  |
-| ⬜ | Woolen Smock of Piety | 5 | Woolen Smock of Piety |  |
-| ⬜ | Woolen Smock of Piety (Black) | 5 | Woolen Smock of Piety (Black) |  |
 | ⬜ | Woolen Smock of Piety (Grey) | 5 | Woolen Smock of Piety (Grey) |  |
 | ⬜ | Woolen Smock of Piety (Purple) | 5 | Woolen Smock of Piety (Purple) |  |
 | ⬜ | Woolen Smock of Piety (Red) | 5 | Woolen Smock of Piety (Red) |  |
-| ⬜ | Woolen Smock of the Mind | 5 | Woolen Smock of the Mind |  |
-| ⬜ | Woolen Smock of the Mind (Black) | 5 | Woolen Smock of the Mind (Black) |  |
-| ⬜ | Woolen Smock of the Mind (Grey) | 5 | Woolen Smock of the Mind (Grey) |  |
-| ⬜ | Woolen Smock of the Mind (Purple) | 5 | Woolen Smock of the Mind (Purple) |  |
-| ⬜ | Woolen Smock of the Mind (Red) | 5 | Woolen Smock of the Mind (Red) |  |
-| ⬜ | Woolen Trousers | 5 | Woolen Trousers |  |
-| ⬜ | Woolen Trousers (Purple) | 5 | Woolen Trousers (Purple) |  |
-| ⬜ | Blessed Decoy | 6 | Blessed Decoy |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
 | ⬜ | Felt Beret | 6 | Felt Beret |  |
@@ -2059,13 +2062,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Work Gloves of Vitality (Brown) | 6 | Felt Work Gloves of Vitality (Brown) |  |
 | ⬜ | Felt Work Gloves of Vitality (Green) | 6 | Felt Work Gloves of Vitality (Green) |  |
 | ⬜ | Felt Work Gloves of Vitality (Red) | 6 | Felt Work Gloves of Vitality (Red) |  |
-| ⬜ | Musked Decoy | 6 | Musked Decoy |  |
 | ⬜ | Rainmaker's Hat | 6 | Rainmaker's Hat |  |
 | ⬜ | Rainmaker's Hat (Blue) | 6 | Rainmaker's Hat (Blue) |  |
 | ⬜ | Rainmaker's Tunic | 6 | Rainmaker's Tunic |  |
 | ⬜ | Rainmaker's Tunic (Blue) | 6 | Rainmaker's Tunic (Blue) |  |
-| ⬜ | Reinforced Decoy | 6 | Reinforced Decoy |  |
-| ⬜ | Spiked Decoy | 6 | Spiked Decoy |  |
 | ⬜ | Vanya Crakows | 6 | Vanya Crakows |  |
 | ⬜ | Vanya Crakows (Black) | 6 | Vanya Crakows (Black) |  |
 | ⬜ | Vanya Crakows (Purple) | 6 | Vanya Crakows (Purple) |  |
