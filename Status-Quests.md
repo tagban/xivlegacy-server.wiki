@@ -22,10 +22,10 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Weavers](#weavers) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Alchemists](#alchemists) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Culinarians](#culinarians) | 3 | 0 | 0 | 0 | 3 | 100% |
-| [Miners](#miners) | 2 | 1 | 0 | 0 | 3 | 67% |
+| [Miners](#miners) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Botanists](#botanists) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Fishermen](#fishermen) | 3 | 0 | 0 | 0 | 3 | 100% |
-| [Sum](#sum) | 0 | 0 | 0 | 4 | 4 | 0% |
+| [Sum](#sum) | 0 | 4 | 0 | 0 | 4 | 0% |
 | [Side quests](#side-quests) | 67 | 0 | 0 | 9 | 76 | 88% |
 | [Wld](#wld) | 12 | 0 | 0 | 0 | 12 | 100% |
 | [Spl](#spl) | 3 | 0 | 0 | 9 | 12 | 25% |
@@ -37,10 +37,10 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Bard](#bard) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [Dragoon](#dragoon) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [Grand Company](#grand-company) | 27 | 0 | 0 | 0 | 27 | 100% |
-| [Gcl](#gcl) | 10 | 0 | 0 | 4 | 14 | 71% |
-| [Gcg](#gcg) | 9 | 0 | 0 | 5 | 14 | 64% |
-| [Gcu](#gcu) | 13 | 0 | 0 | 1 | 14 | 93% |
-| **All** | 252 | 1 | 0 | 32 | 285 | 88% |
+| [Gcl](#gcl) | 14 | 0 | 0 | 0 | 14 | 100% |
+| [Gcg](#gcg) | 14 | 0 | 0 | 0 | 14 | 100% |
+| [Gcu](#gcu) | 14 | 0 | 0 | 0 | 14 | 100% |
+| **All** | 263 | 4 | 0 | 18 | 285 | 92% |
 
 ## Main story
 
@@ -178,8 +178,8 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 |  | Name | Code | Level | PRs | Notes |
 |---|---|---|---|---|---|
 | ✅ | A Piece of History | Min200 | 20 | [#291](https://github.com/tagban/xivlegacy-server/pull/291) | Goldsmiths' and Miners' guild quests ([#291](https://github.com/tagban/xivlegacy-server/pull/291)): played offer to completion in the client on 2026-11-16, ending with the quest complete and gil and EXP paid. Quest-only recipes and gathering spots appear only during their step. Dialogue-choice prompts were skipped ahead by GM, not clicked. |
+| ✅ | Little Saboteurs | Min300 | 30 | [#291](https://github.com/tagban/xivlegacy-server/pull/291) | Played to completion in the client 2026-11-17: both Echo choices by real talk, 30,000 gil and 3,000 EXP, "Little Saboteurs complete!". |
 | ✅ | Runaway Little Girl | Min306 | 36 | [#291](https://github.com/tagban/xivlegacy-server/pull/291) | Goldsmiths' and Miners' guild quests ([#291](https://github.com/tagban/xivlegacy-server/pull/291)): played offer to completion in the client on 2026-11-16, ending with the quest complete and gil and EXP paid. Quest-only recipes and gathering spots appear only during their step. Dialogue-choice prompts were skipped ahead by GM, not clicked. |
-| 🔧 | Little Saboteurs | Min300 | 30 | [#291](https://github.com/tagban/xivlegacy-server/pull/291) | Miners' guild quest ([#291](https://github.com/tagban/xivlegacy-server/pull/291)): played in the client up to the payment step, which needs a dialogue choice the test driver cannot send; that step is covered by the server tests only. |
 
 ## Botanists
 
@@ -201,10 +201,10 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 
 |  | Name | Code | Level | PRs | Notes |
 |---|---|---|---|---|---|
-| ⬜ | A Feast of Fools | Sum6m0 | 45 |  | No script. |
-| ⬜ | Ifrit Bleeds, We Can Kill It | Sum6a0 | 45 |  | No script. |
-| ⬜ | Taming the Tempest | Sum6g0 | 45 |  | No script. |
-| ⬜ | The Raven, Nevermore | Sum6w0 | 45 |  | No script. |
+| 🔧 | A Feast of Fools | Sum6m0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
+| 🔧 | Ifrit Bleeds, We Can Kill It | Sum6a0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
+| 🔧 | Taming the Tempest | Sum6g0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
+| 🔧 | The Raven, Nevermore | Sum6w0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Rivenroad (Hard) vs. Nael, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. Offered only after Etc304, which is held. |
 
 ## Side quests
 
@@ -277,10 +277,10 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | Revenge on the Reavers | Etc1l3 | 45 | [#203](https://github.com/tagban/xivlegacy-server/pull/203), [#205](https://github.com/tagban/xivlegacy-server/pull/205), [#212](https://github.com/tagban/xivlegacy-server/pull/212) | Mistbeard Cove and Cassiopeia Hollow filled ([#212](https://github.com/tagban/xivlegacy-server/pull/212)). Hunt tested in the client: Serpent Reavers (0 to 3), Stormcry crew (0 to 3). Turn-ins replayed to the reward in the client on 2026-11-14. |
 | ✅ | What Glitters Always Isn't Gold | Etc201 | 45 | [#266](https://github.com/tagban/xivlegacy-server/pull/266) | Played start to finish in the client with rewards ([#266](https://github.com/tagban/xivlegacy-server/pull/266)). |
 | ✅ | Carving a Name | Etc2l5 | 47 | [#176](https://github.com/tagban/xivlegacy-server/pull/176) | Level 45-47 side quests. Fights and hand-ins passed in the client before [#176](https://github.com/tagban/xivlegacy-server/pull/176) merged. Some spots are estimates (strongbox, entry and resting-place spots; quest markers unprobed). |
-| ⬜ | Aurum Vale | Etc202 | 1 |  | No script. |
-| ⬜ | Cutter's Cry | Etc202 | 1 |  | No script. |
-| ⬜ | Dzemael Darkhold | Etc202 | 1 |  | No script. |
-| ⬜ | the Thousand Maws of Toto’Rak | Etc202 | 1 |  | No script. |
+| ⬜ | Aurum Vale | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
+| ⬜ | Cutter's Cry | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
+| ⬜ | Dzemael Darkhold | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
+| ⬜ | the Thousand Maws of Toto’Rak | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
 | ⬜ | Forging the Spirit | Etc102 | 18 |  | No script. |
 | ⬜ | Joining the Spirit | Etc103 | 18 |  | No script. |
 | ⬜ | Waking the Spirit | Etc104 | 18 |  | No script. |
@@ -311,15 +311,15 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | Gone with the Snow | Spl0i4 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
 | ✅ | Impish Impositions | Spl0i2 | 1 | [#277](https://github.com/tagban/xivlegacy-server/pull/277) | All Saints' Wake, behind the seasonal switch: runner, pumpkin-head cookie trade and imp riddles played in the client in Limsa ([#277](https://github.com/tagban/xivlegacy-server/pull/277)). Gridania/Ul'dah runners, the other eight imps and a real dusk/dawn change not seen in the client. |
 | ✅ | Winter Is Not Coming | Spl0i3 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
-| ⬜ | Bombard Backlash | Spl102 | 1 |  | No script. |
-| ⬜ | Scrambled Eggs | Spl101 | 1 |  | No script. |
-| ⬜ | The Heat Is On | Spl0i1 | 1 |  | No script. |
-| ⬜ | The Dreamer's Dilemma (Gridania) | Spl0g2 | 5 |  | No script. |
-| ⬜ | The Dreamer's Dilemma (Limsa Lominsa) | Spl0l2 | 5 |  | No script. |
-| ⬜ | The Dreamer's Dilemma (Ul'dah) | Spl0u2 | 5 |  | No script. |
-| ⬜ | The Dreamer's Gospel (Gridania) | Spl0g1 | 5 |  | No script. |
-| ⬜ | The Dreamer's Gospel (Limsa Lominsa) | Spl0l1 | 5 |  | No script. |
-| ⬜ | The Dreamer's Gospel (Ul'dah) | Spl0u1 | 5 |  | No script. |
+| ⬜ | Bombard Backlash | Spl102 | 1 |  | Seasonal (Moonfire Faire bomb dance); not built. Seasonal events are outside the 100% count. |
+| ⬜ | Scrambled Eggs | Spl101 | 1 |  | Seasonal (Hatching-tide egg hunt); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Heat Is On | Spl0i1 | 1 |  | Seasonal (Moonfire Faire); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Dilemma (Gridania) | Spl0g2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Dilemma (Limsa Lominsa) | Spl0l2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Dilemma (Ul'dah) | Spl0u2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Gospel (Gridania) | Spl0g1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Gospel (Limsa Lominsa) | Spl0l1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
+| ⬜ | The Dreamer's Gospel (Ul'dah) | Spl0u1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
 
 ## Warrior
 
@@ -440,14 +440,14 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | Alive | Gcl102 | 40 | [#66](https://github.com/tagban/xivlegacy-server/pull/66) | Whole quest end to end. |
 | ✅ | It's a Piece of Cake to Bake a Poison Cake | Gcl303 | 40 | [#84](https://github.com/tagban/xivlegacy-server/pull/84) | Duty, talks, turn-in. |
 | ✅ | Deus ex Machina | Gcl103 | 45 | [#69](https://github.com/tagban/xivlegacy-server/pull/69) | Offer to completion; fight cleared with !kill all. |
+| ✅ | Don't Hate the Messenger (Limsa Lominsa) | Gcl105 | 45 | [#74](https://github.com/tagban/xivlegacy-server/pull/74) | Shared script; client-run for all three nations on develop cc8e66b. |
+| ✅ | In for Garuda Wakening (Limsa Lominsa) | Gcl104 | 45 | [#72](https://github.com/tagban/xivlegacy-server/pull/72) | Shared script; client-run for all three nations on develop cc8e66b. |
 | ✅ | Kobold and the Beautiful | Gcl304 | 45 | [#85](https://github.com/tagban/xivlegacy-server/pull/85) | Mine objects, exit, turn-in. |
 | ✅ | The Weakest Link | Gcl701 | 45 | [#90](https://github.com/tagban/xivlegacy-server/pull/90) | All three nations: duty, War Merit 1000/1000, promotion to rank 21; abandon tested in Gridania. |
+| ✅ | To Kill a Raven (Limsa Lominsa) | Gcl107 | 45 | [#76](https://github.com/tagban/xivlegacy-server/pull/76) | Shared script; client-run for all three nations on develop cc8e66b. |
+| ✅ | United We Stand (Limsa Lominsa) | Gcl106 | 45 | [#75](https://github.com/tagban/xivlegacy-server/pull/75) | Shared script; client-run for all three nations on develop cc8e66b. |
 | ✅ | Oil Crisis | Gcl305 | 50 | [#86](https://github.com/tagban/xivlegacy-server/pull/86) | Five kills, turn-in. |
 | ✅ | Patrol, Interrupted | Gcl702 | 50 | [#82](https://github.com/tagban/xivlegacy-server/pull/82) | All three end to end on a separate local stack: promotion scene, 6,600 EXP, rank 31. |
-| ⬜ | Don't Hate the Messenger (Limsa Lominsa) | Gcl105 | 45 | [#74](https://github.com/tagban/xivlegacy-server/pull/74) | Shared script; only the Ul'dah path was run. |
-| ⬜ | In for Garuda Wakening (Limsa Lominsa) | Gcl104 | 45 | [#72](https://github.com/tagban/xivlegacy-server/pull/72) | Shared script; only the Ul'dah path was run in the client. |
-| ⬜ | To Kill a Raven (Limsa Lominsa) | Gcl107 | 45 | [#76](https://github.com/tagban/xivlegacy-server/pull/76) | Shared script; Limsa and Gridania not tested. |
-| ⬜ | United We Stand (Limsa Lominsa) | Gcl106 | 45 | [#75](https://github.com/tagban/xivlegacy-server/pull/75) | Shared script; only the Ul'dah path was run. |
 
 ## Gcg
 
@@ -455,18 +455,18 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 |---|---|---|---|---|---|
 | ✅ | Eternal Recurrence | Gcg301 | 25 | [#87](https://github.com/tagban/xivlegacy-server/pull/87) | Kills, turn-in with reward. |
 | ✅ | The Pen Is Mightier Than the Spear | Gcg302 | 25 | [#88](https://github.com/tagban/xivlegacy-server/pull/88) | Kill, sketch, turn-in with reward. |
+| ✅ | It Kills with Fire (Gridania) | Gcg101 | 30 | [#65](https://github.com/tagban/xivlegacy-server/pull/65), [#73](https://github.com/tagban/xivlegacy-server/pull/73) | Client-run for Gridania and Ul'dah after [#73](https://github.com/tagban/xivlegacy-server/pull/73) on develop cc8e66b. |
 | ✅ | Two Vans are Better than One | Gcg102 | 40 | [#67](https://github.com/tagban/xivlegacy-server/pull/67) | Every step SEQ_000 to completion. Fulke's accept and flavor talks not tested; player name shows GC rank in text (client). |
 | ✅ | Woes of the Botanist | Gcg303 | 40 | [#89](https://github.com/tagban/xivlegacy-server/pull/89) | Kills, both field talks, turn-in. |
+| ✅ | Don't Hate the Messenger (Gridania) | Gcg105 | 45 | [#74](https://github.com/tagban/xivlegacy-server/pull/74) | Shared script; client-run for all three nations on develop cc8e66b. |
 | ✅ | Gone with the Wind | Gcg304 | 45 | [#91](https://github.com/tagban/xivlegacy-server/pull/91) | All three spots, turn-in. |
+| ✅ | In for Garuda Wakening (Gridania) | Gcg104 | 45 | [#72](https://github.com/tagban/xivlegacy-server/pull/72) | Shared script; client-run for all three nations on develop cc8e66b. |
 | ✅ | Shadow of the Raven | Gcg103 | 45 | [#70](https://github.com/tagban/xivlegacy-server/pull/70) | Offer to completion; fight cleared with !kill all. |
+| ✅ | To Kill a Raven (Gridania) | Gcg107 | 45 | [#76](https://github.com/tagban/xivlegacy-server/pull/76) | Shared script; client-run for all three nations on develop cc8e66b. |
+| ✅ | United We Stand (Gridania) | Gcg106 | 45 | [#75](https://github.com/tagban/xivlegacy-server/pull/75) | Shared script; client-run for all three nations on develop cc8e66b. |
 | ✅ | You Don't Have the Rite | Gcg701 | 45 | [#90](https://github.com/tagban/xivlegacy-server/pull/90) | All three nations: duty, War Merit 1000/1000, promotion to rank 21; abandon tested in Gridania. |
 | ✅ | A Taste for Death | Gcg305 | 50 | [#92](https://github.com/tagban/xivlegacy-server/pull/92) | Kills, lines, turn-in; 1,322 EXP. |
 | ✅ | Cure for the Common Pox | Gcg702 | 50 | [#82](https://github.com/tagban/xivlegacy-server/pull/82) | All three end to end on a separate local stack: promotion scene, 6,600 EXP, rank 31. |
-| ⬜ | It Kills with Fire (Gridania) | Gcg101 | 30 | [#65](https://github.com/tagban/xivlegacy-server/pull/65), [#73](https://github.com/tagban/xivlegacy-server/pull/73) | Only Limsa was run in the client. [#73](https://github.com/tagban/xivlegacy-server/pull/73) fixed the Ifrit director advancing the wrong nation's quest; not re-run in the client. |
-| ⬜ | Don't Hate the Messenger (Gridania) | Gcg105 | 45 | [#74](https://github.com/tagban/xivlegacy-server/pull/74) | Shared script; only the Ul'dah path was run. |
-| ⬜ | In for Garuda Wakening (Gridania) | Gcg104 | 45 | [#72](https://github.com/tagban/xivlegacy-server/pull/72) | Shared script; only the Ul'dah path was run in the client. |
-| ⬜ | To Kill a Raven (Gridania) | Gcg107 | 45 | [#76](https://github.com/tagban/xivlegacy-server/pull/76) | Shared script; Limsa and Gridania not tested. |
-| ⬜ | United We Stand (Gridania) | Gcg106 | 45 | [#75](https://github.com/tagban/xivlegacy-server/pull/75) | Shared script; only the Ul'dah path was run. |
 
 ## Gcu
 
@@ -474,6 +474,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 |---|---|---|---|---|---|
 | ✅ | Different Strokes | Gcu302 | 25 | [#78](https://github.com/tagban/xivlegacy-server/pull/78) | All four sequences; 1,541 EXP. |
 | ✅ | Prying Eyes | Gcu301 | 25 | [#77](https://github.com/tagban/xivlegacy-server/pull/77) | Start to finish; 1,541 EXP. |
+| ✅ | It Kills with Fire (Ul'dah) | Gcu101 | 30 | [#65](https://github.com/tagban/xivlegacy-server/pull/65), [#73](https://github.com/tagban/xivlegacy-server/pull/73) | Client-run for Gridania and Ul'dah after [#73](https://github.com/tagban/xivlegacy-server/pull/73) on develop cc8e66b. |
 | ✅ | A Weaver and a Mummer | Gcu303 | 40 | [#79](https://github.com/tagban/xivlegacy-server/pull/79) | Accept, duty, kill, turn-in; 1,322 EXP. |
 | ✅ | Like Father, Like Son | Gcu102 | 40 | [#68](https://github.com/tagban/xivlegacy-server/pull/68) | Full run SEQ_000 to completion. Aubrey's accept and flavor talks not tested. |
 | ✅ | Careless Whispers | Gcu103 | 45 | [#71](https://github.com/tagban/xivlegacy-server/pull/71) | Whole quest; 1,322 EXP. |
@@ -485,4 +486,3 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | When Alchemists Cry | Gcu304 | 45 | [#93](https://github.com/tagban/xivlegacy-server/pull/93) | Accept, three feed piles, turn-in; 1,103 EXP. Feed piles are invisible triggers. |
 | ✅ | Challenge Accepted | Gcu305 | 50 | [#80](https://github.com/tagban/xivlegacy-server/pull/80) | Accept, duty, kill, turn-in; 1,322 EXP. |
 | ✅ | Mess with the Goat, Get the Horns | Gcu702 | 50 | [#82](https://github.com/tagban/xivlegacy-server/pull/82) | All three end to end on a separate local stack: promotion scene, 6,600 EXP, rank 31. |
-| ⬜ | It Kills with Fire (Ul'dah) | Gcu101 | 30 | [#65](https://github.com/tagban/xivlegacy-server/pull/65), [#73](https://github.com/tagban/xivlegacy-server/pull/73) | Only Limsa was run in the client. [#73](https://github.com/tagban/xivlegacy-server/pull/73) fixed the Ifrit director advancing the wrong nation's quest; not re-run in the client. |
