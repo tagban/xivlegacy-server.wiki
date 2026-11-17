@@ -1,6 +1,6 @@
 # Status: Client
 
-Back to [[Status]]. The client is [XIVLegacy Launcher](https://github.com/tagban/xivlegacy-launcher).
+Back to [[Status]]. The client is [XIVLegacy Launcher](https://github.com/tagban/xivlegacy-launcher). The same page is on the [client wiki](https://github.com/tagban/xivlegacy-launcher/wiki/Status).
 
 What works in the XIVLegacy client today, as of **2026-11-16**. "Works" means it was played in the client against [XIVLegacy Server](https://github.com/tagban/xivlegacy-server). Game content (quests, recipes, gear, zones by server data) is tracked on the other [[Status]] pages; this page is about the client program itself.
 
