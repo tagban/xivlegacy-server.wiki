@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-847 of 1053 working.
+893 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -631,6 +631,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Padded Leather Duckbills (Green) | 4 | Dated Padded Leather Duckbills (Green) | Client-crafted at level 39 |
 | ✅ | Dated Padded Leather Duckbills (Ochre) | 4 | Dated Padded Leather Duckbills (Ochre) | Client-crafted at level 39 |
 | ✅ | Dated Padded Leather Duckbills (Red) | 4 | Dated Padded Leather Duckbills (Red) | Client-crafted at level 39 |
+| ✅ | Dated Red Coral Wristbands | 4 | Dated Red Coral Wristbands | Client-crafted at level 44 |
+| ✅ | Dated Red Coral Wristbands (Black) | 4 | Dated Red Coral Wristbands (Black) | Client-crafted at level 44 |
+| ✅ | Dated Red Coral Wristbands (Yellow) | 4 | Dated Red Coral Wristbands (Yellow) | Client-crafted at level 44 |
 | ✅ | Dated Scouting Jacket (Black) | 4 | Dated Scouting Jacket (Black) | Client-crafted at level 35 |
 | ✅ | Dated Scouting Jacket (Green) | 4 | Dated Scouting Jacket (Green) | Client-crafted at level 36 |
 | ✅ | Dated Scouting Jacket (Ochre) | 4 | Dated Scouting Jacket (Ochre) | Client-crafted at level 35 |
@@ -643,6 +646,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Toadskin Mitts | 4 | Dated Toadskin Mitts | Client-crafted at level 37 |
 | ✅ | Dated Toadskin Shoes | 4 | Dated Toadskin Shoes | Client-crafted at level 32 |
 | ✅ | Dated Toadskin Shoes (Brown) | 4 | Dated Toadskin Shoes (Brown) | Client-crafted at level 32 |
+| ✅ | Dated Toadskin Workboots | 4 | Dated Toadskin Workboots | Client-crafted at level 44 |
+| ✅ | Dated Toadskin Workboots (Auburn) | 4 | Dated Toadskin Workboots (Auburn) | Client-crafted at level 44 |
+| ✅ | Dated Toadskin Workboots (Blue) | 4 | Dated Toadskin Workboots (Blue) | Client-crafted at level 44 |
+| ✅ | Dated Toadskin Workboots (Brown) | 4 | Dated Toadskin Workboots (Brown) | Client-crafted at level 44 |
+| ✅ | Dated Toadskin Workboots (Pink) | 4 | Dated Toadskin Workboots (Pink) | Client-crafted at level 44 |
 | ✅ | Dated Toadskin Wristguards | 4 | Dated Toadskin Wristguards | Client-crafted at level 31 |
 | ✅ | Dated Toadskin Wristguards (Brown) | 4 | Dated Toadskin Wristguards (Brown) | Client-crafted at level 31 |
 | ✅ | Dated Tracker's Hat | 4 | Dated Tracker's Hat | Client-crafted at level 29 |
@@ -671,7 +679,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Heavy Leather Chest Protector (Green) | 4 | Heavy Leather Chest Protector (Green) | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector (Ochre) | 4 | Heavy Leather Chest Protector (Ochre) | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector (Red) | 4 | Heavy Leather Chest Protector (Red) | Client-crafted at level 23 |
-| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-tested (Leatherworker 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
 | ✅ | Marsh-green Nakki Leather | 4 | Marsh-green Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Nakki Leather | 4 | Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Peiste Leather Spetch | 4 | Peiste Leather Spetch ×6 | Client-crafted at level 35 |
@@ -704,6 +715,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boar Leather Strap (Blue) | 5 | Boar Leather Strap (Blue) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Brown) | 5 | Boar Leather Strap (Brown) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Red) | 5 | Boar Leather Strap (Red) ×12 | Client-crafted at level 30 |
+| ✅ | Boarskin Belt | 5 | Boarskin Belt | Client-crafted at level 43 |
+| ✅ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) | Client-crafted at level 43 |
 | ✅ | Boarskin Culottes | 5 | Boarskin Culottes | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes (Black) | 5 | Boarskin Culottes (Black) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes (Grey) | 5 | Boarskin Culottes (Grey) | Client-crafted at level 42 |
@@ -730,7 +743,19 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boarskin Jerkin of Dexterity (Grey) | 5 | Boarskin Jerkin of Dexterity (Grey) | Client-crafted at level 43 |
 | ✅ | Boarskin Jerkin of Dexterity (Red) | 5 | Boarskin Jerkin of Dexterity (Red) | Client-crafted at level 43 |
 | ✅ | Boarskin Jerkin of Strength | 5 | Boarskin Jerkin of Strength | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Strength (Black) | 5 | Boarskin Jerkin of Strength (Black) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Strength (Grey) | 5 | Boarskin Jerkin of Strength (Grey) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Strength (Red) | 5 | Boarskin Jerkin of Strength (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Vitality | 5 | Boarskin Jerkin of Vitality | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Vitality (Black) | 5 | Boarskin Jerkin of Vitality (Black) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Vitality (Grey) | 5 | Boarskin Jerkin of Vitality (Grey) | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin of Vitality (Red) | 5 | Boarskin Jerkin of Vitality (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Moccasins | 5 | Boarskin Moccasins | Client-crafted at level 43 |
+| ✅ | Boarskin Moccasins (Black) | 5 | Boarskin Moccasins (Black) | Client-crafted at level 43 |
+| ✅ | Boarskin Pot Helm | 5 | Boarskin Pot Helm | Client-crafted at level 43 |
 | ✅ | Boarskin Shoulder Guards | 5 | Boarskin Shoulder Guards | Client-crafted at level 30 |
+| ✅ | Boarskin Skirt | 5 | Boarskin Skirt | Client-crafted at level 43 |
+| ✅ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) | Client-crafted at level 43 |
 | ✅ | Boarskin Smithy's Gloves | 5 | Boarskin Smithy's Gloves | Client-crafted at level 42 |
 | ✅ | Boarskin Smithy's Gloves (Red) | 5 | Boarskin Smithy's Gloves (Red) | Client-crafted at level 42 |
 | ✅ | Boarskin Survival Belt | 5 | Boarskin Survival Belt | Client-crafted at level 43 |
@@ -738,6 +763,22 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boarskin Thighboots (Red) | 5 | Boarskin Thighboots (Red) | Client-crafted at level 42 |
 | ✅ | Boarskin Tool Belt | 5 | Boarskin Tool Belt | Client-crafted at level 42 |
 | ✅ | Boarskin Tool Belt (Red) | 5 | Boarskin Tool Belt (Red) | Client-crafted at level 42 |
+| ✅ | Boarskin Workboots | 5 | Boarskin Workboots | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots (Blue) | 5 | Boarskin Workboots (Blue) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots (Brown) | 5 | Boarskin Workboots (Brown) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots (White) | 5 | Boarskin Workboots (White) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Intelligence | 5 | Boarskin Workboots of Intelligence | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Intelligence (Blue) | 5 | Boarskin Workboots of Intelligence (Blue) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Intelligence (Brown) | 5 | Boarskin Workboots of Intelligence (Brown) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Intelligence (White) | 5 | Boarskin Workboots of Intelligence (White) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Piety | 5 | Boarskin Workboots of Piety | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Piety (Blue) | 5 | Boarskin Workboots of Piety (Blue) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Piety (Brown) | 5 | Boarskin Workboots of Piety (Brown) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of Piety (White) | 5 | Boarskin Workboots of Piety (White) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of the Mind | 5 | Boarskin Workboots of the Mind | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of the Mind (Blue) | 5 | Boarskin Workboots of the Mind (Blue) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) | Client-crafted at level 43 |
 | ✅ | Dated Armored Jackboots | 5 | Dated Armored Jackboots | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Black) | 5 | Dated Armored Jackboots (Black) | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Green) | 5 | Dated Armored Jackboots (Green) | Client-crafted at level 36 |
@@ -809,6 +850,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Fingerless Peisteskin Gloves of Toiling | 5 | Fingerless Peisteskin Gloves of Toiling | Client-crafted at level 39 |
 | ✅ | Fingerless Peisteskin Gloves of Toiling (Blue) | 5 | Fingerless Peisteskin Gloves of Toiling (Blue) | Client-crafted at level 39 |
 | ✅ | Fingerless Peisteskin Gloves of Toiling (White) | 5 | Fingerless Peisteskin Gloves of Toiling (White) | Client-crafted at level 39 |
+| ✅ | Fingerless Raptorskin Gloves | 5 | Fingerless Raptorskin Gloves | Client-crafted at level 44 |
+| ✅ | Fingerless Raptorskin Gloves (Blue) | 5 | Fingerless Raptorskin Gloves (Blue) | Client-crafted at level 44 |
+| ✅ | Fingerless Raptorskin Gloves (Red) | 5 | Fingerless Raptorskin Gloves (Red) | Client-crafted at level 44 |
 | ✅ | Fleece | 5 | Fleece ×3 | Client-crafted at level 30 |
 | ✅ | Karakul Fleece | 5 | Karakul Fleece ×3 | Client-crafted at level 38 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
@@ -842,6 +886,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Peisteskin Subligar (Black) | 5 | Peisteskin Subligar (Black) | Client-crafted at level 42 |
 | ✅ | Raptor Leather | 5 | Raptor Leather | Client-crafted at level 39 |
 | ✅ | Raptor Leather | 5 | Raptor Leather ×3 | Client-crafted at level 39 |
+| ✅ | Raptorskin Choker | 5 | Raptorskin Choker | Client-crafted at level 44 |
+| ✅ | Raptorskin Satchel Belt | 5 | Raptorskin Satchel Belt | Client-crafted at level 44 |
 | ✅ | Raptorskin Targe | 5 | Raptorskin Targe | Client-crafted at level 42 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
@@ -855,47 +901,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
 | ✅ | Woolen Bracers | 5 | Woolen Bracers | Client-crafted at level 42 |
 | ✅ | Woolen Bracers (Red) | 5 | Woolen Bracers (Red) | Client-crafted at level 42 |
-| ⬜ | Dated Red Coral Wristbands | 4 | Dated Red Coral Wristbands |  |
-| ⬜ | Dated Red Coral Wristbands (Black) | 4 | Dated Red Coral Wristbands (Black) |  |
-| ⬜ | Dated Red Coral Wristbands (Yellow) | 4 | Dated Red Coral Wristbands (Yellow) |  |
-| ⬜ | Dated Toadskin Workboots | 4 | Dated Toadskin Workboots |  |
-| ⬜ | Dated Toadskin Workboots (Auburn) | 4 | Dated Toadskin Workboots (Auburn) |  |
-| ⬜ | Dated Toadskin Workboots (Blue) | 4 | Dated Toadskin Workboots (Blue) |  |
-| ⬜ | Dated Toadskin Workboots (Brown) | 4 | Dated Toadskin Workboots (Brown) |  |
-| ⬜ | Dated Toadskin Workboots (Pink) | 4 | Dated Toadskin Workboots (Pink) |  |
-| ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
-| ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
-| ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
-| ⬜ | Boarskin Belt | 5 | Boarskin Belt |  |
-| ⬜ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) |  |
-| ⬜ | Boarskin Jerkin of Strength (Black) | 5 | Boarskin Jerkin of Strength (Black) |  |
-| ⬜ | Boarskin Jerkin of Strength (Grey) | 5 | Boarskin Jerkin of Strength (Grey) |  |
-| ⬜ | Boarskin Jerkin of Strength (Red) | 5 | Boarskin Jerkin of Strength (Red) |  |
-| ⬜ | Boarskin Jerkin of Vitality | 5 | Boarskin Jerkin of Vitality |  |
-| ⬜ | Boarskin Jerkin of Vitality (Black) | 5 | Boarskin Jerkin of Vitality (Black) |  |
-| ⬜ | Boarskin Jerkin of Vitality (Grey) | 5 | Boarskin Jerkin of Vitality (Grey) |  |
-| ⬜ | Boarskin Jerkin of Vitality (Red) | 5 | Boarskin Jerkin of Vitality (Red) |  |
-| ⬜ | Boarskin Moccasins | 5 | Boarskin Moccasins |  |
-| ⬜ | Boarskin Moccasins (Black) | 5 | Boarskin Moccasins (Black) |  |
-| ⬜ | Boarskin Pot Helm | 5 | Boarskin Pot Helm |  |
-| ⬜ | Boarskin Skirt | 5 | Boarskin Skirt |  |
-| ⬜ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) |  |
-| ⬜ | Boarskin Workboots | 5 | Boarskin Workboots |  |
-| ⬜ | Boarskin Workboots (Blue) | 5 | Boarskin Workboots (Blue) |  |
-| ⬜ | Boarskin Workboots (Brown) | 5 | Boarskin Workboots (Brown) |  |
-| ⬜ | Boarskin Workboots (White) | 5 | Boarskin Workboots (White) |  |
-| ⬜ | Boarskin Workboots of Intelligence | 5 | Boarskin Workboots of Intelligence |  |
-| ⬜ | Boarskin Workboots of Intelligence (Blue) | 5 | Boarskin Workboots of Intelligence (Blue) |  |
-| ⬜ | Boarskin Workboots of Intelligence (Brown) | 5 | Boarskin Workboots of Intelligence (Brown) |  |
-| ⬜ | Boarskin Workboots of Intelligence (White) | 5 | Boarskin Workboots of Intelligence (White) |  |
-| ⬜ | Boarskin Workboots of Piety | 5 | Boarskin Workboots of Piety |  |
-| ⬜ | Boarskin Workboots of Piety (Blue) | 5 | Boarskin Workboots of Piety (Blue) |  |
-| ⬜ | Boarskin Workboots of Piety (Brown) | 5 | Boarskin Workboots of Piety (Brown) |  |
-| ⬜ | Boarskin Workboots of Piety (White) | 5 | Boarskin Workboots of Piety (White) |  |
-| ⬜ | Boarskin Workboots of the Mind | 5 | Boarskin Workboots of the Mind |  |
-| ⬜ | Boarskin Workboots of the Mind (Blue) | 5 | Boarskin Workboots of the Mind (Blue) |  |
-| ⬜ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) |  |
-| ⬜ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) |  |
 | ⬜ | Coeurl Fur | 5 | Coeurl Fur |  |
 | ⬜ | Dated Boarskin Tool Belt | 5 | Dated Boarskin Tool Belt |  |
 | ⬜ | Dated Boarskin Tool Belt (Red) | 5 | Dated Boarskin Tool Belt (Red) |  |
@@ -924,9 +929,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Leather Doublet Back | 5 | Dodore Leather Doublet Back |  |
 | ⬜ | Dodore Leather Doublet Front | 5 | Dodore Leather Doublet Front |  |
-| ⬜ | Fingerless Raptorskin Gloves | 5 | Fingerless Raptorskin Gloves |  |
-| ⬜ | Fingerless Raptorskin Gloves (Blue) | 5 | Fingerless Raptorskin Gloves (Blue) |  |
-| ⬜ | Fingerless Raptorskin Gloves (Red) | 5 | Fingerless Raptorskin Gloves (Red) |  |
 | ⬜ | Fingerless Raptorskin Gloves (White) | 5 | Fingerless Raptorskin Gloves (White) |  |
 | ⬜ | Fingerless Raptorskin Gloves of Slaying | 5 | Fingerless Raptorskin Gloves of Slaying |  |
 | ⬜ | Fingerless Raptorskin Gloves of Slaying (Blue) | 5 | Fingerless Raptorskin Gloves of Slaying (Blue) |  |
@@ -943,8 +945,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Militia Longboots | 5 | Militia Longboots |  |
 | ⬜ | Peiste Cesti | 5 | Peiste Cesti |  |
 | ⬜ | Raptorskin Artisan's Belt | 5 | Raptorskin Artisan's Belt |  |
-| ⬜ | Raptorskin Choker | 5 | Raptorskin Choker |  |
-| ⬜ | Raptorskin Satchel Belt | 5 | Raptorskin Satchel Belt |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |

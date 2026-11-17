@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-246 of 531 working.
+286 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -157,10 +157,21 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Cotton Bandana (Green) | 3 | Dated Cotton Bandana (Green) | Client-crafted at level 15 |
 | ✅ | Dated Cotton Bandana (Red) | 3 | Dated Cotton Bandana (Red) | Client-crafted at level 15 |
 | ✅ | Dated Cotton Bandana (Yellow) | 3 | Dated Cotton Bandana (Yellow) | Client-crafted at level 15 |
+| ✅ | Dated Danburite Choker | 3 | Dated Danburite Choker | Client-crafted at level 30 |
+| ✅ | Dated Fluorite Choker | 3 | Dated Fluorite Choker | Client-crafted at level 30 |
 | ✅ | Dated Horn Staff | 3 | Dated Horn Staff | Client-crafted at level 24 |
 | ✅ | Dated Plumed Pine Crook | 3 | Dated Plumed Pine Crook | Client-crafted at level 21 |
 | ✅ | Dated Silver Choker | 3 | Dated Silver Choker | Client-crafted at level 28 |
+| ✅ | Dated Silver Circlet (Amethyst) | 3 | Dated Silver Circlet (Amethyst) | Client-crafted at level 30 |
+| ✅ | Dated Silver Circlet (Aquamarine) | 3 | Dated Silver Circlet (Aquamarine) | Client-crafted at level 30 |
+| ✅ | Dated Silver Circlet (Garnet) | 3 | Dated Silver Circlet (Garnet) | Client-crafted at level 30 |
+| ✅ | Dated Silver Circlet (Goshenite) | 3 | Dated Silver Circlet (Goshenite) | Client-crafted at level 30 |
+| ✅ | Dated Silver Circlet (Heliodor) | 3 | Dated Silver Circlet (Heliodor) | Client-crafted at level 30 |
+| ✅ | Dated Silver Circlet (Peridot) | 3 | Dated Silver Circlet (Peridot) | Client-crafted at level 30 |
 | ✅ | Dated Silver Scepter | 3 | Dated Silver Scepter | Client-crafted at level 20 |
+| ✅ | Dated Silver Wristlets | 3 | Dated Silver Wristlets | Client-crafted at level 29 |
+| ✅ | Dated Sphene Choker | 3 | Dated Sphene Choker | Client-crafted at level 30 |
+| ✅ | Dated Sunstone Choker | 3 | Dated Sunstone Choker | Client-crafted at level 30 |
 | ✅ | Dated Tortoiseshell Hora | 3 | Dated Tortoiseshell Hora | Client-crafted at level 25 |
 | ✅ | Dated Weathered Spectacles (Black) | 3 | Dated Weathered Spectacles (Black) | Client-crafted at level 15 |
 | ✅ | Dated Weathered Spectacles (Green) | 3 | Dated Weathered Spectacles (Green) | Client-crafted at level 15 |
@@ -198,6 +209,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Silver Gorget | 3 | Silver Gorget | Client-crafted at level 25 |
 | ✅ | Silver Ingot | 3 | Silver Ingot | Client-crafted at level 24 |
 | ✅ | Silver Ingot | 3 | Silver Ingot ×3 | Client-crafted at level 24 |
+| ✅ | Silver Leaf | 3 | Silver Leaf ×12 | Client-crafted at level 29 |
+| ✅ | Silver Leaf | 3 | Silver Leaf ×12 | Client-crafted at level 29 |
 | ✅ | Silver Magnifiers | 3 | Silver Magnifiers | Client-crafted at level 25 |
 | ✅ | Silver Needle | 3 | Silver Needle | Client-crafted at level 28 |
 | ✅ | Silver Ring | 3 | Silver Ring | Client-crafted at level 25 |
@@ -214,6 +227,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sunstone Bracelets | 3 | Sunstone Bracelets | Client-crafted at level 28 |
 | ✅ | Sunstone Choker | 3 | Sunstone Choker | Client-crafted at level 28 |
 | ✅ | Tortoiseshell Harpoon Butt | 3 | Tortoiseshell Harpoon Butt | Client-crafted at level 19 |
+| ✅ | White Coral Breastpin | 3 | White Coral Breastpin | Client-crafted at level 29 |
 | ✅ | Wind Brand | 3 | Wind Brand | Client-crafted at level 20 |
 | ✅ | Wolf Fang Fish Hook | 3 | Wolf Fang Fish Hook ×4 | Client-crafted at level 24 |
 | ✅ | Aldgoat Horn Bow Grip | 4 | Aldgoat Horn Bow Grip | Client-crafted at level 24 |
@@ -234,9 +248,23 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Canvas Bandana (Blue) | 4 | Dated Canvas Bandana (Blue) | Client-crafted at level 20 |
 | ✅ | Dated Canvas Bandana (Brown) | 4 | Dated Canvas Bandana (Brown) | Client-crafted at level 21 |
 | ✅ | Dated Canvas Bandana (Pink) | 4 | Dated Canvas Bandana (Pink) | Client-crafted at level 21 |
+| ✅ | Dated Danburite Earrings | 4 | Dated Danburite Earrings | Client-crafted at level 30 |
+| ✅ | Dated Danburite Ring | 4 | Dated Danburite Ring | Client-crafted at level 30 |
+| ✅ | Dated Decorated Silver Scepter | 4 | Dated Decorated Silver Scepter | Client-crafted at level 29 |
+| ✅ | Dated Fluorite Earrings | 4 | Dated Fluorite Earrings | Client-crafted at level 30 |
+| ✅ | Dated Fluorite Ring | 4 | Dated Fluorite Ring | Client-crafted at level 30 |
 | ✅ | Dated Iron Magnifiers (Red) | 4 | Dated Iron Magnifiers (Red) | Client-crafted at level 25 |
+| ✅ | Dated Lapis Lazuli Earrings | 4 | Dated Lapis Lazuli Earrings | Client-crafted at level 30 |
+| ✅ | Dated Lapis Lazuli Ring | 4 | Dated Lapis Lazuli Ring | Client-crafted at level 30 |
+| ✅ | Dated Malachite Earrings | 4 | Dated Malachite Earrings | Client-crafted at level 30 |
+| ✅ | Dated Malachite Ring | 4 | Dated Malachite Ring | Client-crafted at level 30 |
 | ✅ | Dated Silver Earrings | 4 | Dated Silver Earrings | Client-crafted at level 28 |
 | ✅ | Dated Silver Ring | 4 | Dated Silver Ring | Client-crafted at level 28 |
+| ✅ | Dated Sphene Earrings | 4 | Dated Sphene Earrings | Client-crafted at level 30 |
+| ✅ | Dated Sphene Ring | 4 | Dated Sphene Ring | Client-crafted at level 30 |
+| ✅ | Dated Sunstone Earrings | 4 | Dated Sunstone Earrings | Client-crafted at level 29 |
+| ✅ | Dated Sunstone Ring | 4 | Dated Sunstone Ring | Client-crafted at level 30 |
+| ✅ | Earth Brand | 4 | Earth Brand | Client-crafted at level 29 |
 | ✅ | Eye of Earth | 4 | Eye of Earth | Client-crafted at level 19 |
 | ✅ | Eye of Fire | 4 | Eye of Fire | Client-crafted at level 19 |
 | ✅ | Eye of Ice | 4 | Eye of Ice | Client-crafted at level 19 |
@@ -245,32 +273,33 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Eye of Wind | 4 | Eye of Wind | Client-crafted at level 19 |
 | ✅ | Fluorite Earrings | 4 | Fluorite Earrings | Client-crafted at level 29 |
 | ✅ | Fluorite Ring | 4 | Fluorite Ring | Client-crafted at level 29 |
+| ✅ | Horn Armillae | 4 | Horn Armillae | Client-crafted at level 29 |
 | ✅ | Jadeite | 4 | Jadeite | Client-crafted at level 19 |
+| ✅ | Lapis Lazuli Earrings | 4 | Lapis Lazuli Earrings | Client-crafted at level 29 |
+| ✅ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring | Client-crafted at level 29 |
+| ✅ | Malachite Earrings | 4 | Malachite Earrings | Client-crafted at level 29 |
+| ✅ | Malachite Ring | 4 | Malachite Ring | Client-crafted at level 29 |
 | ✅ | Siltstone Whetstone | 4 | Siltstone Whetstone ×3 | Client-crafted at level 25 |
 | ✅ | Silver Choker | 4 | Silver Choker | Client-crafted at level 29 |
 | ✅ | Silver Goblet | 4 | Silver Goblet | Client-crafted at level 25 |
 | ✅ | Sphene Earrings | 4 | Sphene Earrings | Client-crafted at level 29 |
 | ✅ | Sphene Ring | 4 | Sphene Ring | Client-crafted at level 29 |
+| ✅ | Steel Goggles | 4 | Steel Goggles | Client-crafted at level 29 |
+| ✅ | Steel Goggles (Black) | 4 | Steel Goggles (Black) | Client-crafted at level 29 |
+| ✅ | Steel Goggles (Yellow) | 4 | Steel Goggles (Yellow) | Client-crafted at level 29 |
 | ✅ | Sunstone Earrings | 4 | Sunstone Earrings | Client-crafted at level 28 |
 | ✅ | Sunstone Ring | 4 | Sunstone Ring | Client-crafted at level 29 |
 | ✅ | Tortoiseshell | 4 | Tortoiseshell | Client-crafted at level 28 |
+| ✅ | Tortoiseshell Harpoon Head | 4 | Tortoiseshell Harpoon Head | Client-crafted at level 29 |
+| ✅ | Yarzonshell Harpoon Butt | 4 | Yarzonshell Harpoon Butt | Client-crafted at level 29 |
+| ✅ | Dated Silver Spectacles | 5 | Dated Silver Spectacles | Client-crafted at level 30 |
+| ✅ | Dated Silver Spectacles (Yellow) | 5 | Dated Silver Spectacles (Yellow) | Client-crafted at level 30 |
 | ⬜ | Amethyst | 3 | Amethyst |  |
 | ⬜ | Aquamarine | 3 | Aquamarine |  |
-| ⬜ | Dated Danburite Choker | 3 | Dated Danburite Choker |  |
 | ⬜ | Dated Darksilver Wristlets | 3 | Dated Darksilver Wristlets |  |
-| ⬜ | Dated Fluorite Choker | 3 | Dated Fluorite Choker |  |
 | ⬜ | Dated Ice Brand | 3 | Dated Ice Brand |  |
 | ⬜ | Dated Lapis Lazuli Choker | 3 | Dated Lapis Lazuli Choker |  |
 | ⬜ | Dated Malachite Choker | 3 | Dated Malachite Choker |  |
-| ⬜ | Dated Silver Circlet (Amethyst) | 3 | Dated Silver Circlet (Amethyst) |  |
-| ⬜ | Dated Silver Circlet (Aquamarine) | 3 | Dated Silver Circlet (Aquamarine) |  |
-| ⬜ | Dated Silver Circlet (Garnet) | 3 | Dated Silver Circlet (Garnet) |  |
-| ⬜ | Dated Silver Circlet (Goshenite) | 3 | Dated Silver Circlet (Goshenite) |  |
-| ⬜ | Dated Silver Circlet (Heliodor) | 3 | Dated Silver Circlet (Heliodor) |  |
-| ⬜ | Dated Silver Circlet (Peridot) | 3 | Dated Silver Circlet (Peridot) |  |
-| ⬜ | Dated Silver Wristlets | 3 | Dated Silver Wristlets |  |
-| ⬜ | Dated Sphene Choker | 3 | Dated Sphene Choker |  |
-| ⬜ | Dated Sunstone Choker | 3 | Dated Sunstone Choker |  |
 | ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
 | ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
 | ⬜ | Garnet | 3 | Garnet |  |
@@ -279,10 +308,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Mythril Nugget | 3 | Mythril Nugget ×8 |  |
 | ⬜ | Pearl | 3 | Pearl |  |
 | ⬜ | Peridot | 3 | Peridot |  |
-| ⬜ | Silver Leaf | 3 | Silver Leaf ×12 |  |
-| ⬜ | Silver Leaf | 3 | Silver Leaf ×12 |  |
 | ⬜ | Silver Throwing Dagger | 3 | Silver Throwing Dagger ×12 |  |
-| ⬜ | White Coral Breastpin | 3 | White Coral Breastpin |  |
 | ⬜ | Amber | 4 | Amber |  |
 | ⬜ | Basilisk Whetstone | 4 | Basilisk Whetstone ×3 |  |
 | ⬜ | Blue Coral Breastpin | 4 | Blue Coral Breastpin |  |
@@ -293,8 +319,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Black Pearl Earrings | 4 | Dated Black Pearl Earrings |  |
 | ⬜ | Dated Black Pearl Ring | 4 | Dated Black Pearl Ring |  |
 | ⬜ | Dated Danburite Bracelets | 4 | Dated Danburite Bracelets |  |
-| ⬜ | Dated Danburite Earrings | 4 | Dated Danburite Earrings |  |
-| ⬜ | Dated Danburite Ring | 4 | Dated Danburite Ring |  |
 | ⬜ | Dated Darksilver Circlet (Amethyst) | 4 | Dated Darksilver Circlet (Amethyst) |  |
 | ⬜ | Dated Darksilver Circlet (Aquamarine) | 4 | Dated Darksilver Circlet (Aquamarine) |  |
 | ⬜ | Dated Darksilver Circlet (Garnet) | 4 | Dated Darksilver Circlet (Garnet) |  |
@@ -304,48 +328,31 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Darksilver Head Knife | 4 | Dated Darksilver Head Knife |  |
 | ⬜ | Dated Darksilver Ring | 4 | Dated Darksilver Ring |  |
 | ⬜ | Dated Decorated Horn Staff | 4 | Dated Decorated Horn Staff |  |
-| ⬜ | Dated Decorated Silver Scepter | 4 | Dated Decorated Silver Scepter |  |
 | ⬜ | Dated Electrum Choker | 4 | Dated Electrum Choker |  |
 | ⬜ | Dated Electrum Wristlets | 4 | Dated Electrum Wristlets |  |
 | ⬜ | Dated Engraved Bhuj | 4 | Dated Engraved Bhuj |  |
 | ⬜ | Dated Fire Brand | 4 | Dated Fire Brand |  |
 | ⬜ | Dated Fluorite Bracelets | 4 | Dated Fluorite Bracelets |  |
-| ⬜ | Dated Fluorite Earrings | 4 | Dated Fluorite Earrings |  |
-| ⬜ | Dated Fluorite Ring | 4 | Dated Fluorite Ring |  |
 | ⬜ | Dated Garnet Choker | 4 | Dated Garnet Choker |  |
 | ⬜ | Dated Goshenite Choker | 4 | Dated Goshenite Choker |  |
 | ⬜ | Dated Heliodor Choker | 4 | Dated Heliodor Choker |  |
 | ⬜ | Dated Inferno Axe | 4 | Dated Inferno Axe |  |
 | ⬜ | Dated Lapis Lazuli Bracelets | 4 | Dated Lapis Lazuli Bracelets |  |
-| ⬜ | Dated Lapis Lazuli Earrings | 4 | Dated Lapis Lazuli Earrings |  |
-| ⬜ | Dated Lapis Lazuli Ring | 4 | Dated Lapis Lazuli Ring |  |
 | ⬜ | Dated Malachite Bracelets | 4 | Dated Malachite Bracelets |  |
-| ⬜ | Dated Malachite Earrings | 4 | Dated Malachite Earrings |  |
-| ⬜ | Dated Malachite Ring | 4 | Dated Malachite Ring |  |
 | ⬜ | Dated Pearl Bracelets | 4 | Dated Pearl Bracelets |  |
 | ⬜ | Dated Pearl Earrings | 4 | Dated Pearl Earrings |  |
 | ⬜ | Dated Pearl Ring | 4 | Dated Pearl Ring |  |
 | ⬜ | Dated Peridot Choker | 4 | Dated Peridot Choker |  |
 | ⬜ | Dated Silver Needle | 4 | Dated Silver Needle |  |
 | ⬜ | Dated Sphene Bracelets | 4 | Dated Sphene Bracelets |  |
-| ⬜ | Dated Sphene Earrings | 4 | Dated Sphene Earrings |  |
-| ⬜ | Dated Sphene Ring | 4 | Dated Sphene Ring |  |
 | ⬜ | Dated Sunstone Bracelets | 4 | Dated Sunstone Bracelets |  |
-| ⬜ | Dated Sunstone Earrings | 4 | Dated Sunstone Earrings |  |
-| ⬜ | Dated Sunstone Ring | 4 | Dated Sunstone Ring |  |
 | ⬜ | Dated Thousand Needle | 4 | Dated Thousand Needle |  |
 | ⬜ | Decorated Buckler | 4 | Decorated Buckler |  |
 | ⬜ | Decorated Iron Scutum | 4 | Decorated Iron Scutum |  |
 | ⬜ | Decorated Silver Scepter | 4 | Decorated Silver Scepter |  |
-| ⬜ | Earth Brand | 4 | Earth Brand |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot ×3 |  |
 | ⬜ | Fire Brand | 4 | Fire Brand |  |
-| ⬜ | Horn Armillae | 4 | Horn Armillae |  |
-| ⬜ | Lapis Lazuli Earrings | 4 | Lapis Lazuli Earrings |  |
-| ⬜ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring |  |
-| ⬜ | Malachite Earrings | 4 | Malachite Earrings |  |
-| ⬜ | Malachite Ring | 4 | Malachite Ring |  |
 | ⬜ | Mythril Earrings | 4 | Mythril Earrings |  |
 | ⬜ | Mythril Gorget | 4 | Mythril Gorget |  |
 | ⬜ | Mythril Ingot | 4 | Mythril Ingot |  |
@@ -364,16 +371,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Rubellite | 4 | Rubellite |  |
 | ⬜ | Siltstone Wheel | 4 | Siltstone Wheel |  |
 | ⬜ | Spinel | 4 | Spinel |  |
-| ⬜ | Steel Goggles | 4 | Steel Goggles |  |
-| ⬜ | Steel Goggles (Black) | 4 | Steel Goggles (Black) |  |
-| ⬜ | Steel Goggles (Yellow) | 4 | Steel Goggles (Yellow) |  |
-| ⬜ | Tortoiseshell Harpoon Head | 4 | Tortoiseshell Harpoon Head |  |
 | ⬜ | Tourmaline | 4 | Tourmaline |  |
 | ⬜ | Turquoise | 4 | Turquoise |  |
 | ⬜ | White Coral Arrowheads | 4 | White Coral Arrowheads ×12 |  |
 | ⬜ | Wolf Earrings | 4 | Wolf Earrings |  |
 | ⬜ | Wolf Necklace | 4 | Wolf Necklace |  |
-| ⬜ | Yarzonshell Harpoon Butt | 4 | Yarzonshell Harpoon Butt |  |
 | ⬜ | Zircon | 4 | Zircon |  |
 | ⬜ | Amethyst Bracelets | 5 | Amethyst Bracelets |  |
 | ⬜ | Amethyst Choker | 5 | Amethyst Choker |  |
@@ -432,8 +434,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Plumed Yew Crook | 5 | Dated Plumed Yew Crook |  |
 | ⬜ | Dated Serpent Shield | 5 | Dated Serpent Shield |  |
 | ⬜ | Dated Silver Magnifiers (Green) | 5 | Dated Silver Magnifiers (Green) |  |
-| ⬜ | Dated Silver Spectacles | 5 | Dated Silver Spectacles |  |
-| ⬜ | Dated Silver Spectacles (Yellow) | 5 | Dated Silver Spectacles (Yellow) |  |
 | ⬜ | Dated Thunderstorm Axe | 5 | Dated Thunderstorm Axe |  |
 | ⬜ | Dated Water Brand | 5 | Dated Water Brand |  |
 | ⬜ | Electrum Gorget | 5 | Electrum Gorget |  |

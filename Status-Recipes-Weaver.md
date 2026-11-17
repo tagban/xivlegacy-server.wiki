@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1833 of 2118 working.
+1883 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1531,6 +1531,31 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Coif of Toiling (Grey) | 5 | Felt Coif of Toiling (Grey) | Client-crafted at level 46 |
 | ✅ | Felt Coif of Toiling (Purple) | 5 | Felt Coif of Toiling (Purple) | Client-crafted at level 46 |
 | ✅ | Felt Coif of Toiling (Red) | 5 | Felt Coif of Toiling (Red) | Client-crafted at level 46 |
+| ✅ | Felt Hat | 5 | Felt Hat | Client-crafted at level 46 |
+| ✅ | Felt Hat (Blue) | 5 | Felt Hat (Blue) | Client-crafted at level 46 |
+| ✅ | Felt Hat (Brown) | 5 | Felt Hat (Brown) | Client-crafted at level 46 |
+| ✅ | Felt Hat (Green) | 5 | Felt Hat (Green) | Client-crafted at level 46 |
+| ✅ | Felt Hat (Red) | 5 | Felt Hat (Red) | Client-crafted at level 47 |
+| ✅ | Felt Hat of Intelligence | 5 | Felt Hat of Intelligence | Client-crafted at level 46 |
+| ✅ | Felt Hat of Intelligence (Blue) | 5 | Felt Hat of Intelligence (Blue) | Client-crafted at level 47 |
+| ✅ | Felt Hat of Intelligence (Brown) | 5 | Felt Hat of Intelligence (Brown) | Client-crafted at level 47 |
+| ✅ | Felt Hat of Intelligence (Green) | 5 | Felt Hat of Intelligence (Green) | Client-crafted at level 47 |
+| ✅ | Felt Hat of Intelligence (Red) | 5 | Felt Hat of Intelligence (Red) | Client-crafted at level 47 |
+| ✅ | Felt Hat of the Mind | 5 | Felt Hat of the Mind | Client-crafted at level 47 |
+| ✅ | Felt Hat of the Mind (Blue) | 5 | Felt Hat of the Mind (Blue) | Client-crafted at level 47 |
+| ✅ | Felt Hat of the Mind (Brown) | 5 | Felt Hat of the Mind (Brown) | Client-crafted at level 47 |
+| ✅ | Felt Hat of the Mind (Green) | 5 | Felt Hat of the Mind (Green) | Client-crafted at level 47 |
+| ✅ | Felt Hat of the Mind (Red) | 5 | Felt Hat of the Mind (Red) | Client-crafted at level 47 |
+| ✅ | Felt Robe | 5 | Felt Robe | Client-crafted at level 47 |
+| ✅ | Felt Robe (Blue) | 5 | Felt Robe (Blue) | Client-crafted at level 47 |
+| ✅ | Felt Robe (Brown) | 5 | Felt Robe (Brown) | Client-crafted at level 47 |
+| ✅ | Felt Robe (Green) | 5 | Felt Robe (Green) | Client-crafted at level 47 |
+| ✅ | Felt Robe (Red) | 5 | Felt Robe (Red) | Client-crafted at level 47 |
+| ✅ | Felt Robe of the Mind | 5 | Felt Robe of the Mind | Client-crafted at level 47 |
+| ✅ | Felt Robe of the Mind (Blue) | 5 | Felt Robe of the Mind (Blue) | Client-crafted at level 47 |
+| ✅ | Felt Robe of the Mind (Brown) | 5 | Felt Robe of the Mind (Brown) | Client-crafted at level 47 |
+| ✅ | Felt Robe of the Mind (Green) | 5 | Felt Robe of the Mind (Green) | Client-crafted at level 47 |
+| ✅ | Felt Robe of the Mind (Red) | 5 | Felt Robe of the Mind (Red) | Client-crafted at level 47 |
 | ✅ | Floral Pink Linen | 5 | Floral Pink Linen ×3 | Client-crafted at level 40 |
 | ✅ | Karakul Yarn | 5 | Karakul Yarn ×12 | Client-crafted at level 45 |
 | ✅ | Linen Bottom | 5 | Linen Bottom | Client-crafted at level 39 |
@@ -1717,6 +1742,26 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Coif of Toiling | 5 | Woolen Coif of Toiling | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Deerstalker | 5 | Woolen Deerstalker | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker (Black) | 5 | Woolen Deerstalker (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker (Grey) | 5 | Woolen Deerstalker (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker (Purple) | 5 | Woolen Deerstalker (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker (Red) | 5 | Woolen Deerstalker (Red) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Dexterity | 5 | Woolen Deerstalker of Dexterity | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Dexterity (Black) | 5 | Woolen Deerstalker of Dexterity (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Dexterity (Grey) | 5 | Woolen Deerstalker of Dexterity (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Dexterity (Purple) | 5 | Woolen Deerstalker of Dexterity (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Dexterity (Red) | 5 | Woolen Deerstalker of Dexterity (Red) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Intelligence | 5 | Woolen Deerstalker of Intelligence | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Intelligence (Black) | 5 | Woolen Deerstalker of Intelligence (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Intelligence (Grey) | 5 | Woolen Deerstalker of Intelligence (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Intelligence (Purple) | 5 | Woolen Deerstalker of Intelligence (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Intelligence (Red) | 5 | Woolen Deerstalker of Intelligence (Red) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Piety | 5 | Woolen Deerstalker of Piety | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Piety (Black) | 5 | Woolen Deerstalker of Piety (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Piety (Grey) | 5 | Woolen Deerstalker of Piety (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Piety (Purple) | 5 | Woolen Deerstalker of Piety (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Deerstalker of Piety (Red) | 5 | Woolen Deerstalker of Piety (Red) | Client-crafted at level 46 |
 | ✅ | Woolen Gaskins | 5 | Woolen Gaskins | Client-crafted at level 45 |
 | ✅ | Woolen Gaskins (Purple) | 5 | Woolen Gaskins (Purple) | Client-crafted at level 45 |
 | ✅ | Woolen Gown | 5 | Woolen Gown | Client-crafted at level 43 |
@@ -1802,8 +1847,13 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Smock | 5 | Woolen Smock | Client-crafted at level 46 |
 | ✅ | Woolen Smock (Black) | 5 | Woolen Smock (Black) | Client-crafted at level 46 |
 | ✅ | Woolen Smock (Grey) | 5 | Woolen Smock (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Smock (Purple) | 5 | Woolen Smock (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Smock (Red) | 5 | Woolen Smock (Red) | Client-crafted at level 46 |
 | ✅ | Woolen Smock of Piety | 5 | Woolen Smock of Piety | Client-crafted at level 46 |
 | ✅ | Woolen Smock of Piety (Black) | 5 | Woolen Smock of Piety (Black) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of Piety (Grey) | 5 | Woolen Smock of Piety (Grey) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of Piety (Purple) | 5 | Woolen Smock of Piety (Purple) | Client-crafted at level 46 |
+| ✅ | Woolen Smock of Piety (Red) | 5 | Woolen Smock of Piety (Red) | Client-crafted at level 46 |
 | ✅ | Woolen Smock of the Mind | 5 | Woolen Smock of the Mind | Client-crafted at level 46 |
 | ✅ | Woolen Smock of the Mind (Black) | 5 | Woolen Smock of the Mind (Black) | Client-crafted at level 46 |
 | ✅ | Woolen Smock of the Mind (Grey) | 5 | Woolen Smock of the Mind (Grey) | Client-crafted at level 46 |
@@ -1868,36 +1918,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
 | ⬜ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash |  |
-| ⬜ | Felt Hat | 5 | Felt Hat |  |
-| ⬜ | Felt Hat (Blue) | 5 | Felt Hat (Blue) |  |
-| ⬜ | Felt Hat (Brown) | 5 | Felt Hat (Brown) |  |
-| ⬜ | Felt Hat (Green) | 5 | Felt Hat (Green) |  |
-| ⬜ | Felt Hat (Red) | 5 | Felt Hat (Red) |  |
-| ⬜ | Felt Hat of Intelligence | 5 | Felt Hat of Intelligence |  |
-| ⬜ | Felt Hat of Intelligence (Blue) | 5 | Felt Hat of Intelligence (Blue) |  |
-| ⬜ | Felt Hat of Intelligence (Brown) | 5 | Felt Hat of Intelligence (Brown) |  |
-| ⬜ | Felt Hat of Intelligence (Green) | 5 | Felt Hat of Intelligence (Green) |  |
-| ⬜ | Felt Hat of Intelligence (Red) | 5 | Felt Hat of Intelligence (Red) |  |
-| ⬜ | Felt Hat of the Mind | 5 | Felt Hat of the Mind |  |
-| ⬜ | Felt Hat of the Mind (Blue) | 5 | Felt Hat of the Mind (Blue) |  |
-| ⬜ | Felt Hat of the Mind (Brown) | 5 | Felt Hat of the Mind (Brown) |  |
-| ⬜ | Felt Hat of the Mind (Green) | 5 | Felt Hat of the Mind (Green) |  |
-| ⬜ | Felt Hat of the Mind (Red) | 5 | Felt Hat of the Mind (Red) |  |
-| ⬜ | Felt Robe | 5 | Felt Robe |  |
-| ⬜ | Felt Robe (Blue) | 5 | Felt Robe (Blue) |  |
-| ⬜ | Felt Robe (Brown) | 5 | Felt Robe (Brown) |  |
-| ⬜ | Felt Robe (Green) | 5 | Felt Robe (Green) |  |
-| ⬜ | Felt Robe (Red) | 5 | Felt Robe (Red) |  |
 | ⬜ | Felt Robe of Casting | 5 | Felt Robe of Casting |  |
 | ⬜ | Felt Robe of Casting (Blue) | 5 | Felt Robe of Casting (Blue) |  |
 | ⬜ | Felt Robe of Casting (Brown) | 5 | Felt Robe of Casting (Brown) |  |
 | ⬜ | Felt Robe of Casting (Green) | 5 | Felt Robe of Casting (Green) |  |
 | ⬜ | Felt Robe of Casting (Red) | 5 | Felt Robe of Casting (Red) |  |
-| ⬜ | Felt Robe of the Mind | 5 | Felt Robe of the Mind |  |
-| ⬜ | Felt Robe of the Mind (Blue) | 5 | Felt Robe of the Mind (Blue) |  |
-| ⬜ | Felt Robe of the Mind (Brown) | 5 | Felt Robe of the Mind (Brown) |  |
-| ⬜ | Felt Robe of the Mind (Green) | 5 | Felt Robe of the Mind (Green) |  |
-| ⬜ | Felt Robe of the Mind (Red) | 5 | Felt Robe of the Mind (Red) |  |
 | ⬜ | Linen Coatee Body | 5 | Linen Coatee Body |  |
 | ⬜ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) |  |
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
@@ -1913,31 +1938,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vintage Coif | 5 | Vintage Coif |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
-| ⬜ | Woolen Deerstalker | 5 | Woolen Deerstalker |  |
-| ⬜ | Woolen Deerstalker (Black) | 5 | Woolen Deerstalker (Black) |  |
-| ⬜ | Woolen Deerstalker (Grey) | 5 | Woolen Deerstalker (Grey) |  |
-| ⬜ | Woolen Deerstalker (Purple) | 5 | Woolen Deerstalker (Purple) |  |
-| ⬜ | Woolen Deerstalker (Red) | 5 | Woolen Deerstalker (Red) |  |
-| ⬜ | Woolen Deerstalker of Dexterity | 5 | Woolen Deerstalker of Dexterity |  |
-| ⬜ | Woolen Deerstalker of Dexterity (Black) | 5 | Woolen Deerstalker of Dexterity (Black) |  |
-| ⬜ | Woolen Deerstalker of Dexterity (Grey) | 5 | Woolen Deerstalker of Dexterity (Grey) |  |
-| ⬜ | Woolen Deerstalker of Dexterity (Purple) | 5 | Woolen Deerstalker of Dexterity (Purple) |  |
-| ⬜ | Woolen Deerstalker of Dexterity (Red) | 5 | Woolen Deerstalker of Dexterity (Red) |  |
-| ⬜ | Woolen Deerstalker of Intelligence | 5 | Woolen Deerstalker of Intelligence |  |
-| ⬜ | Woolen Deerstalker of Intelligence (Black) | 5 | Woolen Deerstalker of Intelligence (Black) |  |
-| ⬜ | Woolen Deerstalker of Intelligence (Grey) | 5 | Woolen Deerstalker of Intelligence (Grey) |  |
-| ⬜ | Woolen Deerstalker of Intelligence (Purple) | 5 | Woolen Deerstalker of Intelligence (Purple) |  |
-| ⬜ | Woolen Deerstalker of Intelligence (Red) | 5 | Woolen Deerstalker of Intelligence (Red) |  |
-| ⬜ | Woolen Deerstalker of Piety | 5 | Woolen Deerstalker of Piety |  |
-| ⬜ | Woolen Deerstalker of Piety (Black) | 5 | Woolen Deerstalker of Piety (Black) |  |
-| ⬜ | Woolen Deerstalker of Piety (Grey) | 5 | Woolen Deerstalker of Piety (Grey) |  |
-| ⬜ | Woolen Deerstalker of Piety (Purple) | 5 | Woolen Deerstalker of Piety (Purple) |  |
-| ⬜ | Woolen Deerstalker of Piety (Red) | 5 | Woolen Deerstalker of Piety (Red) |  |
-| ⬜ | Woolen Smock (Purple) | 5 | Woolen Smock (Purple) |  |
-| ⬜ | Woolen Smock (Red) | 5 | Woolen Smock (Red) |  |
-| ⬜ | Woolen Smock of Piety (Grey) | 5 | Woolen Smock of Piety (Grey) |  |
-| ⬜ | Woolen Smock of Piety (Purple) | 5 | Woolen Smock of Piety (Purple) |  |
-| ⬜ | Woolen Smock of Piety (Red) | 5 | Woolen Smock of Piety (Red) |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
 | ⬜ | Felt Beret | 6 | Felt Beret |  |
