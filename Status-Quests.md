@@ -25,7 +25,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Miners](#miners) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Botanists](#botanists) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Fishermen](#fishermen) | 3 | 0 | 0 | 0 | 3 | 100% |
-| [Sum](#sum) | 0 | 4 | 0 | 0 | 4 | 0% |
+| [Sum](#sum) | 4 | 0 | 0 | 0 | 4 | 100% |
 | [Side quests](#side-quests) | 67 | 0 | 0 | 9 | 76 | 88% |
 | [Wld](#wld) | 12 | 0 | 0 | 0 | 12 | 100% |
 | [Spl](#spl) | 3 | 0 | 0 | 9 | 12 | 25% |
@@ -40,7 +40,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Gcl](#gcl) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcg](#gcg) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcu](#gcu) | 14 | 0 | 0 | 0 | 14 | 100% |
-| **All** | 263 | 4 | 0 | 18 | 285 | 92% |
+| **All** | 267 | 0 | 0 | 18 | 285 | 94% |
 
 ## Main story
 
@@ -201,10 +201,10 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 
 |  | Name | Code | Level | PRs | Notes |
 |---|---|---|---|---|---|
-| 🔧 | A Feast of Fools | Sum6m0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
-| 🔧 | Ifrit Bleeds, We Can Kill It | Sum6a0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
-| 🔧 | Taming the Tempest | Sum6g0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. |
-| 🔧 | The Raven, Nevermore | Sum6w0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Rivenroad (Hard) vs. Nael, played end to end in the client ([#296](https://github.com/tagban/xivlegacy-server/pull/296)); waiting on the merge. Offered only after Etc304, which is held. |
+| ✅ | A Feast of Fools | Sum6m0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client; merged in [#296](https://github.com/tagban/xivlegacy-server/pull/296). |
+| ✅ | Ifrit Bleeds, We Can Kill It | Sum6a0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client; merged in [#296](https://github.com/tagban/xivlegacy-server/pull/296). |
+| ✅ | Taming the Tempest | Sum6g0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Hard primal battle, played end to end in the client; merged in [#296](https://github.com/tagban/xivlegacy-server/pull/296). |
+| ✅ | The Raven, Nevermore | Sum6w0 | 45 | [#296](https://github.com/tagban/xivlegacy-server/pull/296) | Rivenroad (Hard) vs. Nael, played end to end in the client; merged in [#296](https://github.com/tagban/xivlegacy-server/pull/296). Offered only after Etc304, which is held. |
 
 ## Side quests
 
