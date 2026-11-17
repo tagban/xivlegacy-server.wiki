@@ -18,3 +18,5 @@ What works in XIVLegacy today, as of **2026-11-16**. "Working" means it was play
 | [Zones](Status-Zones) | 81 | 5 | 25 | 0 | 111 | 73% |
 
 Untested does not mean broken: those rows share code with tested ones but have not been played one by one yet. Known problems and design questions are kept in STUCK.md in the server repository.
+
+**The client program itself** (platforms, frame rate, stability fixes, known issues): [Status: Client](Status-Client).
