@@ -26,7 +26,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Botanists](#botanists) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Fishermen](#fishermen) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Sum](#sum) | 4 | 0 | 0 | 0 | 4 | 100% |
-| [Side quests](#side-quests) | 67 | 0 | 0 | 9 | 76 | 88% |
+| [Side quests](#side-quests) | 67 | 0 | 0 | 5 | 72 | 93% |
 | [Wld](#wld) | 12 | 0 | 0 | 0 | 12 | 100% |
 | [Spl](#spl) | 3 | 0 | 0 | 9 | 12 | 25% |
 | [Warrior](#warrior) | 6 | 0 | 0 | 0 | 6 | 100% |
@@ -40,7 +40,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Gcl](#gcl) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcg](#gcg) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcu](#gcu) | 14 | 0 | 0 | 0 | 14 | 100% |
-| **All** | 267 | 0 | 0 | 18 | 285 | 94% |
+| **All** | 267 | 0 | 0 | 14 | 281 | 95% |
 
 ## Main story
 
@@ -277,10 +277,6 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | Revenge on the Reavers | Etc1l3 | 45 | [#203](https://github.com/tagban/xivlegacy-server/pull/203), [#205](https://github.com/tagban/xivlegacy-server/pull/205), [#212](https://github.com/tagban/xivlegacy-server/pull/212) | Mistbeard Cove and Cassiopeia Hollow filled ([#212](https://github.com/tagban/xivlegacy-server/pull/212)). Hunt tested in the client: Serpent Reavers (0 to 3), Stormcry crew (0 to 3). Turn-ins replayed to the reward in the client on 2026-11-14. |
 | ✅ | What Glitters Always Isn't Gold | Etc201 | 45 | [#266](https://github.com/tagban/xivlegacy-server/pull/266) | Played start to finish in the client with rewards ([#266](https://github.com/tagban/xivlegacy-server/pull/266)). |
 | ✅ | Carving a Name | Etc2l5 | 47 | [#176](https://github.com/tagban/xivlegacy-server/pull/176) | Level 45-47 side quests. Fights and hand-ins passed in the client before [#176](https://github.com/tagban/xivlegacy-server/pull/176) merged. Some spots are estimates (strongbox, entry and resting-place spots; quest markers unprobed). |
-| ⬜ | Aurum Vale | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
-| ⬜ | Cutter's Cry | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
-| ⬜ | Dzemael Darkhold | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
-| ⬜ | the Thousand Maws of Toto’Rak | Etc202 | 1 |  | Not a quest: four client stubs (110821-110824) with no events, text or journal. |
 | ⬜ | Forging the Spirit | Etc102 | 18 |  | No script. |
 | ⬜ | Joining the Spirit | Etc103 | 18 |  | No script. |
 | ⬜ | Waking the Spirit | Etc104 | 18 |  | No script. |
