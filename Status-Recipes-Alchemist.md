@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-165 of 329 working.
+198 of 329 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -126,214 +126,214 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Wind Shard | 2 | Wind Shard ×16 | Client-crafted at level 10 |
 | ✅ | Wind Shard | 2 | Wind Shard ×24 | Client-crafted at level 10 |
 | ✅ | Wind Shard | 2 | Wind Shard ×32 | Client-crafted at level 10 |
-| ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-tested (Alchemist 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
+| ✅ | Black Urushi | 3 | Black Urushi ×12 | Client-crafted at level 25 |
+| ✅ | Blue Enamel | 3 | Blue Enamel ×12 | Client-crafted at level 25 |
+| ✅ | Crab Oil | 3 | Crab Oil | Client-crafted at level 25 |
+| ✅ | Crab Oil | 3 | Crab Oil | Client-crafted at level 25 |
+| ✅ | Crab Oil | 3 | Crab Oil | Client-crafted at level 25 |
+| ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-crafted at level 25 |
+| ✅ | Crab Oil | 3 | Crab Oil ×3 | Client-crafted at level 25 |
 | ✅ | Dated Fish Saw | 3 | Dated Fish Saw | Client-crafted at level 17 |
 | ✅ | Dated Oiled Bronze Hatchet | 3 | Dated Oiled Bronze Hatchet | Client-crafted at level 17 |
+| ✅ | Dated Paralyzing Dagger | 3 | Dated Paralyzing Dagger | Client-crafted at level 22 |
+| ✅ | Dated Sleeping Dagger | 3 | Dated Sleeping Dagger | Client-crafted at level 22 |
+| ✅ | Desert-yellow Buffalo Leather Dye | 3 | Desert-yellow Buffalo Leather Dye ×12 | Client-crafted at level 25 |
 | ✅ | Earth Crystal | 3 | Earth Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Earth Crystal | 3 | Earth Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Earth Potion | 3 | Earth Potion ×3 | Client-crafted at level 14 |
 | ✅ | Fire Crystal | 3 | Fire Crystal ×2 | Client-crafted at level 20 |
 | ✅ | Fire Potion | 3 | Fire Potion ×3 | Client-crafted at level 14 |
 | ✅ | Flame Receptacle | 3 | Flame Receptacle | Client-crafted at level 21 |
+| ✅ | Hi-potion | 3 | Hi-potion ×4 | Client-crafted at level 22 |
+| ✅ | Hi-potion of Mind | 3 | Hi-potion of Mind ×3 | Client-crafted at level 25 |
 | ✅ | Ice Crystal | 3 | Ice Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Ice Potion | 3 | Ice Potion ×3 | Client-crafted at level 13 |
+| ✅ | Ironhide Powder | 3 | Ironhide Powder ×4 | Client-crafted at level 25 |
 | ✅ | Lavender Oil | 3 | Lavender Oil ×12 | Client-crafted at level 13 |
 | ✅ | Lightning Crystal | 3 | Lightning Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Lightning Crystal | 3 | Lightning Crystal ×2 | Client-crafted at level 20 |
 | ✅ | Lightning Potion | 3 | Lightning Potion ×3 | Client-crafted at level 14 |
 | ✅ | Maddening Dagger | 3 | Maddening Dagger | Client-crafted at level 21 |
 | ✅ | Moss-green Buffalo Leather Dye | 3 | Moss-green Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Orchard-brown Canvas Dye | 3 | Orchard-brown Canvas Dye ×12 | Client-crafted at level 25 |
 | ✅ | Oxblood-red Buffalo Leather Dye | 3 | Oxblood-red Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Paralyzing Powder | 3 | Paralyzing Powder ×4 | Client-crafted at level 25 |
+| ✅ | Paralyzing Powder | 3 | Paralyzing Powder ×4 | Client-crafted at level 25 |
+| ✅ | Purple Enamel | 3 | Purple Enamel ×12 | Client-crafted at level 25 |
+| ✅ | Red Ochre Buffalo Leather Dye | 3 | Red Ochre Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Reviving Salts | 3 | Reviving Salts ×4 | Client-crafted at level 22 |
+| ✅ | Rose-pink Canvas Dye | 3 | Rose-pink Canvas Dye ×12 | Client-crafted at level 25 |
+| ✅ | Russet-brown Buffalo Leather Dye | 3 | Russet-brown Buffalo Leather Dye ×12 | Client-crafted at level 25 |
 | ✅ | Sleeping Powder | 3 | Sleeping Powder ×4 | Client-crafted at level 21 |
 | ✅ | Soot-black Buffalo Leather Dye | 3 | Soot-black Buffalo Leather Dye ×12 | Client-crafted at level 21 |
+| ✅ | Stimulating Salts | 3 | Stimulating Salts ×4 | Client-crafted at level 25 |
+| ✅ | Sunset-auburn Canvas Dye | 3 | Sunset-auburn Canvas Dye ×12 | Client-crafted at level 25 |
 | ✅ | Water Crystal | 3 | Water Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Water Potion | 3 | Water Potion ×3 | Client-crafted at level 14 |
 | ✅ | Wind Crystal | 3 | Wind Crystal | Client-crafted at level 19 |
 | ✅ | Wind Crystal | 3 | Wind Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Wind Crystal | 3 | Wind Crystal ×2 | Client-crafted at level 19 |
 | ✅ | Wind Potion | 3 | Wind Potion ×3 | Client-crafted at level 14 |
+| ✅ | Woad-blue Canvas Dye | 3 | Woad-blue Canvas Dye ×12 | Client-crafted at level 25 |
 | ✅ | Earth Crystal | 4 | Earth Crystal ×3 | Client-crafted at level 20 |
+| ✅ | Earth Ether | 4 | Earth Ether ×3 | Client-crafted at level 21 |
 | ✅ | Fire Crystal | 4 | Fire Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Fire Crystal | 4 | Fire Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Fire Crystal | 4 | Fire Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Fire Crystal | 4 | Fire Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Fire Crystal | 4 | Fire Crystal ×3 | Client-crafted at level 21 |
+| ✅ | Fire Ether | 4 | Fire Ether ×3 | Client-crafted at level 22 |
 | ✅ | Fish Glue | 4 | Fish Glue ×3 | Client-crafted at level 21 |
 | ✅ | Fish Oil | 4 | Fish Oil ×4 | Client-crafted at level 20 |
 | ✅ | Fish Oil | 4 | Fish Oil ×4 | Client-crafted at level 20 |
+| ✅ | Green Glass Lens | 4 | Green Glass Lens ×4 | Client-crafted at level 25 |
 | ✅ | Growth Formula Beta | 4 | Growth Formula Beta ×2 | Client-crafted at level 20 |
 | ✅ | Growth Formula Delta | 4 | Growth Formula Delta | Client-tested (Alchemist 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Horn Glue | 4 | Horn Glue | Client-crafted at level 25 |
 | ✅ | Ice Crystal | 4 | Ice Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Ice Crystal | 4 | Ice Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Ice Crystal | 4 | Ice Crystal ×3 | Client-crafted at level 20 |
+| ✅ | Ice Ether | 4 | Ice Ether ×3 | Client-crafted at level 21 |
 | ✅ | Lightning Crystal | 4 | Lightning Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Lightning Crystal | 4 | Lightning Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Lightning Crystal | 4 | Lightning Crystal ×3 | Client-crafted at level 21 |
+| ✅ | Lightning Ether | 4 | Lightning Ether ×3 | Client-crafted at level 22 |
+| ✅ | Maddening Powder | 4 | Maddening Powder ×4 | Client-crafted at level 25 |
+| ✅ | Red Glass Lens | 4 | Red Glass Lens ×4 | Client-crafted at level 25 |
 | ✅ | Water Crystal | 4 | Water Crystal ×3 | Client-crafted at level 20 |
+| ✅ | Water Ether | 4 | Water Ether ×3 | Client-crafted at level 21 |
 | ✅ | Wind Crystal | 4 | Wind Crystal ×3 | Client-crafted at level 20 |
 | ✅ | Wind Crystal | 4 | Wind Crystal ×3 | Client-crafted at level 20 |
+| ✅ | Wind Ether | 4 | Wind Ether ×3 | Client-crafted at level 21 |
 | ✅ | Disabling Powder | 5 | Disabling Powder ×4 | Client-tested (Alchemist 31-40, recipe level 33): materials and crystals used, item received, exp granted. |
-| ⬜ | Black Glass Lens | 3 | Black Glass Lens |  |
-| ⬜ | Black Urushi | 3 | Black Urushi ×12 |  |
-| ⬜ | Blue Enamel | 3 | Blue Enamel ×12 |  |
-| ⬜ | Crab Oil | 3 | Crab Oil |  |
-| ⬜ | Crab Oil | 3 | Crab Oil |  |
-| ⬜ | Crab Oil | 3 | Crab Oil |  |
-| ⬜ | Crab Oil | 3 | Crab Oil ×3 |  |
-| ⬜ | Dated Paralyzing Dagger | 3 | Dated Paralyzing Dagger |  |
-| ⬜ | Dated Sleeping Dagger | 3 | Dated Sleeping Dagger |  |
-| ⬜ | Desert-yellow Buffalo Leather Dye | 3 | Desert-yellow Buffalo Leather Dye ×12 |  |
-| ⬜ | Hi-potion | 3 | Hi-potion ×4 |  |
-| ⬜ | Hi-potion of Intelligence | 3 | Hi-potion of Intelligence ×3 |  |
-| ⬜ | Hi-potion of Mind | 3 | Hi-potion of Mind ×3 |  |
-| ⬜ | Hi-potion of Piety | 3 | Hi-potion of Piety ×3 |  |
-| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
-| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
-| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 |  |
-| ⬜ | Ironhide Powder | 3 | Ironhide Powder ×4 |  |
-| ⬜ | Ironwill Unguent | 3 | Ironwill Unguent ×3 |  |
-| ⬜ | Orchard-brown Canvas Dye | 3 | Orchard-brown Canvas Dye ×12 |  |
-| ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
-| ⬜ | Paralyzing Powder | 3 | Paralyzing Powder ×4 |  |
-| ⬜ | Purple Enamel | 3 | Purple Enamel ×12 |  |
-| ⬜ | Red Ochre Buffalo Leather Dye | 3 | Red Ochre Buffalo Leather Dye ×12 |  |
-| ⬜ | Reviving Salts | 3 | Reviving Salts ×4 |  |
-| ⬜ | Rose-pink Canvas Dye | 3 | Rose-pink Canvas Dye ×12 |  |
-| ⬜ | Russet-brown Buffalo Leather Dye | 3 | Russet-brown Buffalo Leather Dye ×12 |  |
-| ⬜ | Stimulating Salts | 3 | Stimulating Salts ×4 |  |
-| ⬜ | Sunset-auburn Canvas Dye | 3 | Sunset-auburn Canvas Dye ×12 |  |
-| ⬜ | Woad-blue Canvas Dye | 3 | Woad-blue Canvas Dye ×12 |  |
-| ⬜ | Black Glass Lens | 4 | Black Glass Lens ×4 |  |
-| ⬜ | Blinding Potion | 4 | Blinding Potion ×3 |  |
-| ⬜ | Carbon Fiber | 4 | Carbon Fiber ×3 |  |
-| ⬜ | Cream-yellow Velveteen Dye | 4 | Cream-yellow Velveteen Dye ×12 |  |
-| ⬜ | Dark Brown Toad Leather Dye | 4 | Dark Brown Toad Leather Dye ×12 |  |
-| ⬜ | Dated Maddening Dagger | 4 | Dated Maddening Dagger |  |
-| ⬜ | Dated Poison Dagger | 4 | Dated Poison Dagger |  |
-| ⬜ | Deepsea-blue Linen Dye | 4 | Deepsea-blue Linen Dye ×12 |  |
-| ⬜ | Earth Ether | 4 | Earth Ether ×3 |  |
-| ⬜ | Fire Ether | 4 | Fire Ether ×3 |  |
-| ⬜ | Floral Pink Linen Dye | 4 | Floral Pink Linen Dye ×12 |  |
-| ⬜ | Green Glass Lens | 4 | Green Glass Lens ×4 |  |
-| ⬜ | Growth Formula Gamma | 4 | Growth Formula Gamma |  |
-| ⬜ | Gules Lacquer | 4 | Gules Lacquer ×12 |  |
-| ⬜ | Hi-ether | 4 | Hi-ether ×4 |  |
-| ⬜ | Hi-potion of Dexterity | 4 | Hi-potion of Dexterity ×3 |  |
-| ⬜ | Hi-potion of Strength | 4 | Hi-potion of Strength ×3 |  |
-| ⬜ | Horn Glue | 4 | Horn Glue |  |
-| ⬜ | Hunter Green Velveteen Dye | 4 | Hunter Green Velveteen Dye ×12 |  |
-| ⬜ | Ice Ether | 4 | Ice Ether ×3 |  |
-| ⬜ | Indigo Enamel | 4 | Indigo Enamel ×12 |  |
-| ⬜ | Ironwill Powder | 4 | Ironwill Powder ×4 |  |
-| ⬜ | Lightning Ether | 4 | Lightning Ether ×3 |  |
-| ⬜ | Linseed Oil | 4 | Linseed Oil |  |
-| ⬜ | Lung Drops | 4 | Lung Drops ×2 |  |
-| ⬜ | Maddening Potion | 4 | Maddening Potion ×3 |  |
-| ⬜ | Maddening Powder | 4 | Maddening Powder ×4 |  |
-| ⬜ | Marsh-green Nakki Leather Dye | 4 | Marsh-green Nakki Leather Dye ×12 |  |
-| ⬜ | Nerve Drops | 4 | Nerve Drops ×3 |  |
-| ⬜ | Poison Powder | 4 | Poison Powder ×4 |  |
-| ⬜ | Poisoning Potion | 4 | Poisoning Potion ×4 |  |
-| ⬜ | Purpure Lacquer | 4 | Purpure Lacquer ×12 |  |
-| ⬜ | Raven-black Velveteen Dye | 4 | Raven-black Velveteen Dye ×12 |  |
-| ⬜ | Red Enamel | 4 | Red Enamel ×12 |  |
-| ⬜ | Red Glass Lens | 4 | Red Glass Lens ×4 |  |
-| ⬜ | Sable Lacquer | 4 | Sable Lacquer ×12 |  |
-| ⬜ | Saffron-yellow Linen Dye | 4 | Saffron-yellow Linen Dye ×12 |  |
-| ⬜ | Shale-brown Linen Dye | 4 | Shale-brown Linen Dye ×12 |  |
-| ⬜ | Silencing Potion | 4 | Silencing Potion ×3 |  |
-| ⬜ | Soothing Salts | 4 | Soothing Salts ×4 |  |
-| ⬜ | Thickening Salts | 4 | Thickening Salts ×4 |  |
-| ⬜ | Throat Drops | 4 | Throat Drops ×3 |  |
-| ⬜ | Void Glue | 4 | Void Glue ×12 |  |
-| ⬜ | Void Glue | 4 | Void Glue ×12 |  |
-| ⬜ | Water Ether | 4 | Water Ether ×3 |  |
-| ⬜ | Wind Ether | 4 | Wind Ether ×3 |  |
-| ⬜ | Wine-red Velveteen Dye | 4 | Wine-red Velveteen Dye ×12 |  |
-| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
-| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
-| ⬜ | Wing Glue | 4 | Wing Glue ×12 |  |
-| ⬜ | Yellow Glass Lens | 4 | Yellow Glass Lens ×4 |  |
-| ⬜ | Argent Lacquer | 5 | Argent Lacquer ×12 |  |
-| ⬜ | Breathing Salts | 5 | Breathing Salts ×4 |  |
-| ⬜ | Dated Bee Spatha | 5 | Dated Bee Spatha |  |
-| ⬜ | Dated Disabling Baghnakhs | 5 | Dated Disabling Baghnakhs |  |
-| ⬜ | Dated Smothering Baghnakhs | 5 | Dated Smothering Baghnakhs |  |
-| ⬜ | Disabling Potion | 5 | Disabling Potion |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×16 |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×24 |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 |  |
-| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×16 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×24 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 |  |
-| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 |  |
-| ⬜ | Fish Glue | 5 | Fish Glue ×4 |  |
-| ⬜ | Gold Enamel | 5 | Gold Enamel ×12 |  |
-| ⬜ | Growth Formula Delta | 5 | Growth Formula Delta |  |
-| ⬜ | Heart Drops | 5 | Heart Drops ×2 |  |
-| ⬜ | Horn Glue | 5 | Horn Glue ×2 |  |
-| ⬜ | Ice Crystal | 5 | Ice Crystal ×6 |  |
-| ⬜ | Ice Crystal | 5 | Ice Crystal ×16 |  |
-| ⬜ | Ice Crystal | 5 | Ice Crystal ×24 |  |
-| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 |  |
-| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 |  |
-| ⬜ | Light Beige Boar Leather Dye | 5 | Light Beige Boar Leather Dye ×12 |  |
-| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×6 |  |
-| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×16 |  |
-| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×24 |  |
-| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 |  |
-| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 |  |
-| ⬜ | Loam-brown Boar Leather Dye | 5 | Loam-brown Boar Leather Dye ×12 |  |
-| ⬜ | Lunar Curtain | 5 | Lunar Curtain |  |
-| ⬜ | Lunar Curtain | 5 | Lunar Curtain ×4 |  |
-| ⬜ | Mega-ether | 5 | Mega-ether ×2 |  |
-| ⬜ | Mega-potion | 5 | Mega-potion ×2 |  |
-| ⬜ | Mega-potion of Dexterity | 5 | Mega-potion of Dexterity ×2 |  |
-| ⬜ | Mega-potion of Intelligence | 5 | Mega-potion of Intelligence ×2 |  |
-| ⬜ | Mega-potion of Mind | 5 | Mega-potion of Mind ×2 |  |
-| ⬜ | Mega-potion of Piety | 5 | Mega-potion of Piety ×2 |  |
-| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
-| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
-| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 |  |
-| ⬜ | Militia Poultice | 5 | Militia Poultice |  |
-| ⬜ | Or Lacquer | 5 | Or Lacquer ×12 |  |
-| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 |  |
-| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 |  |
-| ⬜ | Reanimating Salts | 5 | Reanimating Salts ×4 |  |
-| ⬜ | Rust-red Boar Leather Dye | 5 | Rust-red Boar Leather Dye ×12 |  |
-| ⬜ | Scale Glue | 5 | Scale Glue ×12 |  |
-| ⬜ | Scale Glue | 5 | Scale Glue ×12 |  |
-| ⬜ | Shark Oil | 5 | Shark Oil |  |
-| ⬜ | Shark Oil | 5 | Shark Oil |  |
-| ⬜ | Sleeping Potion | 5 | Sleeping Potion ×2 |  |
-| ⬜ | Smothering Potion | 5 | Smothering Potion ×2 |  |
-| ⬜ | Smothering Powder | 5 | Smothering Powder ×4 |  |
-| ⬜ | Spine Drops | 5 | Spine Drops ×2 |  |
-| ⬜ | Storm-blue Boar Leather Dye | 5 | Storm-blue Boar Leather Dye ×12 |  |
-| ⬜ | Water Crystal | 5 | Water Crystal ×6 |  |
-| ⬜ | Water Crystal | 5 | Water Crystal ×16 |  |
-| ⬜ | Water Crystal | 5 | Water Crystal ×24 |  |
-| ⬜ | Water Crystal | 5 | Water Crystal ×32 |  |
-| ⬜ | Water Crystal | 5 | Water Crystal ×32 |  |
-| ⬜ | White Enamel | 5 | White Enamel ×12 |  |
-| ⬜ | Wind Crystal | 5 | Wind Crystal ×6 |  |
-| ⬜ | Wind Crystal | 5 | Wind Crystal ×16 |  |
-| ⬜ | Wind Crystal | 5 | Wind Crystal ×24 |  |
-| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 |  |
-| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 |  |
-| ⬜ | Alkalurops | 6 | Alkalurops |  |
-| ⬜ | Blessed Rations | 6 | Blessed Rations |  |
-| ⬜ | Elixir | 6 | Elixir |  |
-| ⬜ | Fortified Rations | 6 | Fortified Rations |  |
-| ⬜ | Giant's Drink | 6 | Giant's Drink ×2 |  |
-| ⬜ | Gold Needle | 6 | Gold Needle ×2 |  |
-| ⬜ | Growth Formula Delta Concentrate | 6 | Growth Formula Delta Concentrate |  |
-| ⬜ | Mega-potion of Strength | 6 | Mega-potion of Strength ×2 |  |
-| ⬜ | Musked Rations | 6 | Musked Rations |  |
-| ⬜ | Spiked Rations | 6 | Spiked Rations |  |
-| ⬜ | Suspended Trillium Flower | 6 | Suspended Trillium Flower |  |
+| ⬜ | Black Glass Lens | 3 | Black Glass Lens | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Intelligence | 3 | Hi-potion of Intelligence ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Piety | 3 | Hi-potion of Piety ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Vitality | 3 | Hi-potion of Vitality ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ironwill Unguent | 3 | Ironwill Unguent ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Black Glass Lens | 4 | Black Glass Lens ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Blinding Potion | 4 | Blinding Potion ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Carbon Fiber | 4 | Carbon Fiber ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Cream-yellow Velveteen Dye | 4 | Cream-yellow Velveteen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dark Brown Toad Leather Dye | 4 | Dark Brown Toad Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dated Maddening Dagger | 4 | Dated Maddening Dagger | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dated Poison Dagger | 4 | Dated Poison Dagger | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Deepsea-blue Linen Dye | 4 | Deepsea-blue Linen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Floral Pink Linen Dye | 4 | Floral Pink Linen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Growth Formula Gamma | 4 | Growth Formula Gamma | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Gules Lacquer | 4 | Gules Lacquer ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-ether | 4 | Hi-ether ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Dexterity | 4 | Hi-potion of Dexterity ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hi-potion of Strength | 4 | Hi-potion of Strength ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Hunter Green Velveteen Dye | 4 | Hunter Green Velveteen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Indigo Enamel | 4 | Indigo Enamel ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ironwill Powder | 4 | Ironwill Powder ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Linseed Oil | 4 | Linseed Oil | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lung Drops | 4 | Lung Drops ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Maddening Potion | 4 | Maddening Potion ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Marsh-green Nakki Leather Dye | 4 | Marsh-green Nakki Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Nerve Drops | 4 | Nerve Drops ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Poison Powder | 4 | Poison Powder ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Poisoning Potion | 4 | Poisoning Potion ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Purpure Lacquer | 4 | Purpure Lacquer ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Raven-black Velveteen Dye | 4 | Raven-black Velveteen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Red Enamel | 4 | Red Enamel ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Sable Lacquer | 4 | Sable Lacquer ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Saffron-yellow Linen Dye | 4 | Saffron-yellow Linen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Shale-brown Linen Dye | 4 | Shale-brown Linen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Silencing Potion | 4 | Silencing Potion ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Soothing Salts | 4 | Soothing Salts ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Thickening Salts | 4 | Thickening Salts ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Throat Drops | 4 | Throat Drops ×3 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Void Glue | 4 | Void Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Void Glue | 4 | Void Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wine-red Velveteen Dye | 4 | Wine-red Velveteen Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wing Glue | 4 | Wing Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Yellow Glass Lens | 4 | Yellow Glass Lens ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Argent Lacquer | 5 | Argent Lacquer ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Breathing Salts | 5 | Breathing Salts ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dated Bee Spatha | 5 | Dated Bee Spatha | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dated Disabling Baghnakhs | 5 | Dated Disabling Baghnakhs | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Dated Smothering Baghnakhs | 5 | Dated Smothering Baghnakhs | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Disabling Potion | 5 | Disabling Potion | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Earth Crystal | 5 | Earth Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fire Crystal | 5 | Fire Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fish Glue | 5 | Fish Glue ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Gold Enamel | 5 | Gold Enamel ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Growth Formula Delta | 5 | Growth Formula Delta | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Heart Drops | 5 | Heart Drops ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Horn Glue | 5 | Horn Glue ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Ice Crystal | 5 | Ice Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Light Beige Boar Leather Dye | 5 | Light Beige Boar Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lightning Crystal | 5 | Lightning Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Loam-brown Boar Leather Dye | 5 | Loam-brown Boar Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lunar Curtain | 5 | Lunar Curtain | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Lunar Curtain | 5 | Lunar Curtain ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-ether | 5 | Mega-ether ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion | 5 | Mega-potion ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Dexterity | 5 | Mega-potion of Dexterity ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Intelligence | 5 | Mega-potion of Intelligence ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Mind | 5 | Mega-potion of Mind ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Piety | 5 | Mega-potion of Piety ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Vitality | 5 | Mega-potion of Vitality ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Militia Poultice | 5 | Militia Poultice | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Or Lacquer | 5 | Or Lacquer ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Paralyzing Potion | 5 | Paralyzing Potion ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Reanimating Salts | 5 | Reanimating Salts ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Rust-red Boar Leather Dye | 5 | Rust-red Boar Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Scale Glue | 5 | Scale Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Scale Glue | 5 | Scale Glue ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Shark Oil | 5 | Shark Oil | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Shark Oil | 5 | Shark Oil | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Sleeping Potion | 5 | Sleeping Potion ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Smothering Potion | 5 | Smothering Potion ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Smothering Powder | 5 | Smothering Powder ×4 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Spine Drops | 5 | Spine Drops ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Storm-blue Boar Leather Dye | 5 | Storm-blue Boar Leather Dye ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Water Crystal | 5 | Water Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Water Crystal | 5 | Water Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Water Crystal | 5 | Water Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Water Crystal | 5 | Water Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Water Crystal | 5 | Water Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | White Enamel | 5 | White Enamel ×12 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×6 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×16 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×24 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Wind Crystal | 5 | Wind Crystal ×32 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Alkalurops | 6 | Alkalurops | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Blessed Rations | 6 | Blessed Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Elixir | 6 | Elixir | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Fortified Rations | 6 | Fortified Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Giant's Drink | 6 | Giant's Drink ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Gold Needle | 6 | Gold Needle ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Growth Formula Delta Concentrate | 6 | Growth Formula Delta Concentrate | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Mega-potion of Strength | 6 | Mega-potion of Strength ×2 | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Musked Rations | 6 | Musked Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Spiked Rations | 6 | Spiked Rations | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |
+| ⬜ | Suspended Trillium Flower | 6 | Suspended Trillium Flower | Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed. |

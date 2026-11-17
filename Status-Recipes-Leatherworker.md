@@ -679,10 +679,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Heavy Leather Chest Protector (Green) | 4 | Heavy Leather Chest Protector (Green) | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector (Ochre) | 4 | Heavy Leather Chest Protector (Ochre) | Client-crafted at level 23 |
 | ✅ | Heavy Leather Chest Protector (Red) | 4 | Heavy Leather Chest Protector (Red) | Client-crafted at level 23 |
-| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
-| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
-| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
-| ✅ | Hippogryph Leather | 4 | Hippogryph Leather | Client-crafted at level 43 |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather |  |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather |  |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather |  |
+| ✅ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ✅ | Marsh-green Nakki Leather | 4 | Marsh-green Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Nakki Leather | 4 | Nakki Leather ×4 | Client-crafted at level 28 |
 | ✅ | Peiste Leather Spetch | 4 | Peiste Leather Spetch ×6 | Client-crafted at level 35 |
@@ -715,12 +715,12 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boar Leather Strap (Blue) | 5 | Boar Leather Strap (Blue) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Brown) | 5 | Boar Leather Strap (Brown) ×12 | Client-crafted at level 30 |
 | ✅ | Boar Leather Strap (Red) | 5 | Boar Leather Strap (Red) ×12 | Client-crafted at level 30 |
-| ✅ | Boarskin Belt | 5 | Boarskin Belt | Client-crafted at level 43 |
-| ✅ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) | Client-crafted at level 43 |
+| ✅ | Boarskin Belt | 5 | Boarskin Belt |  |
+| ✅ | Boarskin Belt (Brown) | 5 | Boarskin Belt (Brown) |  |
 | ✅ | Boarskin Culottes | 5 | Boarskin Culottes | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes (Black) | 5 | Boarskin Culottes (Black) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes (Grey) | 5 | Boarskin Culottes (Grey) | Client-crafted at level 42 |
-| ✅ | Boarskin Culottes (Red) | 5 | Boarskin Culottes (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Culottes (Red) | 5 | Boarskin Culottes (Red) |  |
 | ✅ | Boarskin Culottes of Intelligence | 5 | Boarskin Culottes of Intelligence | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of Intelligence (Black) | 5 | Boarskin Culottes of Intelligence (Black) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of Intelligence (Grey) | 5 | Boarskin Culottes of Intelligence (Grey) | Client-crafted at level 42 |
@@ -728,57 +728,57 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Boarskin Culottes of Piety | 5 | Boarskin Culottes of Piety | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of Piety (Black) | 5 | Boarskin Culottes of Piety (Black) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of Piety (Grey) | 5 | Boarskin Culottes of Piety (Grey) | Client-crafted at level 42 |
-| ✅ | Boarskin Culottes of Piety (Red) | 5 | Boarskin Culottes of Piety (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Culottes of Piety (Red) | 5 | Boarskin Culottes of Piety (Red) |  |
 | ✅ | Boarskin Culottes of the Mind | 5 | Boarskin Culottes of the Mind | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of the Mind (Black) | 5 | Boarskin Culottes of the Mind (Black) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of the Mind (Grey) | 5 | Boarskin Culottes of the Mind (Grey) | Client-crafted at level 42 |
 | ✅ | Boarskin Culottes of the Mind (Red) | 5 | Boarskin Culottes of the Mind (Red) | Client-crafted at level 42 |
 | ✅ | Boarskin Himantes Covers | 5 | Boarskin Himantes Covers | Client-crafted at level 31 |
-| ✅ | Boarskin Jerkin | 5 | Boarskin Jerkin | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin (Black) | 5 | Boarskin Jerkin (Black) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin (Grey) | 5 | Boarskin Jerkin (Grey) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin (Red) | 5 | Boarskin Jerkin (Red) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Dexterity | 5 | Boarskin Jerkin of Dexterity | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Dexterity (Black) | 5 | Boarskin Jerkin of Dexterity (Black) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Dexterity (Grey) | 5 | Boarskin Jerkin of Dexterity (Grey) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Dexterity (Red) | 5 | Boarskin Jerkin of Dexterity (Red) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Strength | 5 | Boarskin Jerkin of Strength | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Strength (Black) | 5 | Boarskin Jerkin of Strength (Black) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Strength (Grey) | 5 | Boarskin Jerkin of Strength (Grey) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Strength (Red) | 5 | Boarskin Jerkin of Strength (Red) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Vitality | 5 | Boarskin Jerkin of Vitality | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Vitality (Black) | 5 | Boarskin Jerkin of Vitality (Black) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Vitality (Grey) | 5 | Boarskin Jerkin of Vitality (Grey) | Client-crafted at level 43 |
-| ✅ | Boarskin Jerkin of Vitality (Red) | 5 | Boarskin Jerkin of Vitality (Red) | Client-crafted at level 43 |
-| ✅ | Boarskin Moccasins | 5 | Boarskin Moccasins | Client-crafted at level 43 |
-| ✅ | Boarskin Moccasins (Black) | 5 | Boarskin Moccasins (Black) | Client-crafted at level 43 |
-| ✅ | Boarskin Pot Helm | 5 | Boarskin Pot Helm | Client-crafted at level 43 |
+| ✅ | Boarskin Jerkin | 5 | Boarskin Jerkin |  |
+| ✅ | Boarskin Jerkin (Black) | 5 | Boarskin Jerkin (Black) |  |
+| ✅ | Boarskin Jerkin (Grey) | 5 | Boarskin Jerkin (Grey) |  |
+| ✅ | Boarskin Jerkin (Red) | 5 | Boarskin Jerkin (Red) |  |
+| ✅ | Boarskin Jerkin of Dexterity | 5 | Boarskin Jerkin of Dexterity |  |
+| ✅ | Boarskin Jerkin of Dexterity (Black) | 5 | Boarskin Jerkin of Dexterity (Black) |  |
+| ✅ | Boarskin Jerkin of Dexterity (Grey) | 5 | Boarskin Jerkin of Dexterity (Grey) |  |
+| ✅ | Boarskin Jerkin of Dexterity (Red) | 5 | Boarskin Jerkin of Dexterity (Red) |  |
+| ✅ | Boarskin Jerkin of Strength | 5 | Boarskin Jerkin of Strength |  |
+| ✅ | Boarskin Jerkin of Strength (Black) | 5 | Boarskin Jerkin of Strength (Black) |  |
+| ✅ | Boarskin Jerkin of Strength (Grey) | 5 | Boarskin Jerkin of Strength (Grey) |  |
+| ✅ | Boarskin Jerkin of Strength (Red) | 5 | Boarskin Jerkin of Strength (Red) |  |
+| ✅ | Boarskin Jerkin of Vitality | 5 | Boarskin Jerkin of Vitality |  |
+| ✅ | Boarskin Jerkin of Vitality (Black) | 5 | Boarskin Jerkin of Vitality (Black) |  |
+| ✅ | Boarskin Jerkin of Vitality (Grey) | 5 | Boarskin Jerkin of Vitality (Grey) |  |
+| ✅ | Boarskin Jerkin of Vitality (Red) | 5 | Boarskin Jerkin of Vitality (Red) |  |
+| ✅ | Boarskin Moccasins | 5 | Boarskin Moccasins |  |
+| ✅ | Boarskin Moccasins (Black) | 5 | Boarskin Moccasins (Black) |  |
+| ✅ | Boarskin Pot Helm | 5 | Boarskin Pot Helm |  |
 | ✅ | Boarskin Shoulder Guards | 5 | Boarskin Shoulder Guards | Client-crafted at level 30 |
-| ✅ | Boarskin Skirt | 5 | Boarskin Skirt | Client-crafted at level 43 |
-| ✅ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) | Client-crafted at level 43 |
+| ✅ | Boarskin Skirt | 5 | Boarskin Skirt |  |
+| ✅ | Boarskin Skirt (Red) | 5 | Boarskin Skirt (Red) |  |
 | ✅ | Boarskin Smithy's Gloves | 5 | Boarskin Smithy's Gloves | Client-crafted at level 42 |
 | ✅ | Boarskin Smithy's Gloves (Red) | 5 | Boarskin Smithy's Gloves (Red) | Client-crafted at level 42 |
-| ✅ | Boarskin Survival Belt | 5 | Boarskin Survival Belt | Client-crafted at level 43 |
+| ✅ | Boarskin Survival Belt | 5 | Boarskin Survival Belt |  |
 | ✅ | Boarskin Thighboots | 5 | Boarskin Thighboots | Client-crafted at level 42 |
 | ✅ | Boarskin Thighboots (Red) | 5 | Boarskin Thighboots (Red) | Client-crafted at level 42 |
 | ✅ | Boarskin Tool Belt | 5 | Boarskin Tool Belt | Client-crafted at level 42 |
 | ✅ | Boarskin Tool Belt (Red) | 5 | Boarskin Tool Belt (Red) | Client-crafted at level 42 |
-| ✅ | Boarskin Workboots | 5 | Boarskin Workboots | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots (Blue) | 5 | Boarskin Workboots (Blue) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots (Brown) | 5 | Boarskin Workboots (Brown) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots (White) | 5 | Boarskin Workboots (White) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Intelligence | 5 | Boarskin Workboots of Intelligence | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Intelligence (Blue) | 5 | Boarskin Workboots of Intelligence (Blue) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Intelligence (Brown) | 5 | Boarskin Workboots of Intelligence (Brown) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Intelligence (White) | 5 | Boarskin Workboots of Intelligence (White) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Piety | 5 | Boarskin Workboots of Piety | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Piety (Blue) | 5 | Boarskin Workboots of Piety (Blue) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Piety (Brown) | 5 | Boarskin Workboots of Piety (Brown) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of Piety (White) | 5 | Boarskin Workboots of Piety (White) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of the Mind | 5 | Boarskin Workboots of the Mind | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of the Mind (Blue) | 5 | Boarskin Workboots of the Mind (Blue) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) | Client-crafted at level 43 |
-| ✅ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) | Client-crafted at level 43 |
+| ✅ | Boarskin Workboots | 5 | Boarskin Workboots |  |
+| ✅ | Boarskin Workboots (Blue) | 5 | Boarskin Workboots (Blue) |  |
+| ✅ | Boarskin Workboots (Brown) | 5 | Boarskin Workboots (Brown) |  |
+| ✅ | Boarskin Workboots (White) | 5 | Boarskin Workboots (White) |  |
+| ✅ | Boarskin Workboots of Intelligence | 5 | Boarskin Workboots of Intelligence |  |
+| ✅ | Boarskin Workboots of Intelligence (Blue) | 5 | Boarskin Workboots of Intelligence (Blue) |  |
+| ✅ | Boarskin Workboots of Intelligence (Brown) | 5 | Boarskin Workboots of Intelligence (Brown) |  |
+| ✅ | Boarskin Workboots of Intelligence (White) | 5 | Boarskin Workboots of Intelligence (White) |  |
+| ✅ | Boarskin Workboots of Piety | 5 | Boarskin Workboots of Piety |  |
+| ✅ | Boarskin Workboots of Piety (Blue) | 5 | Boarskin Workboots of Piety (Blue) |  |
+| ✅ | Boarskin Workboots of Piety (Brown) | 5 | Boarskin Workboots of Piety (Brown) |  |
+| ✅ | Boarskin Workboots of Piety (White) | 5 | Boarskin Workboots of Piety (White) |  |
+| ✅ | Boarskin Workboots of the Mind | 5 | Boarskin Workboots of the Mind |  |
+| ✅ | Boarskin Workboots of the Mind (Blue) | 5 | Boarskin Workboots of the Mind (Blue) |  |
+| ✅ | Boarskin Workboots of the Mind (Brown) | 5 | Boarskin Workboots of the Mind (Brown) |  |
+| ✅ | Boarskin Workboots of the Mind (White) | 5 | Boarskin Workboots of the Mind (White) |  |
 | ✅ | Coeurl Fur | 5 | Coeurl Fur | Client-crafted at level 49 |
 | ✅ | Dated Armored Jackboots | 5 | Dated Armored Jackboots | Client-crafted at level 36 |
 | ✅ | Dated Armored Jackboots (Black) | 5 | Dated Armored Jackboots (Black) | Client-crafted at level 36 |

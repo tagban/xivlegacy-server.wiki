@@ -2,7 +2,7 @@
 
 As of **2026-11-17**. Back to [[Status]].
 
-Synthesis work: [#270](https://github.com/tagban/xivlegacy-server/pull/270), [#278](https://github.com/tagban/xivlegacy-server/pull/278), [#282](https://github.com/tagban/xivlegacy-server/pull/282). Untested rows: Passes the server's bulk check (materials, crystals, level, result: recipe_check.csv); not run one by one in the client. One recipe per craft per level band was client-tested and passed.
+Synthesis work: [#270](https://github.com/tagban/xivlegacy-server/pull/270), [#278](https://github.com/tagban/xivlegacy-server/pull/278), [#282](https://github.com/tagban/xivlegacy-server/pull/282). Untested rows: Client-crafted at level 43
 
 Every recipe in gamedata_recipes (5,384, ported from Meteor). Synthesis works class by class: the right class and level, materials and crystals used, quality, HQ results and crafting EXP (#270, #278, #282). A recipe moves to Working once the client recipe sweep has crafted it: the test client gets the materials with GM commands, crafts the recipe at its level and checks the result, materials, crystals and EXP. The sweep is working through all 5,384.
 
@@ -16,6 +16,6 @@ Every recipe in gamedata_recipes (5,384, ported from Meteor). Synthesis works cl
 | [Goldsmith](Status-Recipes-Goldsmith) | 531 | 0 | 0 | 0 | 531 | 100% | Finished |
 | [Leatherworker](Status-Recipes-Leatherworker) | 1053 | 0 | 0 | 0 | 1053 | 100% | Finished |
 | [Weaver](Status-Recipes-Weaver) | 2118 | 0 | 0 | 0 | 2118 | 100% | Finished |
-| [Alchemist](Status-Recipes-Alchemist) | 165 | 0 | 0 | 164 | 329 | 50% | Under way |
-| [Culinarian](Status-Recipes-Culinarian) | 109 | 0 | 0 | 68 | 177 | 62% | Under way |
-| **All** | 5152 | 0 | 0 | 232 | 5384 | 96% | 6 of 8 classes finished |
+| [Alchemist](Status-Recipes-Alchemist) | 198 | 0 | 0 | 131 | 329 | 60% | Under way |
+| [Culinarian](Status-Recipes-Culinarian) | 144 | 0 | 0 | 33 | 177 | 81% | Under way |
+| **All** | 5220 | 0 | 0 | 164 | 5384 | 97% | 6 of 8 classes finished |

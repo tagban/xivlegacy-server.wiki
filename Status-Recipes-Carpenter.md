@@ -51,7 +51,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Maple Dagger Grip | 1 | Maple Dagger Grip | Client-crafted at level 10 |
 | ✅ | Maple Fishing Rod | 1 | Maple Fishing Rod | Client-crafted at level 8 |
 | ✅ | Maple Hammer Grip | 1 | Maple Hammer Grip | Client-crafted at level 10 |
-| ✅ | Maple Hatchet Haft | 1 | Maple Hatchet Haft | Client-crafted at level 10 |
+| ✅ | Maple Hatchet Haft | 1 | Maple Hatchet Haft | Client-crafted at level 9 |
 | ✅ | Maple Head Knife Grip | 1 | Maple Head Knife Grip | Client-crafted at level 10 |
 | ✅ | Maple Knife Grip | 1 | Maple Knife Grip | Client-crafted at level 10 |
 | ✅ | Maple Longbow | 1 | Maple Longbow | Client-crafted at level 8 |
@@ -227,7 +227,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Iron Swallowtail Arrow | 4 | Dated Iron Swallowtail Arrow ×333 | Client-crafted at level 27 |
 | ✅ | Dated Mahogany Radical | 4 | Dated Mahogany Radical | Client-crafted at level 24 |
 | ✅ | Dated Oak Cane | 4 | Dated Oak Cane | Client-crafted at level 31 |
-| ✅ | Dated Oak Spinning Wheel | 4 | Dated Oak Spinning Wheel | Client-crafted at level 43 |
+| ✅ | Dated Oak Spinning Wheel | 4 | Dated Oak Spinning Wheel |  |
 | ✅ | Dated Ragstone Grinding Wheel | 4 | Dated Ragstone Grinding Wheel | Client-crafted at level 27 |
 | ✅ | Dated Rattan Fishing Rod | 4 | Dated Rattan Fishing Rod | Client-crafted at level 31 |
 | ✅ | Dated Round Oak Shield | 4 | Dated Round Oak Shield | Client-crafted at level 31 |
@@ -261,7 +261,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Siltstone Grinding Wheel | 4 | Siltstone Grinding Wheel | Client-crafted at level 31 |
 | ✅ | Sinking Minnow | 4 | Sinking Minnow ×3 | Client-crafted at level 34 |
 | ✅ | Sinking Minnow | 4 | Sinking Minnow ×3 | Client-crafted at level 34 |
-| ✅ | Spruce Lumber | 4 | Spruce Lumber | Client-crafted at level 43 |
+| ✅ | Spruce Lumber | 4 | Spruce Lumber |  |
 | ✅ | Steel Gig | 4 | Steel Gig | Client-crafted at level 27 |
 | ✅ | Steel Halberd | 4 | Steel Halberd | Client-crafted at level 27 |
 | ✅ | Steel Spear | 4 | Steel Spear | Client-crafted at level 31 |
@@ -276,7 +276,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Yew Wand | 4 | Yew Wand | Client-crafted at level 28 |
 | ✅ | Champion's Lance | 5 | Champion's Lance | Client-crafted at level 50 |
 | ✅ | Champion's Lance | 5 | Champion's Lance | Client-crafted at level 50 |
-| ✅ | Cobalt Halberd | 5 | Cobalt Halberd | Client-crafted at level 43 |
+| ✅ | Cobalt Halberd | 5 | Cobalt Halberd |  |
 | ✅ | Cobalt Trident | 5 | Cobalt Trident | Client-crafted at level 46 |
 | ✅ | Dated Ash Pattens | 5 | Dated Ash Pattens | Client-crafted at level 34 |
 | ✅ | Dated Ash Pattens (Black) | 5 | Dated Ash Pattens (Black) | Client-crafted at level 34 |
@@ -303,7 +303,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Sprouting Radical | 5 | Dated Sprouting Radical | Client-crafted at level 37 |
 | ✅ | Dated Steel Gig | 5 | Dated Steel Gig | Client-crafted at level 37 |
 | ✅ | Dated Steel Scythe | 5 | Dated Steel Scythe | Client-crafted at level 46 |
-| ✅ | Dated Walnut Macuahuitl | 5 | Dated Walnut Macuahuitl | Client-crafted at level 43 |
+| ✅ | Dated Walnut Macuahuitl | 5 | Dated Walnut Macuahuitl |  |
 | ✅ | Dated Walnut Mask | 5 | Dated Walnut Mask | Client-crafted at level 40 |
 | ✅ | Dated Walnut Wand of Flames | 5 | Dated Walnut Wand of Flames | Client-crafted at level 46 |
 | ✅ | Dated Walnut Wand of Frost | 5 | Dated Walnut Wand of Frost | Client-crafted at level 46 |
@@ -312,44 +312,44 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Walnut Wand of Tides | 5 | Dated Walnut Wand of Tides | Client-crafted at level 46 |
 | ✅ | Dated Walnut Wand of Tremors | 5 | Dated Walnut Wand of Tremors | Client-crafted at level 46 |
 | ✅ | Dated Yew Fishing Rod | 5 | Dated Yew Fishing Rod | Client-crafted at level 40 |
-| ✅ | Dated Yew Longbow | 5 | Dated Yew Longbow | Client-crafted at level 43 |
-| ✅ | Eagle-crested Round Shield | 5 | Eagle-crested Round Shield | Client-crafted at level 43 |
-| ✅ | Garnet Grinding Wheel | 5 | Garnet Grinding Wheel | Client-crafted at level 43 |
+| ✅ | Dated Yew Longbow | 5 | Dated Yew Longbow |  |
+| ✅ | Eagle-crested Round Shield | 5 | Eagle-crested Round Shield |  |
+| ✅ | Garnet Grinding Wheel | 5 | Garnet Grinding Wheel |  |
 | ✅ | Iron Azagai | 5 | Iron Azagai ×12 | Client-crafted at level 46 |
-| ✅ | Jade Crook | 5 | Jade Crook | Client-crafted at level 43 |
+| ✅ | Jade Crook | 5 | Jade Crook |  |
 | ✅ | Mahogany Lumber | 5 | Mahogany Lumber | Client-crafted at level 40 |
 | ✅ | Mahogany Lumber | 5 | Mahogany Lumber ×3 | Client-crafted at level 40 |
 | ✅ | Mahogany Spinning Wheel | 5 | Mahogany Spinning Wheel | Client-crafted at level 40 |
-| ✅ | Militia Bow | 5 | Militia Bow | Client-crafted at level 43 |
+| ✅ | Militia Bow | 5 | Militia Bow |  |
 | ✅ | Mythril Arrow | 5 | Mythril Arrow ×333 | Client-crafted at level 37 |
 | ✅ | Mythril Gig | 5 | Mythril Gig | Client-crafted at level 40 |
 | ✅ | Mythril Lance | 5 | Mythril Lance | Client-crafted at level 40 |
 | ✅ | Oak Composite Bow | 5 | Oak Composite Bow | Client-crafted at level 40 |
-| ✅ | Oak Pattens | 5 | Oak Pattens | Client-crafted at level 43 |
-| ✅ | Oak Pattens (Black) | 5 | Oak Pattens (Black) | Client-crafted at level 43 |
-| ✅ | Oak Pattens (Grey) | 5 | Oak Pattens (Grey) | Client-crafted at level 43 |
-| ✅ | Oak Pattens (Purple) | 5 | Oak Pattens (Purple) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Intelligence | 5 | Oak Pattens of Intelligence | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Intelligence (Black) | 5 | Oak Pattens of Intelligence (Black) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Intelligence (Grey) | 5 | Oak Pattens of Intelligence (Grey) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Intelligence (Purple) | 5 | Oak Pattens of Intelligence (Purple) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Vitality | 5 | Oak Pattens of Vitality | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Vitality (Black) | 5 | Oak Pattens of Vitality (Black) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Vitality (Grey) | 5 | Oak Pattens of Vitality (Grey) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of Vitality (Purple) | 5 | Oak Pattens of Vitality (Purple) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of the Mind | 5 | Oak Pattens of the Mind | Client-crafted at level 43 |
-| ✅ | Oak Pattens of the Mind (Black) | 5 | Oak Pattens of the Mind (Black) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of the Mind (Grey) | 5 | Oak Pattens of the Mind (Grey) | Client-crafted at level 43 |
-| ✅ | Oak Pattens of the Mind (Purple) | 5 | Oak Pattens of the Mind (Purple) | Client-crafted at level 43 |
+| ✅ | Oak Pattens | 5 | Oak Pattens |  |
+| ✅ | Oak Pattens (Black) | 5 | Oak Pattens (Black) |  |
+| ✅ | Oak Pattens (Grey) | 5 | Oak Pattens (Grey) |  |
+| ✅ | Oak Pattens (Purple) | 5 | Oak Pattens (Purple) |  |
+| ✅ | Oak Pattens of Intelligence | 5 | Oak Pattens of Intelligence |  |
+| ✅ | Oak Pattens of Intelligence (Black) | 5 | Oak Pattens of Intelligence (Black) |  |
+| ✅ | Oak Pattens of Intelligence (Grey) | 5 | Oak Pattens of Intelligence (Grey) |  |
+| ✅ | Oak Pattens of Intelligence (Purple) | 5 | Oak Pattens of Intelligence (Purple) |  |
+| ✅ | Oak Pattens of Vitality | 5 | Oak Pattens of Vitality |  |
+| ✅ | Oak Pattens of Vitality (Black) | 5 | Oak Pattens of Vitality (Black) |  |
+| ✅ | Oak Pattens of Vitality (Grey) | 5 | Oak Pattens of Vitality (Grey) |  |
+| ✅ | Oak Pattens of Vitality (Purple) | 5 | Oak Pattens of Vitality (Purple) |  |
+| ✅ | Oak Pattens of the Mind | 5 | Oak Pattens of the Mind |  |
+| ✅ | Oak Pattens of the Mind (Black) | 5 | Oak Pattens of the Mind (Black) |  |
+| ✅ | Oak Pattens of the Mind (Grey) | 5 | Oak Pattens of the Mind (Grey) |  |
+| ✅ | Oak Pattens of the Mind (Purple) | 5 | Oak Pattens of the Mind (Purple) |  |
 | ✅ | Pastoral Oak Cane | 5 | Pastoral Oak Cane | Client-crafted at level 37 |
 | ✅ | Plumed Oak Macuahuitl | 5 | Plumed Oak Macuahuitl | Client-crafted at level 40 |
-| ✅ | Rosewood Fishing Rod | 5 | Rosewood Fishing Rod | Client-crafted at level 43 |
-| ✅ | Rosewood Lumber | 5 | Rosewood Lumber | Client-crafted at level 43 |
-| ✅ | Rosewood Lumber | 5 | Rosewood Lumber ×3 | Client-crafted at level 43 |
+| ✅ | Rosewood Fishing Rod | 5 | Rosewood Fishing Rod |  |
+| ✅ | Rosewood Lumber | 5 | Rosewood Lumber |  |
+| ✅ | Rosewood Lumber | 5 | Rosewood Lumber ×3 |  |
 | ✅ | Silver Javelin | 5 | Silver Javelin ×12 | Client-crafted at level 40 |
 | ✅ | Spruce Lumber | 5 | Spruce Lumber | Client-crafted at level 50 |
-| ✅ | Topwater Frog | 5 | Topwater Frog ×3 | Client-crafted at level 43 |
-| ✅ | Topwater Frog | 5 | Topwater Frog ×3 | Client-crafted at level 43 |
+| ✅ | Topwater Frog | 5 | Topwater Frog ×3 |  |
+| ✅ | Topwater Frog | 5 | Topwater Frog ×3 |  |
 | ✅ | Vintage Guisarme | 5 | Vintage Guisarme | Client-crafted at level 46 |
 | ✅ | Vintage Guisarme | 5 | Vintage Guisarme | Client-crafted at level 46 |
 | ✅ | Vintage Kite Shield | 5 | Vintage Kite Shield | Client-crafted at level 50 |
@@ -360,7 +360,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Wand of Tides | 5 | Wand of Tides | Client-crafted at level 40 |
 | ✅ | Wand of Tremors | 5 | Wand of Tremors | Client-crafted at level 40 |
 | ✅ | Yew Longbow | 5 | Yew Longbow | Client-crafted at level 46 |
-| ✅ | Blessed Pavis | 6 | Blessed Pavis | Client-crafted at level 43 |
+| ✅ | Blessed Pavis | 6 | Blessed Pavis |  |
 | ✅ | Cobalt Arrow | 6 | Cobalt Arrow ×333 | Client-crafted at level 46 |
 | ✅ | Crab Bow | 6 | Crab Bow | Client-crafted at level 47 |
 | ✅ | Hart Guisarme | 6 | Hart Guisarme | Client-crafted at level 47 |
@@ -384,11 +384,11 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Mahogany Pattens of the Mind (Brown) | 6 | Mahogany Pattens of the Mind (Brown) | Client-crafted at level 46 |
 | ✅ | Mahogany Pattens of the Mind (Green) | 6 | Mahogany Pattens of the Mind (Green) | Client-crafted at level 46 |
 | ✅ | Mahogany Pattens of the Mind (Red) | 6 | Mahogany Pattens of the Mind (Red) | Client-crafted at level 46 |
-| ✅ | Musked Pavis | 6 | Musked Pavis | Client-crafted at level 43 |
-| ✅ | Reinforced Pavis | 6 | Reinforced Pavis | Client-crafted at level 43 |
+| ✅ | Musked Pavis | 6 | Musked Pavis |  |
+| ✅ | Reinforced Pavis | 6 | Reinforced Pavis |  |
 | ✅ | Sarnga | 6 | Sarnga | Client-crafted at level 50 |
 | ✅ | Sarnga Limb | 6 | Sarnga Limb | Client-crafted at level 50 |
-| ✅ | Spiked Pavis | 6 | Spiked Pavis | Client-crafted at level 43 |
+| ✅ | Spiked Pavis | 6 | Spiked Pavis |  |
 | ✅ | Spruce Pattens | 6 | Spruce Pattens | Client-crafted at level 50 |
 | ✅ | Treated Spruce Lumber | 6 | Treated Spruce Lumber | Client-crafted at level 50 |
 | ✅ | Wand of Flames | 6 | Wand of Flames | Client-crafted at level 46 |

@@ -1179,11 +1179,11 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Canvas Work Gloves (Blue) | 4 | Dated Canvas Work Gloves (Blue) | Client-crafted at level 31 |
 | ✅ | Dated Canvas Work Gloves (Brown) | 4 | Dated Canvas Work Gloves (Brown) | Client-crafted at level 31 |
 | ✅ | Dated Canvas Work Gloves (Pink) | 4 | Dated Canvas Work Gloves (Pink) | Client-crafted at level 31 |
-| ✅ | Dated Chef's Apron | 4 | Dated Chef's Apron | Client-crafted at level 43 |
-| ✅ | Dated Chef's Apron (Black) | 4 | Dated Chef's Apron (Black) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Apron (Green) | 4 | Dated Chef's Apron (Green) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Apron (Red) | 4 | Dated Chef's Apron (Red) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Apron (Yellow) | 4 | Dated Chef's Apron (Yellow) | Client-crafted at level 43 |
+| ✅ | Dated Chef's Apron | 4 | Dated Chef's Apron |  |
+| ✅ | Dated Chef's Apron (Black) | 4 | Dated Chef's Apron (Black) |  |
+| ✅ | Dated Chef's Apron (Green) | 4 | Dated Chef's Apron (Green) |  |
+| ✅ | Dated Chef's Apron (Red) | 4 | Dated Chef's Apron (Red) |  |
+| ✅ | Dated Chef's Apron (Yellow) | 4 | Dated Chef's Apron (Yellow) |  |
 | ✅ | Dated Cotton Sugarloaf Hat (Blue) | 4 | Dated Cotton Sugarloaf Hat (Blue) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Green) | 4 | Dated Cotton Sugarloaf Hat (Green) | Client-crafted at level 25 |
 | ✅ | Dated Cotton Sugarloaf Hat (Red) | 4 | Dated Cotton Sugarloaf Hat (Red) | Client-crafted at level 25 |
@@ -1457,18 +1457,18 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
 | ✅ | Wildfowl Fly | 4 | Wildfowl Fly ×3 | Client-crafted at level 35 |
 | ✅ | Wine-red Velveteen | 4 | Wine-red Velveteen ×3 | Client-crafted at level 33 |
-| ✅ | Woolen Yarn | 4 | Woolen Yarn | Client-crafted at level 43 |
-| ✅ | Woolen Yarn | 4 | Woolen Yarn ×3 | Client-crafted at level 43 |
+| ✅ | Woolen Yarn | 4 | Woolen Yarn |  |
+| ✅ | Woolen Yarn | 4 | Woolen Yarn ×3 |  |
 | ✅ | Dated Bowman's Tunic | 5 | Dated Bowman's Tunic | Client-crafted at level 39 |
 | ✅ | Dated Bowman's Tunic (Black) | 5 | Dated Bowman's Tunic (Black) | Client-crafted at level 40 |
 | ✅ | Dated Bowman's Tunic (Green) | 5 | Dated Bowman's Tunic (Green) | Client-crafted at level 39 |
 | ✅ | Dated Bowman's Tunic (Red) | 5 | Dated Bowman's Tunic (Red) | Client-crafted at level 39 |
 | ✅ | Dated Bowman's Tunic (Yellow) | 5 | Dated Bowman's Tunic (Yellow) | Client-crafted at level 39 |
-| ✅ | Dated Chef's Hat | 5 | Dated Chef's Hat | Client-crafted at level 43 |
-| ✅ | Dated Chef's Hat (Black) | 5 | Dated Chef's Hat (Black) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Hat (Green) | 5 | Dated Chef's Hat (Green) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Hat (Red) | 5 | Dated Chef's Hat (Red) | Client-crafted at level 43 |
-| ✅ | Dated Chef's Hat (Yellow) | 5 | Dated Chef's Hat (Yellow) | Client-crafted at level 43 |
+| ✅ | Dated Chef's Hat | 5 | Dated Chef's Hat |  |
+| ✅ | Dated Chef's Hat (Black) | 5 | Dated Chef's Hat (Black) |  |
+| ✅ | Dated Chef's Hat (Green) | 5 | Dated Chef's Hat (Green) |  |
+| ✅ | Dated Chef's Hat (Red) | 5 | Dated Chef's Hat (Red) |  |
+| ✅ | Dated Chef's Hat (Yellow) | 5 | Dated Chef's Hat (Yellow) |  |
 | ✅ | Dated Linen Bottom | 5 | Dated Linen Bottom | Client-crafted at level 50 |
 | ✅ | Dated Linen Bottom (Blue) | 5 | Dated Linen Bottom (Blue) | Client-crafted at level 50 |
 | ✅ | Dated Linen Bottom (Brown) | 5 | Dated Linen Bottom (Brown) | Client-crafted at level 50 |
@@ -1632,22 +1632,22 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Deerstalker of Piety (Blue) | 5 | Linen Deerstalker of Piety (Blue) | Client-crafted at level 42 |
 | ✅ | Linen Deerstalker of Piety (Brown) | 5 | Linen Deerstalker of Piety (Brown) | Client-crafted at level 42 |
 | ✅ | Linen Deerstalker of Piety (Yellow) | 5 | Linen Deerstalker of Piety (Yellow) | Client-crafted at level 42 |
-| ✅ | Linen Doublet | 5 | Linen Doublet | Client-crafted at level 43 |
-| ✅ | Linen Doublet (Blue) | 5 | Linen Doublet (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Doublet (Brown) | 5 | Linen Doublet (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Doublet (Yellow) | 5 | Linen Doublet (Yellow) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Dexterity | 5 | Linen Doublet of Dexterity | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Dexterity (Blue) | 5 | Linen Doublet of Dexterity (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Dexterity (Brown) | 5 | Linen Doublet of Dexterity (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Dexterity (Yellow) | 5 | Linen Doublet of Dexterity (Yellow) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Strength | 5 | Linen Doublet of Strength | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Strength (Blue) | 5 | Linen Doublet of Strength (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Strength (Brown) | 5 | Linen Doublet of Strength (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Strength (Yellow) | 5 | Linen Doublet of Strength (Yellow) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Vitality | 5 | Linen Doublet of Vitality | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Vitality (Blue) | 5 | Linen Doublet of Vitality (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Vitality (Brown) | 5 | Linen Doublet of Vitality (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Doublet of Vitality (Yellow) | 5 | Linen Doublet of Vitality (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Doublet | 5 | Linen Doublet |  |
+| ✅ | Linen Doublet (Blue) | 5 | Linen Doublet (Blue) |  |
+| ✅ | Linen Doublet (Brown) | 5 | Linen Doublet (Brown) |  |
+| ✅ | Linen Doublet (Yellow) | 5 | Linen Doublet (Yellow) |  |
+| ✅ | Linen Doublet of Dexterity | 5 | Linen Doublet of Dexterity |  |
+| ✅ | Linen Doublet of Dexterity (Blue) | 5 | Linen Doublet of Dexterity (Blue) |  |
+| ✅ | Linen Doublet of Dexterity (Brown) | 5 | Linen Doublet of Dexterity (Brown) |  |
+| ✅ | Linen Doublet of Dexterity (Yellow) | 5 | Linen Doublet of Dexterity (Yellow) |  |
+| ✅ | Linen Doublet of Strength | 5 | Linen Doublet of Strength |  |
+| ✅ | Linen Doublet of Strength (Blue) | 5 | Linen Doublet of Strength (Blue) |  |
+| ✅ | Linen Doublet of Strength (Brown) | 5 | Linen Doublet of Strength (Brown) |  |
+| ✅ | Linen Doublet of Strength (Yellow) | 5 | Linen Doublet of Strength (Yellow) |  |
+| ✅ | Linen Doublet of Vitality | 5 | Linen Doublet of Vitality |  |
+| ✅ | Linen Doublet of Vitality (Blue) | 5 | Linen Doublet of Vitality (Blue) |  |
+| ✅ | Linen Doublet of Vitality (Brown) | 5 | Linen Doublet of Vitality (Brown) |  |
+| ✅ | Linen Doublet of Vitality (Yellow) | 5 | Linen Doublet of Vitality (Yellow) |  |
 | ✅ | Linen Fent | 5 | Linen Fent ×12 | Client-crafted at level 40 |
 | ✅ | Linen Gaiters | 5 | Linen Gaiters | Client-crafted at level 38 |
 | ✅ | Linen Gaiters (Blue) | 5 | Linen Gaiters (Blue) | Client-crafted at level 38 |
@@ -1668,19 +1668,19 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Slops | 5 | Linen Slops | Client-crafted at level 42 |
 | ✅ | Linen Slops (Blue) | 5 | Linen Slops (Blue) | Client-crafted at level 42 |
 | ✅ | Linen Slops (Brown) | 5 | Linen Slops (Brown) | Client-crafted at level 42 |
-| ✅ | Linen Slops (Yellow) | 5 | Linen Slops (Yellow) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Strength | 5 | Linen Slops of Strength | Client-crafted at level 43 |
-| ✅ | Linen Slops of Strength (Blue) | 5 | Linen Slops of Strength (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Strength (Brown) | 5 | Linen Slops of Strength (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Strength (Yellow) | 5 | Linen Slops of Strength (Yellow) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Vitality | 5 | Linen Slops of Vitality | Client-crafted at level 43 |
-| ✅ | Linen Slops of Vitality (Blue) | 5 | Linen Slops of Vitality (Blue) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Vitality (Brown) | 5 | Linen Slops of Vitality (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Slops of Vitality (Yellow) | 5 | Linen Slops of Vitality (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Slops (Yellow) | 5 | Linen Slops (Yellow) |  |
+| ✅ | Linen Slops of Strength | 5 | Linen Slops of Strength |  |
+| ✅ | Linen Slops of Strength (Blue) | 5 | Linen Slops of Strength (Blue) |  |
+| ✅ | Linen Slops of Strength (Brown) | 5 | Linen Slops of Strength (Brown) |  |
+| ✅ | Linen Slops of Strength (Yellow) | 5 | Linen Slops of Strength (Yellow) |  |
+| ✅ | Linen Slops of Vitality | 5 | Linen Slops of Vitality |  |
+| ✅ | Linen Slops of Vitality (Blue) | 5 | Linen Slops of Vitality (Blue) |  |
+| ✅ | Linen Slops of Vitality (Brown) | 5 | Linen Slops of Vitality (Brown) |  |
+| ✅ | Linen Slops of Vitality (Yellow) | 5 | Linen Slops of Vitality (Yellow) |  |
 | ✅ | Linen Slops of the Mind | 5 | Linen Slops of the Mind | Client-crafted at level 42 |
 | ✅ | Linen Slops of the Mind (Blue) | 5 | Linen Slops of the Mind (Blue) | Client-crafted at level 42 |
-| ✅ | Linen Slops of the Mind (Brown) | 5 | Linen Slops of the Mind (Brown) | Client-crafted at level 43 |
-| ✅ | Linen Slops of the Mind (Yellow) | 5 | Linen Slops of the Mind (Yellow) | Client-crafted at level 43 |
+| ✅ | Linen Slops of the Mind (Brown) | 5 | Linen Slops of the Mind (Brown) |  |
+| ✅ | Linen Slops of the Mind (Yellow) | 5 | Linen Slops of the Mind (Yellow) |  |
 | ✅ | Linen Smock | 5 | Linen Smock | Client-crafted at level 42 |
 | ✅ | Linen Smock (Blue) | 5 | Linen Smock (Blue) | Client-crafted at level 42 |
 | ✅ | Linen Smock (Brown) | 5 | Linen Smock (Brown) | Client-crafted at level 42 |
@@ -1811,22 +1811,22 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Deerstalker of Piety (Red) | 5 | Woolen Deerstalker of Piety (Red) | Client-crafted at level 46 |
 | ✅ | Woolen Gaskins | 5 | Woolen Gaskins | Client-crafted at level 45 |
 | ✅ | Woolen Gaskins (Purple) | 5 | Woolen Gaskins (Purple) | Client-crafted at level 45 |
-| ✅ | Woolen Gown | 5 | Woolen Gown | Client-crafted at level 43 |
-| ✅ | Woolen Gown (Black) | 5 | Woolen Gown (Black) | Client-crafted at level 43 |
-| ✅ | Woolen Gown (Grey) | 5 | Woolen Gown (Grey) | Client-crafted at level 43 |
-| ✅ | Woolen Gown (Purple) | 5 | Woolen Gown (Purple) | Client-crafted at level 43 |
-| ✅ | Woolen Gown of Intelligence | 5 | Woolen Gown of Intelligence | Client-crafted at level 43 |
-| ✅ | Woolen Gown of Intelligence (Black) | 5 | Woolen Gown of Intelligence (Black) | Client-crafted at level 43 |
-| ✅ | Woolen Gown of Intelligence (Grey) | 5 | Woolen Gown of Intelligence (Grey) | Client-crafted at level 43 |
-| ✅ | Woolen Gown of Intelligence (Purple) | 5 | Woolen Gown of Intelligence (Purple) | Client-crafted at level 43 |
+| ✅ | Woolen Gown | 5 | Woolen Gown |  |
+| ✅ | Woolen Gown (Black) | 5 | Woolen Gown (Black) |  |
+| ✅ | Woolen Gown (Grey) | 5 | Woolen Gown (Grey) |  |
+| ✅ | Woolen Gown (Purple) | 5 | Woolen Gown (Purple) |  |
+| ✅ | Woolen Gown of Intelligence | 5 | Woolen Gown of Intelligence |  |
+| ✅ | Woolen Gown of Intelligence (Black) | 5 | Woolen Gown of Intelligence (Black) |  |
+| ✅ | Woolen Gown of Intelligence (Grey) | 5 | Woolen Gown of Intelligence (Grey) |  |
+| ✅ | Woolen Gown of Intelligence (Purple) | 5 | Woolen Gown of Intelligence (Purple) |  |
 | ✅ | Woolen Gown of Vitality | 5 | Woolen Gown of Vitality | Client-crafted at level 44 |
 | ✅ | Woolen Gown of Vitality (Black) | 5 | Woolen Gown of Vitality (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Gown of Vitality (Grey) | 5 | Woolen Gown of Vitality (Grey) | Client-crafted at level 44 |
 | ✅ | Woolen Gown of Vitality (Purple) | 5 | Woolen Gown of Vitality (Purple) | Client-crafted at level 44 |
-| ✅ | Woolen Gown of the Mind | 5 | Woolen Gown of the Mind | Client-crafted at level 43 |
-| ✅ | Woolen Gown of the Mind (Black) | 5 | Woolen Gown of the Mind (Black) | Client-crafted at level 43 |
-| ✅ | Woolen Gown of the Mind (Grey) | 5 | Woolen Gown of the Mind (Grey) | Client-crafted at level 43 |
-| ✅ | Woolen Gown of the Mind (Purple) | 5 | Woolen Gown of the Mind (Purple) | Client-crafted at level 43 |
+| ✅ | Woolen Gown of the Mind | 5 | Woolen Gown of the Mind |  |
+| ✅ | Woolen Gown of the Mind (Black) | 5 | Woolen Gown of the Mind (Black) |  |
+| ✅ | Woolen Gown of the Mind (Grey) | 5 | Woolen Gown of the Mind (Grey) |  |
+| ✅ | Woolen Gown of the Mind (Purple) | 5 | Woolen Gown of the Mind (Purple) |  |
 | ✅ | Woolen Halfgloves | 5 | Woolen Halfgloves | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves (Black) | 5 | Woolen Halfgloves (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves (Grey) | 5 | Woolen Halfgloves (Grey) | Client-crafted at level 44 |

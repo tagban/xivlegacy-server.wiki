@@ -175,28 +175,28 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Celata | 3 | Vintage Celata | Client-crafted at level 30 |
 | ✅ | Vintage Celata | 3 | Vintage Celata | Client-crafted at level 30 |
 | ✅ | Bull Hoplon | 4 | Bull Hoplon | Client-crafted at level 30 |
-| ✅ | Cobalt Ingot | 4 | Cobalt Ingot | Client-crafted at level 43 |
-| ✅ | Cobalt Ingot | 4 | Cobalt Ingot ×3 | Client-crafted at level 43 |
+| ✅ | Cobalt Ingot | 4 | Cobalt Ingot |  |
+| ✅ | Cobalt Ingot | 4 | Cobalt Ingot ×3 |  |
 | ✅ | Darksilver Buckle | 4 | Darksilver Buckle ×12 | Client-crafted at level 27 |
 | ✅ | Darksilver Square | 4 | Darksilver Square ×12 | Client-crafted at level 27 |
-| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
-| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
-| ✅ | Darksteel Nugget | 4 | Darksteel Nugget | Client-crafted at level 43 |
-| ✅ | Dated Armored Caligae | 4 | Dated Armored Caligae | Client-crafted at level 43 |
-| ✅ | Dated Armored Caligae (Black) | 4 | Dated Armored Caligae (Black) | Client-crafted at level 43 |
-| ✅ | Dated Armored Caligae (Green) | 4 | Dated Armored Caligae (Green) | Client-crafted at level 43 |
-| ✅ | Dated Armored Caligae (Ochre) | 4 | Dated Armored Caligae (Ochre) | Client-crafted at level 43 |
-| ✅ | Dated Armored Caligae (Red) | 4 | Dated Armored Caligae (Red) | Client-crafted at level 43 |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget |  |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget |  |
+| ✅ | Darksteel Nugget | 4 | Darksteel Nugget |  |
+| ✅ | Dated Armored Caligae | 4 | Dated Armored Caligae |  |
+| ✅ | Dated Armored Caligae (Black) | 4 | Dated Armored Caligae (Black) |  |
+| ✅ | Dated Armored Caligae (Green) | 4 | Dated Armored Caligae (Green) |  |
+| ✅ | Dated Armored Caligae (Ochre) | 4 | Dated Armored Caligae (Ochre) |  |
+| ✅ | Dated Armored Caligae (Red) | 4 | Dated Armored Caligae (Red) |  |
 | ✅ | Dated Bronze Elmo | 4 | Dated Bronze Elmo | Client-crafted at level 20 |
-| ✅ | Dated Cavalry Chain Coif | 4 | Dated Cavalry Chain Coif | Client-crafted at level 43 |
-| ✅ | Dated Cavalry Chain Coif (Black) | 4 | Dated Cavalry Chain Coif (Black) | Client-crafted at level 43 |
-| ✅ | Dated Cavalry Chain Coif (Green) | 4 | Dated Cavalry Chain Coif (Green) | Client-crafted at level 43 |
-| ✅ | Dated Cavalry Chain Coif (Ochre) | 4 | Dated Cavalry Chain Coif (Ochre) | Client-crafted at level 43 |
-| ✅ | Dated Cavalry Chain Coif (Red) | 4 | Dated Cavalry Chain Coif (Red) | Client-crafted at level 43 |
+| ✅ | Dated Cavalry Chain Coif | 4 | Dated Cavalry Chain Coif |  |
+| ✅ | Dated Cavalry Chain Coif (Black) | 4 | Dated Cavalry Chain Coif (Black) |  |
+| ✅ | Dated Cavalry Chain Coif (Green) | 4 | Dated Cavalry Chain Coif (Green) |  |
+| ✅ | Dated Cavalry Chain Coif (Ochre) | 4 | Dated Cavalry Chain Coif (Ochre) |  |
+| ✅ | Dated Cavalry Chain Coif (Red) | 4 | Dated Cavalry Chain Coif (Red) |  |
 | ✅ | Dated Conical Alembic | 4 | Dated Conical Alembic | Client-crafted at level 31 |
-| ✅ | Dated Iron Celata | 4 | Dated Iron Celata | Client-crafted at level 43 |
-| ✅ | Dated Iron Celata (Brown) | 4 | Dated Iron Celata (Brown) | Client-crafted at level 43 |
-| ✅ | Dated Iron Celata (Green) | 4 | Dated Iron Celata (Green) | Client-crafted at level 43 |
+| ✅ | Dated Iron Celata | 4 | Dated Iron Celata |  |
+| ✅ | Dated Iron Celata (Brown) | 4 | Dated Iron Celata (Brown) |  |
+| ✅ | Dated Iron Celata (Green) | 4 | Dated Iron Celata (Green) |  |
 | ✅ | Dated Iron Frypan | 4 | Dated Iron Frypan | Client-crafted at level 31 |
 | ✅ | Dated Iron Haubergeon | 4 | Dated Iron Haubergeon | Client-crafted at level 37 |
 | ✅ | Dated Iron Haubergeon (Auburn) | 4 | Dated Iron Haubergeon (Auburn) | Client-crafted at level 37 |
@@ -205,9 +205,9 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Iron Haubergeon (Pink) | 4 | Dated Iron Haubergeon (Pink) | Client-crafted at level 37 |
 | ✅ | Dated Iron Mortar | 4 | Dated Iron Mortar | Client-crafted at level 27 |
 | ✅ | Dated Iron Pelta | 4 | Dated Iron Pelta | Client-crafted at level 37 |
-| ✅ | Dated Iron Plate Belt | 4 | Dated Iron Plate Belt | Client-crafted at level 43 |
-| ✅ | Dated Iron Plate Belt (Brown) | 4 | Dated Iron Plate Belt (Brown) | Client-crafted at level 43 |
-| ✅ | Dated Iron Plate Belt (Green) | 4 | Dated Iron Plate Belt (Green) | Client-crafted at level 43 |
+| ✅ | Dated Iron Plate Belt | 4 | Dated Iron Plate Belt |  |
+| ✅ | Dated Iron Plate Belt (Brown) | 4 | Dated Iron Plate Belt (Brown) |  |
+| ✅ | Dated Iron Plate Belt (Green) | 4 | Dated Iron Plate Belt (Green) |  |
 | ✅ | Dated Iron Sallet | 4 | Dated Iron Sallet | Client-crafted at level 34 |
 | ✅ | Dated Iron Scutum | 4 | Dated Iron Scutum | Client-crafted at level 37 |
 | ✅ | Dated Iron Sollerets | 4 | Dated Iron Sollerets | Client-crafted at level 37 |
@@ -218,10 +218,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Mercenary's Chainmail (Green) | 4 | Dated Mercenary's Chainmail (Green) | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Red) | 4 | Dated Mercenary's Chainmail (Red) | Client-crafted at level 31 |
 | ✅ | Dated Mercenary's Chainmail (Yellow) | 4 | Dated Mercenary's Chainmail (Yellow) | Client-crafted at level 31 |
-| ✅ | Dated Reinforced Iron Mitt Gauntlets | 4 | Dated Reinforced Iron Mitt Gauntlets | Client-crafted at level 43 |
-| ✅ | Electrum Plate | 4 | Electrum Plate | Client-crafted at level 43 |
-| ✅ | Electrum Square | 4 | Electrum Square ×12 | Client-crafted at level 43 |
-| ✅ | Electrum Wire | 4 | Electrum Wire ×12 | Client-crafted at level 43 |
+| ✅ | Dated Reinforced Iron Mitt Gauntlets | 4 | Dated Reinforced Iron Mitt Gauntlets |  |
+| ✅ | Electrum Plate | 4 | Electrum Plate |  |
+| ✅ | Electrum Square | 4 | Electrum Square ×12 |  |
+| ✅ | Electrum Wire | 4 | Electrum Wire ×12 |  |
 | ✅ | Iron Barbut Visor | 4 | Iron Barbut Visor | Client-crafted at level 21 |
 | ✅ | Iron Celata Visor | 4 | Iron Celata Visor | Client-crafted at level 20 |
 | ✅ | Mythril Ingot | 4 | Mythril Ingot | Client-crafted at level 40 |
@@ -254,11 +254,11 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Bladed Lantern Shield | 5 | Bladed Lantern Shield | Client-crafted at level 37 |
 | ✅ | Cobalt Elmo | 5 | Cobalt Elmo | Client-crafted at level 44 |
 | ✅ | Cobalt Elmo (Red) | 5 | Cobalt Elmo (Red) | Client-crafted at level 44 |
-| ✅ | Cobalt Plate | 5 | Cobalt Plate | Client-crafted at level 43 |
-| ✅ | Cobalt Plate | 5 | Cobalt Plate ×3 | Client-crafted at level 43 |
-| ✅ | Cobalt Rings | 5 | Cobalt Rings | Client-crafted at level 43 |
-| ✅ | Cobalt Rings | 5 | Cobalt Rings ×3 | Client-crafted at level 43 |
-| ✅ | Cobalt Rivets | 5 | Cobalt Rivets ×3 | Client-crafted at level 43 |
+| ✅ | Cobalt Plate | 5 | Cobalt Plate |  |
+| ✅ | Cobalt Plate | 5 | Cobalt Plate ×3 |  |
+| ✅ | Cobalt Rings | 5 | Cobalt Rings |  |
+| ✅ | Cobalt Rings | 5 | Cobalt Rings ×3 |  |
+| ✅ | Cobalt Rivets | 5 | Cobalt Rivets ×3 |  |
 | ✅ | Cobalt-plated Jackboots | 5 | Cobalt-plated Jackboots | Client-crafted at level 44 |
 | ✅ | Cobalt-plated Jackboots (Blue) | 5 | Cobalt-plated Jackboots (Blue) | Client-crafted at level 44 |
 | ✅ | Cobalt-plated Jackboots (Red) | 5 | Cobalt-plated Jackboots (Red) | Client-crafted at level 44 |
@@ -285,7 +285,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Cavalry Sollerets (Green) | 5 | Dated Cavalry Sollerets (Green) | Client-crafted at level 47 |
 | ✅ | Dated Cavalry Sollerets (Ochre) | 5 | Dated Cavalry Sollerets (Ochre) | Client-crafted at level 47 |
 | ✅ | Dated Cavalry Sollerets (Red) | 5 | Dated Cavalry Sollerets (Red) | Client-crafted at level 47 |
-| ✅ | Dated Iron Assault Sallet | 5 | Dated Iron Assault Sallet | Client-crafted at level 43 |
+| ✅ | Dated Iron Assault Sallet | 5 | Dated Iron Assault Sallet |  |
 | ✅ | Dated Iron Cuirass | 5 | Dated Iron Cuirass | Client-crafted at level 47 |
 | ✅ | Dated Iron Cuirass (Brown) | 5 | Dated Iron Cuirass (Brown) | Client-crafted at level 47 |
 | ✅ | Dated Iron Cuirass (Green) | 5 | Dated Iron Cuirass (Green) | Client-crafted at level 47 |
@@ -300,7 +300,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Steel Mortar | 5 | Dated Steel Mortar | Client-crafted at level 37 |
 | ✅ | Dated Steel Skillet | 5 | Dated Steel Skillet | Client-crafted at level 37 |
 | ✅ | Dated Thermal Alembic | 5 | Dated Thermal Alembic | Client-crafted at level 47 |
-| ✅ | Dated Visored Barbut | 5 | Dated Visored Barbut | Client-crafted at level 43 |
+| ✅ | Dated Visored Barbut | 5 | Dated Visored Barbut |  |
 | ✅ | Electrum Buckle | 5 | Electrum Buckle ×12 | Client-crafted at level 40 |
 | ✅ | Horn Scale Mail | 5 | Horn Scale Mail | Client-crafted at level 40 |
 | ✅ | Horn Scale Mail (White) | 5 | Horn Scale Mail (White) | Client-crafted at level 40 |
@@ -317,16 +317,16 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Mosshorn Scale Mail | 5 | Mosshorn Scale Mail | Client-crafted at level 47 |
 | ✅ | Mythril Alembic | 5 | Mythril Alembic | Client-crafted at level 37 |
 | ✅ | Mythril Barbut | 5 | Mythril Barbut | Client-crafted at level 40 |
-| ✅ | Mythril Buckle | 5 | Mythril Buckle ×12 | Client-crafted at level 43 |
-| ✅ | Mythril Chain Coif | 5 | Mythril Chain Coif | Client-crafted at level 43 |
-| ✅ | Mythril Chain Coif (Black) | 5 | Mythril Chain Coif (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Buckle | 5 | Mythril Buckle ×12 |  |
+| ✅ | Mythril Chain Coif | 5 | Mythril Chain Coif |  |
+| ✅ | Mythril Chain Coif (Black) | 5 | Mythril Chain Coif (Black) |  |
 | ✅ | Mythril Elmo | 5 | Mythril Elmo | Client-crafted at level 40 |
-| ✅ | Mythril Haubergeon | 5 | Mythril Haubergeon | Client-crafted at level 43 |
-| ✅ | Mythril Haubergeon (Black) | 5 | Mythril Haubergeon (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Haubergeon | 5 | Mythril Haubergeon |  |
+| ✅ | Mythril Haubergeon (Black) | 5 | Mythril Haubergeon (Black) |  |
 | ✅ | Mythril Mesail | 5 | Mythril Mesail | Client-crafted at level 40 |
 | ✅ | Mythril Mitt Gauntlets | 5 | Mythril Mitt Gauntlets | Client-crafted at level 40 |
-| ✅ | Mythril Sollerets | 5 | Mythril Sollerets | Client-crafted at level 43 |
-| ✅ | Mythril Sollerets (Black) | 5 | Mythril Sollerets (Black) | Client-crafted at level 43 |
+| ✅ | Mythril Sollerets | 5 | Mythril Sollerets |  |
+| ✅ | Mythril Sollerets (Black) | 5 | Mythril Sollerets (Black) |  |
 | ✅ | Mythril Square | 5 | Mythril Square ×12 | Client-crafted at level 40 |
 | ✅ | Mythril Vambraces | 5 | Mythril Vambraces | Client-crafted at level 40 |
 | ✅ | Mythril Vambraces (Red) | 5 | Mythril Vambraces (Red) | Client-crafted at level 40 |
@@ -335,7 +335,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Mythril-plated Caligae (Brown) | 5 | Mythril-plated Caligae (Brown) | Client-crafted at level 40 |
 | ✅ | Mythril-plated Jackboots | 5 | Mythril-plated Jackboots | Client-crafted at level 40 |
 | ✅ | Mythril-plated Jackboots (White) | 5 | Mythril-plated Jackboots (White) | Client-crafted at level 40 |
-| ✅ | Reinforced Mythril Elmo | 5 | Reinforced Mythril Elmo | Client-crafted at level 43 |
+| ✅ | Reinforced Mythril Elmo | 5 | Reinforced Mythril Elmo |  |
 | ✅ | Steel Celata | 5 | Steel Celata | Client-crafted at level 48 |
 | ✅ | Steel Celata (Blue) | 5 | Steel Celata (Blue) | Client-crafted at level 37 |
 | ✅ | Steel Cuirass | 5 | Steel Cuirass | Client-crafted at level 37 |
