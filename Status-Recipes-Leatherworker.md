@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-760 of 1053 working.
+800 of 1053 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -554,6 +554,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Cotton Trunks (Green) | 4 | Cotton Trunks (Green) | Client-crafted at level 24 |
 | ✅ | Cotton Trunks (Yellow) | 4 | Cotton Trunks (Yellow) | Client-crafted at level 24 |
 | ✅ | Dark Brown Toad Leather | 4 | Dark Brown Toad Leather ×4 | Client-crafted at level 28 |
+| ✅ | Dated Blue Coral Wristbands | 4 | Dated Blue Coral Wristbands | Client-crafted at level 39 |
+| ✅ | Dated Blue Coral Wristbands (Black) | 4 | Dated Blue Coral Wristbands (Black) | Client-crafted at level 39 |
+| ✅ | Dated Blue Coral Wristbands (Yellow) | 4 | Dated Blue Coral Wristbands (Yellow) | Client-crafted at level 39 |
 | ✅ | Dated Bowyer's Bracers | 4 | Dated Bowyer's Bracers | Client-crafted at level 37 |
 | ✅ | Dated Bowyer's Bracers (Black) | 4 | Dated Bowyer's Bracers (Black) | Client-crafted at level 37 |
 | ✅ | Dated Bowyer's Bracers (Green) | 4 | Dated Bowyer's Bracers (Green) | Client-crafted at level 37 |
@@ -622,6 +625,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Vambraces (Green) | 4 | Dated Leather Vambraces (Green) | Client-crafted at level 31 |
 | ✅ | Dated Leather Vambraces (Ochre) | 4 | Dated Leather Vambraces (Ochre) | Client-crafted at level 31 |
 | ✅ | Dated Leather Vambraces (Red) | 4 | Dated Leather Vambraces (Red) | Client-crafted at level 31 |
+| ✅ | Dated Padded Leather Duckbills | 4 | Dated Padded Leather Duckbills | Client-crafted at level 39 |
+| ✅ | Dated Padded Leather Duckbills (Black) | 4 | Dated Padded Leather Duckbills (Black) | Client-crafted at level 39 |
+| ✅ | Dated Padded Leather Duckbills (Green) | 4 | Dated Padded Leather Duckbills (Green) | Client-crafted at level 39 |
+| ✅ | Dated Padded Leather Duckbills (Ochre) | 4 | Dated Padded Leather Duckbills (Ochre) | Client-crafted at level 39 |
+| ✅ | Dated Padded Leather Duckbills (Red) | 4 | Dated Padded Leather Duckbills (Red) | Client-crafted at level 39 |
 | ✅ | Dated Scouting Jacket (Black) | 4 | Dated Scouting Jacket (Black) | Client-crafted at level 35 |
 | ✅ | Dated Scouting Jacket (Green) | 4 | Dated Scouting Jacket (Green) | Client-crafted at level 36 |
 | ✅ | Dated Scouting Jacket (Ochre) | 4 | Dated Scouting Jacket (Ochre) | Client-crafted at level 35 |
@@ -646,6 +654,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated White Coral Wristbands | 4 | Dated White Coral Wristbands | Client-crafted at level 36 |
 | ✅ | Dated White Coral Wristbands (Black) | 4 | Dated White Coral Wristbands (Black) | Client-crafted at level 36 |
 | ✅ | Dated White Coral Wristbands (Yellow) | 4 | Dated White Coral Wristbands (Yellow) | Client-crafted at level 36 |
+| ✅ | Dated Wrapped Crowsbeak Hammer | 4 | Dated Wrapped Crowsbeak Hammer | Client-crafted at level 42 |
 | ✅ | Dodoskin Cesti Covers | 4 | Dodoskin Cesti Covers | Client-crafted at level 23 |
 | ✅ | Fingerless Boarskin Gloves | 4 | Fingerless Boarskin Gloves | Client-crafted at level 35 |
 | ✅ | Fingerless Boarskin Gloves (Green) | 4 | Fingerless Boarskin Gloves (Green) | Client-crafted at level 35 |
@@ -718,6 +727,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Leather Skirt (Red) | 5 | Dated Leather Skirt (Red) | Client-crafted at level 36 |
 | ✅ | Dated Leather Subligar (Black) | 5 | Dated Leather Subligar (Black) | Client-crafted at level 32 |
 | ✅ | Dated Leather Subligar (Green) | 5 | Dated Leather Subligar (Green) | Client-crafted at level 32 |
+| ✅ | Dated Plumed Iron Hatchet | 5 | Dated Plumed Iron Hatchet | Client-crafted at level 42 |
 | ✅ | Dated Safari Belt | 5 | Dated Safari Belt | Client-crafted at level 37 |
 | ✅ | Dated Tarred Leather Thighboots | 5 | Dated Tarred Leather Thighboots | Client-crafted at level 36 |
 | ✅ | Dated Thick Smithy's Gloves | 5 | Dated Thick Smithy's Gloves | Client-crafted at level 36 |
@@ -747,6 +757,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Hose (Yellow) | 5 | Dated Velveteen Hose (Yellow) | Client-crafted at level 31 |
 | ✅ | Dated Wrapped Ash Longbow | 5 | Dated Wrapped Ash Longbow | Client-crafted at level 37 |
 | ✅ | Dodore Leather | 5 | Dodore Leather | Client-crafted at level 37 |
+| ✅ | Fingerless Peisteskin Gloves | 5 | Fingerless Peisteskin Gloves | Client-crafted at level 38 |
+| ✅ | Fingerless Peisteskin Gloves (Blue) | 5 | Fingerless Peisteskin Gloves (Blue) | Client-crafted at level 38 |
+| ✅ | Fingerless Peisteskin Gloves (White) | 5 | Fingerless Peisteskin Gloves (White) | Client-crafted at level 38 |
+| ✅ | Fingerless Peisteskin Gloves of Slaying | 5 | Fingerless Peisteskin Gloves of Slaying | Client-crafted at level 38 |
+| ✅ | Fingerless Peisteskin Gloves of Slaying (Blue) | 5 | Fingerless Peisteskin Gloves of Slaying (Blue) | Client-crafted at level 39 |
+| ✅ | Fingerless Peisteskin Gloves of Slaying (White) | 5 | Fingerless Peisteskin Gloves of Slaying (White) | Client-crafted at level 39 |
+| ✅ | Fingerless Peisteskin Gloves of Toiling | 5 | Fingerless Peisteskin Gloves of Toiling | Client-crafted at level 39 |
+| ✅ | Fingerless Peisteskin Gloves of Toiling (Blue) | 5 | Fingerless Peisteskin Gloves of Toiling (Blue) | Client-crafted at level 39 |
+| ✅ | Fingerless Peisteskin Gloves of Toiling (White) | 5 | Fingerless Peisteskin Gloves of Toiling (White) | Client-crafted at level 39 |
 | ✅ | Fleece | 5 | Fleece ×3 | Client-crafted at level 30 |
 | ✅ | Karakul Fleece | 5 | Karakul Fleece ×3 | Client-crafted at level 38 |
 | ✅ | Light Beige Boar Leather | 5 | Light Beige Boar Leather ×4 | Client-crafted at level 30 |
@@ -760,6 +779,25 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Peisteskin Crakows | 5 | Peisteskin Crakows | Client-crafted at level 38 |
 | ✅ | Peisteskin Crakows (Blue) | 5 | Peisteskin Crakows (Blue) | Client-crafted at level 38 |
 | ✅ | Peisteskin Crakows (Red) | 5 | Peisteskin Crakows (Red) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows (White) | 5 | Peisteskin Crakows (White) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Invoking | 5 | Peisteskin Crakows of Invoking | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Invoking (Blue) | 5 | Peisteskin Crakows of Invoking (Blue) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Invoking (Red) | 5 | Peisteskin Crakows of Invoking (Red) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Invoking (White) | 5 | Peisteskin Crakows of Invoking (White) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Slaying | 5 | Peisteskin Crakows of Slaying | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Slaying (Blue) | 5 | Peisteskin Crakows of Slaying (Blue) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Slaying (Red) | 5 | Peisteskin Crakows of Slaying (Red) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Slaying (White) | 5 | Peisteskin Crakows of Slaying (White) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Toiling | 5 | Peisteskin Crakows of Toiling | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Toiling (Blue) | 5 | Peisteskin Crakows of Toiling (Blue) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Toiling (Red) | 5 | Peisteskin Crakows of Toiling (Red) | Client-crafted at level 38 |
+| ✅ | Peisteskin Crakows of Toiling (White) | 5 | Peisteskin Crakows of Toiling (White) | Client-crafted at level 38 |
+| ✅ | Peisteskin Harness | 5 | Peisteskin Harness | Client-crafted at level 42 |
+| ✅ | Peisteskin Hunting Belt | 5 | Peisteskin Hunting Belt | Client-crafted at level 42 |
+| ✅ | Peisteskin Subligar | 5 | Peisteskin Subligar | Client-crafted at level 42 |
+| ✅ | Peisteskin Subligar (Black) | 5 | Peisteskin Subligar (Black) | Client-crafted at level 42 |
+| ✅ | Raptor Leather | 5 | Raptor Leather | Client-crafted at level 39 |
+| ✅ | Raptor Leather | 5 | Raptor Leather ×3 | Client-crafted at level 39 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Rust-red Boar Leather | 5 | Rust-red Boar Leather ×4 | Client-crafted at level 30 |
 | ✅ | Storm-blue Boar Leather | 5 | Storm-blue Boar Leather ×4 | Client-crafted at level 30 |
@@ -768,15 +806,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Toadskin Vamps (Brown) | 5 | Toadskin Vamps (Brown) ×12 | Client-crafted at level 30 |
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
 | ✅ | Vintage Hose | 5 | Vintage Hose | Client-crafted at level 37 |
-| ⬜ | Dated Blue Coral Wristbands | 4 | Dated Blue Coral Wristbands |  |
-| ⬜ | Dated Blue Coral Wristbands (Black) | 4 | Dated Blue Coral Wristbands (Black) |  |
-| ⬜ | Dated Blue Coral Wristbands (Yellow) | 4 | Dated Blue Coral Wristbands (Yellow) |  |
+| ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
+| ✅ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt | Client-crafted at level 42 |
 | ⬜ | Dated Earth Brand | 4 | Dated Earth Brand |  |
-| ⬜ | Dated Padded Leather Duckbills | 4 | Dated Padded Leather Duckbills |  |
-| ⬜ | Dated Padded Leather Duckbills (Black) | 4 | Dated Padded Leather Duckbills (Black) |  |
-| ⬜ | Dated Padded Leather Duckbills (Green) | 4 | Dated Padded Leather Duckbills (Green) |  |
-| ⬜ | Dated Padded Leather Duckbills (Ochre) | 4 | Dated Padded Leather Duckbills (Ochre) |  |
-| ⬜ | Dated Padded Leather Duckbills (Red) | 4 | Dated Padded Leather Duckbills (Red) |  |
 | ⬜ | Dated Red Coral Wristbands | 4 | Dated Red Coral Wristbands |  |
 | ⬜ | Dated Red Coral Wristbands (Black) | 4 | Dated Red Coral Wristbands (Black) |  |
 | ⬜ | Dated Red Coral Wristbands (Yellow) | 4 | Dated Red Coral Wristbands (Yellow) |  |
@@ -785,7 +817,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Toadskin Workboots (Blue) | 4 | Dated Toadskin Workboots (Blue) |  |
 | ⬜ | Dated Toadskin Workboots (Brown) | 4 | Dated Toadskin Workboots (Brown) |  |
 | ⬜ | Dated Toadskin Workboots (Pink) | 4 | Dated Toadskin Workboots (Pink) |  |
-| ⬜ | Dated Wrapped Crowsbeak Hammer | 4 | Dated Wrapped Crowsbeak Hammer |  |
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
 | ⬜ | Hippogryph Leather | 4 | Hippogryph Leather |  |
@@ -865,7 +896,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Harrier's Jacket (Red) | 5 | Dated Harrier's Jacket (Red) |  |
 | ⬜ | Dated Lightning Brand | 5 | Dated Lightning Brand |  |
 | ⬜ | Dated Peiste Cesti | 5 | Dated Peiste Cesti |  |
-| ⬜ | Dated Plumed Iron Hatchet | 5 | Dated Plumed Iron Hatchet |  |
 | ⬜ | Dated Raptorskin Targe | 5 | Dated Raptorskin Targe |  |
 | ⬜ | Dated Spiked Leather Armguards (Black) | 5 | Dated Spiked Leather Armguards (Black) |  |
 | ⬜ | Dated Spiked Leather Armguards (Green) | 5 | Dated Spiked Leather Armguards (Green) |  |
@@ -890,15 +920,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dodore Doublet | 5 | Dodore Doublet |  |
 | ⬜ | Dodore Leather Doublet Back | 5 | Dodore Leather Doublet Back |  |
 | ⬜ | Dodore Leather Doublet Front | 5 | Dodore Leather Doublet Front |  |
-| ⬜ | Fingerless Peisteskin Gloves | 5 | Fingerless Peisteskin Gloves |  |
-| ⬜ | Fingerless Peisteskin Gloves (Blue) | 5 | Fingerless Peisteskin Gloves (Blue) |  |
-| ⬜ | Fingerless Peisteskin Gloves (White) | 5 | Fingerless Peisteskin Gloves (White) |  |
-| ⬜ | Fingerless Peisteskin Gloves of Slaying | 5 | Fingerless Peisteskin Gloves of Slaying |  |
-| ⬜ | Fingerless Peisteskin Gloves of Slaying (Blue) | 5 | Fingerless Peisteskin Gloves of Slaying (Blue) |  |
-| ⬜ | Fingerless Peisteskin Gloves of Slaying (White) | 5 | Fingerless Peisteskin Gloves of Slaying (White) |  |
-| ⬜ | Fingerless Peisteskin Gloves of Toiling | 5 | Fingerless Peisteskin Gloves of Toiling |  |
-| ⬜ | Fingerless Peisteskin Gloves of Toiling (Blue) | 5 | Fingerless Peisteskin Gloves of Toiling (Blue) |  |
-| ⬜ | Fingerless Peisteskin Gloves of Toiling (White) | 5 | Fingerless Peisteskin Gloves of Toiling (White) |  |
 | ⬜ | Fingerless Raptorskin Gloves | 5 | Fingerless Raptorskin Gloves |  |
 | ⬜ | Fingerless Raptorskin Gloves (Blue) | 5 | Fingerless Raptorskin Gloves (Blue) |  |
 | ⬜ | Fingerless Raptorskin Gloves (Red) | 5 | Fingerless Raptorskin Gloves (Red) |  |
@@ -917,26 +938,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Hippogryph Leather | 5 | Hippogryph Leather |  |
 | ⬜ | Militia Longboots | 5 | Militia Longboots |  |
 | ⬜ | Peiste Cesti | 5 | Peiste Cesti |  |
-| ⬜ | Peisteskin Crakows (White) | 5 | Peisteskin Crakows (White) |  |
-| ⬜ | Peisteskin Crakows of Invoking | 5 | Peisteskin Crakows of Invoking |  |
-| ⬜ | Peisteskin Crakows of Invoking (Blue) | 5 | Peisteskin Crakows of Invoking (Blue) |  |
-| ⬜ | Peisteskin Crakows of Invoking (Red) | 5 | Peisteskin Crakows of Invoking (Red) |  |
-| ⬜ | Peisteskin Crakows of Invoking (White) | 5 | Peisteskin Crakows of Invoking (White) |  |
-| ⬜ | Peisteskin Crakows of Slaying | 5 | Peisteskin Crakows of Slaying |  |
-| ⬜ | Peisteskin Crakows of Slaying (Blue) | 5 | Peisteskin Crakows of Slaying (Blue) |  |
-| ⬜ | Peisteskin Crakows of Slaying (Red) | 5 | Peisteskin Crakows of Slaying (Red) |  |
-| ⬜ | Peisteskin Crakows of Slaying (White) | 5 | Peisteskin Crakows of Slaying (White) |  |
-| ⬜ | Peisteskin Crakows of Toiling | 5 | Peisteskin Crakows of Toiling |  |
-| ⬜ | Peisteskin Crakows of Toiling (Blue) | 5 | Peisteskin Crakows of Toiling (Blue) |  |
-| ⬜ | Peisteskin Crakows of Toiling (Red) | 5 | Peisteskin Crakows of Toiling (Red) |  |
-| ⬜ | Peisteskin Crakows of Toiling (White) | 5 | Peisteskin Crakows of Toiling (White) |  |
-| ⬜ | Peisteskin Harness | 5 | Peisteskin Harness |  |
 | ⬜ | Peisteskin Harness (Black) | 5 | Peisteskin Harness (Black) |  |
-| ⬜ | Peisteskin Hunting Belt | 5 | Peisteskin Hunting Belt |  |
-| ⬜ | Peisteskin Subligar | 5 | Peisteskin Subligar |  |
-| ⬜ | Peisteskin Subligar (Black) | 5 | Peisteskin Subligar (Black) |  |
-| ⬜ | Raptor Leather | 5 | Raptor Leather |  |
-| ⬜ | Raptor Leather | 5 | Raptor Leather ×3 |  |
 | ⬜ | Raptorskin Artisan's Belt | 5 | Raptorskin Artisan's Belt |  |
 | ⬜ | Raptorskin Choker | 5 | Raptorskin Choker |  |
 | ⬜ | Raptorskin Satchel Belt | 5 | Raptorskin Satchel Belt |  |
@@ -944,8 +946,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Silver Tricorne | 5 | Silver Tricorne |  |
 | ⬜ | Uraeus Leather | 5 | Uraeus Leather |  |
-| ⬜ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt |  |
-| ⬜ | Vintage Shepherd's Belt | 5 | Vintage Shepherd's Belt |  |
 | ⬜ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves |  |
 | ⬜ | Vintage Smithy's Gloves | 5 | Vintage Smithy's Gloves |  |
 | ⬜ | Vintage Thighboots | 5 | Vintage Thighboots |  |

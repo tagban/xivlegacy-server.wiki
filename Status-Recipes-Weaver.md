@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1730 of 2118 working.
+1783 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1218,6 +1218,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Coif (Green) | 4 | Dated Velveteen Coif (Green) | Client-crafted at level 34 |
 | ✅ | Dated Velveteen Coif (Red) | 4 | Dated Velveteen Coif (Red) | Client-crafted at level 34 |
 | ✅ | Dated Velveteen Coif (Yellow) | 4 | Dated Velveteen Coif (Yellow) | Client-crafted at level 34 |
+| ✅ | Dated Velveteen Cowl | 4 | Dated Velveteen Cowl | Client-crafted at level 45 |
+| ✅ | Dated Velveteen Cowl (Black) | 4 | Dated Velveteen Cowl (Black) | Client-crafted at level 45 |
+| ✅ | Dated Velveteen Cowl (Green) | 4 | Dated Velveteen Cowl (Green) | Client-crafted at level 45 |
+| ✅ | Dated Velveteen Cowl (Red) | 4 | Dated Velveteen Cowl (Red) | Client-crafted at level 45 |
+| ✅ | Dated Velveteen Cowl (Yellow) | 4 | Dated Velveteen Cowl (Yellow) | Client-crafted at level 45 |
 | ✅ | Dated Velveteen Doublet Vest | 4 | Dated Velveteen Doublet Vest | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Doublet Vest (Black) | 4 | Dated Velveteen Doublet Vest (Black) | Client-crafted at level 35 |
 | ✅ | Dated Velveteen Doublet Vest (Green) | 4 | Dated Velveteen Doublet Vest (Green) | Client-crafted at level 35 |
@@ -1501,6 +1506,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Velveteen Turban (Yellow) | 5 | Dated Velveteen Turban (Yellow) | Client-crafted at level 38 |
 | ✅ | Deepsea-blue Linen | 5 | Deepsea-blue Linen ×3 | Client-crafted at level 40 |
 | ✅ | Floral Pink Linen | 5 | Floral Pink Linen ×3 | Client-crafted at level 40 |
+| ✅ | Karakul Yarn | 5 | Karakul Yarn ×12 | Client-crafted at level 45 |
 | ✅ | Linen Bottom | 5 | Linen Bottom | Client-crafted at level 39 |
 | ✅ | Linen Bottom (Blue) | 5 | Linen Bottom (Blue) | Client-crafted at level 39 |
 | ✅ | Linen Bottom (Brown) | 5 | Linen Bottom (Brown) | Client-crafted at level 39 |
@@ -1616,6 +1622,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Linen Wedge Cap of Gathering (Brown) | 5 | Linen Wedge Cap of Gathering (Brown) | Client-crafted at level 38 |
 | ✅ | Linen Wedge Cap of Gathering (Red) | 5 | Linen Wedge Cap of Gathering (Red) | Client-crafted at level 38 |
 | ✅ | Linen Wedge Cap of Gathering (Yellow) | 5 | Linen Wedge Cap of Gathering (Yellow) | Client-crafted at level 38 |
+| ✅ | Ranger's Hat | 5 | Ranger's Hat | Client-crafted at level 45 |
+| ✅ | Ranger's Hat (Red) | 5 | Ranger's Hat (Red) | Client-crafted at level 45 |
+| ✅ | Ranger's Tunic | 5 | Ranger's Tunic | Client-crafted at level 45 |
+| ✅ | Ranger's Tunic (Red) | 5 | Ranger's Tunic (Red) | Client-crafted at level 45 |
 | ✅ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 | Client-crafted at level 40 |
 | ✅ | Shale-brown Linen | 5 | Shale-brown Linen ×3 | Client-crafted at level 40 |
 | ✅ | Swan Fletchings | 5 | Swan Fletchings ×12 | Client-crafted at level 40 |
@@ -1633,6 +1643,22 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vintage Chef's Hat | 5 | Vintage Chef's Hat | Client-crafted at level 37 |
 | ✅ | Vulture Fletchings | 5 | Vulture Fletchings ×12 | Client-crafted at level 37 |
 | ✅ | Vulture Fly | 5 | Vulture Fly ×3 | Client-crafted at level 38 |
+| ✅ | Woolen Beret | 5 | Woolen Beret | Client-crafted at level 44 |
+| ✅ | Woolen Beret (Black) | 5 | Woolen Beret (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Beret (Grey) | 5 | Woolen Beret (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Beret (Purple) | 5 | Woolen Beret (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Dexterity | 5 | Woolen Beret of Dexterity | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Dexterity (Black) | 5 | Woolen Beret of Dexterity (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Dexterity (Grey) | 5 | Woolen Beret of Dexterity (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Dexterity (Purple) | 5 | Woolen Beret of Dexterity (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Intelligence | 5 | Woolen Beret of Intelligence | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Intelligence (Black) | 5 | Woolen Beret of Intelligence (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Intelligence (Grey) | 5 | Woolen Beret of Intelligence (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Intelligence (Purple) | 5 | Woolen Beret of Intelligence (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Vitality | 5 | Woolen Beret of Vitality | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Vitality (Black) | 5 | Woolen Beret of Vitality (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Vitality (Grey) | 5 | Woolen Beret of Vitality (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Beret of Vitality (Purple) | 5 | Woolen Beret of Vitality (Purple) | Client-crafted at level 44 |
 | ✅ | Woolen Chausses | 5 | Woolen Chausses | Client-crafted at level 44 |
 | ✅ | Woolen Chausses (Black) | 5 | Woolen Chausses (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Chausses (Grey) | 5 | Woolen Chausses (Grey) | Client-crafted at level 44 |
@@ -1658,6 +1684,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Coif of Toiling | 5 | Woolen Coif of Toiling | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Blue) | 5 | Woolen Coif of Toiling (Blue) | Client-crafted at level 41 |
 | ✅ | Woolen Coif of Toiling (Yellow) | 5 | Woolen Coif of Toiling (Yellow) | Client-crafted at level 41 |
+| ✅ | Woolen Gaskins | 5 | Woolen Gaskins | Client-crafted at level 45 |
 | ✅ | Woolen Gown | 5 | Woolen Gown | Client-crafted at level 43 |
 | ✅ | Woolen Gown (Black) | 5 | Woolen Gown (Black) | Client-crafted at level 43 |
 | ✅ | Woolen Gown (Grey) | 5 | Woolen Gown (Grey) | Client-crafted at level 43 |
@@ -1676,10 +1703,20 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Gown of the Mind (Purple) | 5 | Woolen Gown of the Mind (Purple) | Client-crafted at level 43 |
 | ✅ | Woolen Halfgloves | 5 | Woolen Halfgloves | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves (Black) | 5 | Woolen Halfgloves (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves (Grey) | 5 | Woolen Halfgloves (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves (Purple) | 5 | Woolen Halfgloves (Purple) | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves of Dexterity | 5 | Woolen Halfgloves of Dexterity | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves of Dexterity (Black) | 5 | Woolen Halfgloves of Dexterity (Black) | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves of Dexterity (Grey) | 5 | Woolen Halfgloves of Dexterity (Grey) | Client-crafted at level 44 |
 | ✅ | Woolen Halfgloves of Dexterity (Purple) | 5 | Woolen Halfgloves of Dexterity (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Intelligence | 5 | Woolen Halfgloves of Intelligence | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Intelligence (Black) | 5 | Woolen Halfgloves of Intelligence (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Intelligence (Grey) | 5 | Woolen Halfgloves of Intelligence (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Intelligence (Purple) | 5 | Woolen Halfgloves of Intelligence (Purple) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Vitality | 5 | Woolen Halfgloves of Vitality | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Vitality (Black) | 5 | Woolen Halfgloves of Vitality (Black) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Vitality (Grey) | 5 | Woolen Halfgloves of Vitality (Grey) | Client-crafted at level 44 |
+| ✅ | Woolen Halfgloves of Vitality (Purple) | 5 | Woolen Halfgloves of Vitality (Purple) | Client-crafted at level 44 |
 | ✅ | Woolen Hat | 5 | Woolen Hat | Client-crafted at level 42 |
 | ✅ | Woolen Hat (Grey) | 5 | Woolen Hat (Grey) | Client-crafted at level 42 |
 | ✅ | Woolen Hat (Purple) | 5 | Woolen Hat (Purple) | Client-crafted at level 42 |
@@ -1738,17 +1775,28 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Turban of Invoking (Grey) | 5 | Woolen Turban of Invoking (Grey) | Client-crafted at level 41 |
 | ✅ | Woolen Turban of Invoking (Purple) | 5 | Woolen Turban of Invoking (Purple) | Client-crafted at level 41 |
 | ✅ | Woolen Turban of Invoking (Red) | 5 | Woolen Turban of Invoking (Red) | Client-crafted at level 41 |
+| ✅ | Woolen Work Gloves | 5 | Woolen Work Gloves | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves (Black) | 5 | Woolen Work Gloves (Black) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves (Grey) | 5 | Woolen Work Gloves (Grey) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves (Red) | 5 | Woolen Work Gloves (Red) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Dexterity | 5 | Woolen Work Gloves of Dexterity | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Dexterity (Black) | 5 | Woolen Work Gloves of Dexterity (Black) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Dexterity (Grey) | 5 | Woolen Work Gloves of Dexterity (Grey) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Dexterity (Red) | 5 | Woolen Work Gloves of Dexterity (Red) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Strength | 5 | Woolen Work Gloves of Strength | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Strength (Black) | 5 | Woolen Work Gloves of Strength (Black) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Strength (Grey) | 5 | Woolen Work Gloves of Strength (Grey) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Strength (Red) | 5 | Woolen Work Gloves of Strength (Red) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Vitality | 5 | Woolen Work Gloves of Vitality | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Vitality (Black) | 5 | Woolen Work Gloves of Vitality (Black) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
+| ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
 | ⬜ | Dated Tarred Leather Trousers | 4 | Dated Tarred Leather Trousers |  |
 | ⬜ | Dated Tarred Leather Trousers (Auburn) | 4 | Dated Tarred Leather Trousers (Auburn) |  |
 | ⬜ | Dated Tarred Leather Trousers (Blue) | 4 | Dated Tarred Leather Trousers (Blue) |  |
 | ⬜ | Dated Tarred Leather Trousers (Brown) | 4 | Dated Tarred Leather Trousers (Brown) |  |
 | ⬜ | Dated Tarred Leather Trousers (Pink) | 4 | Dated Tarred Leather Trousers (Pink) |  |
-| ⬜ | Dated Velveteen Cowl | 4 | Dated Velveteen Cowl |  |
-| ⬜ | Dated Velveteen Cowl (Black) | 4 | Dated Velveteen Cowl (Black) |  |
-| ⬜ | Dated Velveteen Cowl (Green) | 4 | Dated Velveteen Cowl (Green) |  |
-| ⬜ | Dated Velveteen Cowl (Red) | 4 | Dated Velveteen Cowl (Red) |  |
-| ⬜ | Dated Velveteen Cowl (Yellow) | 4 | Dated Velveteen Cowl (Yellow) |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
 | ⬜ | Twinthread | 4 | Twinthread |  |
@@ -1826,17 +1874,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Robe of the Mind (Brown) | 5 | Felt Robe of the Mind (Brown) |  |
 | ⬜ | Felt Robe of the Mind (Green) | 5 | Felt Robe of the Mind (Green) |  |
 | ⬜ | Felt Robe of the Mind (Red) | 5 | Felt Robe of the Mind (Red) |  |
-| ⬜ | Karakul Yarn | 5 | Karakul Yarn ×12 |  |
 | ⬜ | Linen Coatee Body | 5 | Linen Coatee Body |  |
 | ⬜ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) |  |
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
 | ⬜ | Militia Leggings | 5 | Militia Leggings |  |
-| ⬜ | Ranger's Hat | 5 | Ranger's Hat |  |
-| ⬜ | Ranger's Hat (Red) | 5 | Ranger's Hat (Red) |  |
-| ⬜ | Ranger's Tunic | 5 | Ranger's Tunic |  |
-| ⬜ | Ranger's Tunic (Red) | 5 | Ranger's Tunic (Red) |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt |  |
 | ⬜ | Undyed Felt | 5 | Undyed Felt ×3 |  |
@@ -1849,22 +1892,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vintage Coif | 5 | Vintage Coif |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
 | ⬜ | Vintage Robe | 5 | Vintage Robe |  |
-| ⬜ | Woolen Beret | 5 | Woolen Beret |  |
-| ⬜ | Woolen Beret (Black) | 5 | Woolen Beret (Black) |  |
-| ⬜ | Woolen Beret (Grey) | 5 | Woolen Beret (Grey) |  |
-| ⬜ | Woolen Beret (Purple) | 5 | Woolen Beret (Purple) |  |
-| ⬜ | Woolen Beret of Dexterity | 5 | Woolen Beret of Dexterity |  |
-| ⬜ | Woolen Beret of Dexterity (Black) | 5 | Woolen Beret of Dexterity (Black) |  |
-| ⬜ | Woolen Beret of Dexterity (Grey) | 5 | Woolen Beret of Dexterity (Grey) |  |
-| ⬜ | Woolen Beret of Dexterity (Purple) | 5 | Woolen Beret of Dexterity (Purple) |  |
-| ⬜ | Woolen Beret of Intelligence | 5 | Woolen Beret of Intelligence |  |
-| ⬜ | Woolen Beret of Intelligence (Black) | 5 | Woolen Beret of Intelligence (Black) |  |
-| ⬜ | Woolen Beret of Intelligence (Grey) | 5 | Woolen Beret of Intelligence (Grey) |  |
-| ⬜ | Woolen Beret of Intelligence (Purple) | 5 | Woolen Beret of Intelligence (Purple) |  |
-| ⬜ | Woolen Beret of Vitality | 5 | Woolen Beret of Vitality |  |
-| ⬜ | Woolen Beret of Vitality (Black) | 5 | Woolen Beret of Vitality (Black) |  |
-| ⬜ | Woolen Beret of Vitality (Grey) | 5 | Woolen Beret of Vitality (Grey) |  |
-| ⬜ | Woolen Beret of Vitality (Purple) | 5 | Woolen Beret of Vitality (Purple) |  |
 | ⬜ | Woolen Bliaud | 5 | Woolen Bliaud |  |
 | ⬜ | Woolen Bliaud (Purple) | 5 | Woolen Bliaud (Purple) |  |
 | ⬜ | Woolen Cavalier's Hat | 5 | Woolen Cavalier's Hat |  |
@@ -1889,18 +1916,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Deerstalker of Piety (Grey) | 5 | Woolen Deerstalker of Piety (Grey) |  |
 | ⬜ | Woolen Deerstalker of Piety (Purple) | 5 | Woolen Deerstalker of Piety (Purple) |  |
 | ⬜ | Woolen Deerstalker of Piety (Red) | 5 | Woolen Deerstalker of Piety (Red) |  |
-| ⬜ | Woolen Gaskins | 5 | Woolen Gaskins |  |
 | ⬜ | Woolen Gaskins (Purple) | 5 | Woolen Gaskins (Purple) |  |
-| ⬜ | Woolen Halfgloves (Grey) | 5 | Woolen Halfgloves (Grey) |  |
-| ⬜ | Woolen Halfgloves (Purple) | 5 | Woolen Halfgloves (Purple) |  |
-| ⬜ | Woolen Halfgloves of Intelligence | 5 | Woolen Halfgloves of Intelligence |  |
-| ⬜ | Woolen Halfgloves of Intelligence (Black) | 5 | Woolen Halfgloves of Intelligence (Black) |  |
-| ⬜ | Woolen Halfgloves of Intelligence (Grey) | 5 | Woolen Halfgloves of Intelligence (Grey) |  |
-| ⬜ | Woolen Halfgloves of Intelligence (Purple) | 5 | Woolen Halfgloves of Intelligence (Purple) |  |
-| ⬜ | Woolen Halfgloves of Vitality | 5 | Woolen Halfgloves of Vitality |  |
-| ⬜ | Woolen Halfgloves of Vitality (Black) | 5 | Woolen Halfgloves of Vitality (Black) |  |
-| ⬜ | Woolen Halfgloves of Vitality (Grey) | 5 | Woolen Halfgloves of Vitality (Grey) |  |
-| ⬜ | Woolen Halfgloves of Vitality (Purple) | 5 | Woolen Halfgloves of Vitality (Purple) |  |
 | ⬜ | Woolen Smock | 5 | Woolen Smock |  |
 | ⬜ | Woolen Smock (Black) | 5 | Woolen Smock (Black) |  |
 | ⬜ | Woolen Smock (Grey) | 5 | Woolen Smock (Grey) |  |
@@ -1918,22 +1934,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Woolen Smock of the Mind (Red) | 5 | Woolen Smock of the Mind (Red) |  |
 | ⬜ | Woolen Trousers | 5 | Woolen Trousers |  |
 | ⬜ | Woolen Trousers (Purple) | 5 | Woolen Trousers (Purple) |  |
-| ⬜ | Woolen Work Gloves | 5 | Woolen Work Gloves |  |
-| ⬜ | Woolen Work Gloves (Black) | 5 | Woolen Work Gloves (Black) |  |
-| ⬜ | Woolen Work Gloves (Grey) | 5 | Woolen Work Gloves (Grey) |  |
-| ⬜ | Woolen Work Gloves (Red) | 5 | Woolen Work Gloves (Red) |  |
-| ⬜ | Woolen Work Gloves of Dexterity | 5 | Woolen Work Gloves of Dexterity |  |
-| ⬜ | Woolen Work Gloves of Dexterity (Black) | 5 | Woolen Work Gloves of Dexterity (Black) |  |
-| ⬜ | Woolen Work Gloves of Dexterity (Grey) | 5 | Woolen Work Gloves of Dexterity (Grey) |  |
-| ⬜ | Woolen Work Gloves of Dexterity (Red) | 5 | Woolen Work Gloves of Dexterity (Red) |  |
-| ⬜ | Woolen Work Gloves of Strength | 5 | Woolen Work Gloves of Strength |  |
-| ⬜ | Woolen Work Gloves of Strength (Black) | 5 | Woolen Work Gloves of Strength (Black) |  |
-| ⬜ | Woolen Work Gloves of Strength (Grey) | 5 | Woolen Work Gloves of Strength (Grey) |  |
-| ⬜ | Woolen Work Gloves of Strength (Red) | 5 | Woolen Work Gloves of Strength (Red) |  |
-| ⬜ | Woolen Work Gloves of Vitality | 5 | Woolen Work Gloves of Vitality |  |
-| ⬜ | Woolen Work Gloves of Vitality (Black) | 5 | Woolen Work Gloves of Vitality (Black) |  |
-| ⬜ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) |  |
-| ⬜ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) |  |
 | ⬜ | Blessed Decoy | 6 | Blessed Decoy |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
