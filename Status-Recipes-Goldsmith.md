@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-286 of 531 working.
+324 of 531 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -136,6 +136,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sphene | 2 | Sphene | Client-crafted at level 18 |
 | ✅ | Sunstone | 2 | Sunstone | Client-crafted at level 18 |
 | ✅ | Tiny Crown | 2 | Tiny Crown | Client-crafted at level 15 |
+| ✅ | Amethyst | 3 | Amethyst | Client-crafted at level 34 |
+| ✅ | Aquamarine | 3 | Aquamarine | Client-crafted at level 34 |
 | ✅ | Brass Dish | 3 | Brass Dish | Client-crafted at level 18 |
 | ✅ | Brass Francisca | 3 | Brass Francisca ×24 | Client-crafted at level 20 |
 | ✅ | Brass Hatchet | 3 | Brass Hatchet | Client-crafted at level 21 |
@@ -158,8 +160,12 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Cotton Bandana (Red) | 3 | Dated Cotton Bandana (Red) | Client-crafted at level 15 |
 | ✅ | Dated Cotton Bandana (Yellow) | 3 | Dated Cotton Bandana (Yellow) | Client-crafted at level 15 |
 | ✅ | Dated Danburite Choker | 3 | Dated Danburite Choker | Client-crafted at level 30 |
+| ✅ | Dated Darksilver Wristlets | 3 | Dated Darksilver Wristlets | Client-crafted at level 34 |
 | ✅ | Dated Fluorite Choker | 3 | Dated Fluorite Choker | Client-crafted at level 30 |
 | ✅ | Dated Horn Staff | 3 | Dated Horn Staff | Client-crafted at level 24 |
+| ✅ | Dated Ice Brand | 3 | Dated Ice Brand | Client-crafted at level 34 |
+| ✅ | Dated Lapis Lazuli Choker | 3 | Dated Lapis Lazuli Choker | Client-crafted at level 31 |
+| ✅ | Dated Malachite Choker | 3 | Dated Malachite Choker | Client-crafted at level 30 |
 | ✅ | Dated Plumed Pine Crook | 3 | Dated Plumed Pine Crook | Client-crafted at level 21 |
 | ✅ | Dated Silver Choker | 3 | Dated Silver Choker | Client-crafted at level 28 |
 | ✅ | Dated Silver Circlet (Amethyst) | 3 | Dated Silver Circlet (Amethyst) | Client-crafted at level 30 |
@@ -175,10 +181,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Tortoiseshell Hora | 3 | Dated Tortoiseshell Hora | Client-crafted at level 25 |
 | ✅ | Dated Weathered Spectacles (Black) | 3 | Dated Weathered Spectacles (Black) | Client-crafted at level 15 |
 | ✅ | Dated Weathered Spectacles (Green) | 3 | Dated Weathered Spectacles (Green) | Client-crafted at level 15 |
-| ✅ | Electrum Nugget | 3 | Electrum Nugget ×8 | Client-tested (Goldsmith 31-40, recipe level 35): materials and crystals used, item received, exp granted. |
+| ✅ | Electrum Nugget | 3 | Electrum Nugget ×8 | Client-crafted at level 34 |
+| ✅ | Electrum Nugget | 3 | Electrum Nugget ×12 | Client-crafted at level 34 |
+| ✅ | Electrum Nugget | 3 | Electrum Nugget ×12 | Client-crafted at level 34 |
 | ✅ | Fang Harpoon Head | 3 | Fang Harpoon Head | Client-crafted at level 19 |
 | ✅ | Fluorite Bracelets | 3 | Fluorite Bracelets | Client-crafted at level 28 |
 | ✅ | Fluorite Choker | 3 | Fluorite Choker | Client-crafted at level 28 |
+| ✅ | Garnet | 3 | Garnet | Client-crafted at level 34 |
+| ✅ | Goshenite | 3 | Goshenite | Client-crafted at level 34 |
+| ✅ | Heliodor | 3 | Heliodor | Client-crafted at level 34 |
 | ✅ | Horn Earrings | 3 | Horn Earrings | Client-crafted at level 24 |
 | ✅ | Horn Necklace | 3 | Horn Necklace | Client-crafted at level 25 |
 | ✅ | Horn Ring | 3 | Horn Ring | Client-crafted at level 28 |
@@ -191,7 +202,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Lapis Lazuli Choker | 3 | Lapis Lazuli Choker | Client-crafted at level 28 |
 | ✅ | Malachite Bracelets | 3 | Malachite Bracelets | Client-crafted at level 28 |
 | ✅ | Malachite Choker | 3 | Malachite Choker | Client-crafted at level 28 |
+| ✅ | Mythril Nugget | 3 | Mythril Nugget ×8 | Client-crafted at level 34 |
 | ✅ | Obsidian Arrowheads | 3 | Obsidian Arrowheads ×12 | Client-crafted at level 21 |
+| ✅ | Pearl | 3 | Pearl | Client-crafted at level 31 |
+| ✅ | Peridot | 3 | Peridot | Client-crafted at level 34 |
 | ✅ | Ragstone Whetstone | 3 | Ragstone Whetstone ×3 | Client-crafted at level 15 |
 | ✅ | Shell Arrowheads | 3 | Shell Arrowheads ×12 | Client-crafted at level 18 |
 | ✅ | Silver Arrowheads | 3 | Silver Arrowheads ×12 | Client-crafted at level 19 |
@@ -219,6 +233,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Silver Scepter | 3 | Silver Scepter | Client-crafted at level 28 |
 | ✅ | Silver Spectacles | 3 | Silver Spectacles | Client-crafted at level 24 |
 | ✅ | Silver Spectacles (Yellow) | 3 | Silver Spectacles (Yellow) | Client-crafted at level 24 |
+| ✅ | Silver Throwing Dagger | 3 | Silver Throwing Dagger ×12 | Client-crafted at level 34 |
 | ✅ | Silver Wristlets | 3 | Silver Wristlets | Client-crafted at level 25 |
 | ✅ | Sphene Bracelets | 3 | Sphene Bracelets | Client-crafted at level 28 |
 | ✅ | Sphene Choker | 3 | Sphene Choker | Client-crafted at level 28 |
@@ -233,6 +248,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Aldgoat Horn Bow Grip | 4 | Aldgoat Horn Bow Grip | Client-crafted at level 24 |
 | ✅ | Aldgoat Horn Sword Grip | 4 | Aldgoat Horn Sword Grip | Client-crafted at level 24 |
 | ✅ | Astral Eye | 4 | Astral Eye | Client-tested (Goldsmith 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
+| ✅ | Blue Coral Breastpin | 4 | Blue Coral Breastpin | Client-crafted at level 34 |
+| ✅ | Crabshell Hora | 4 | Crabshell Hora | Client-crafted at level 31 |
 | ✅ | Danburite Earrings | 4 | Danburite Earrings | Client-crafted at level 29 |
 | ✅ | Danburite Ring | 4 | Danburite Ring | Client-crafted at level 29 |
 | ✅ | Darksilver Crossguard | 4 | Darksilver Crossguard | Client-crafted at level 28 |
@@ -248,22 +265,35 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Canvas Bandana (Blue) | 4 | Dated Canvas Bandana (Blue) | Client-crafted at level 20 |
 | ✅ | Dated Canvas Bandana (Brown) | 4 | Dated Canvas Bandana (Brown) | Client-crafted at level 21 |
 | ✅ | Dated Canvas Bandana (Pink) | 4 | Dated Canvas Bandana (Pink) | Client-crafted at level 21 |
+| ✅ | Dated Danburite Bracelets | 4 | Dated Danburite Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Danburite Earrings | 4 | Dated Danburite Earrings | Client-crafted at level 30 |
 | ✅ | Dated Danburite Ring | 4 | Dated Danburite Ring | Client-crafted at level 30 |
+| ✅ | Dated Decorated Horn Staff | 4 | Dated Decorated Horn Staff | Client-crafted at level 34 |
 | ✅ | Dated Decorated Silver Scepter | 4 | Dated Decorated Silver Scepter | Client-crafted at level 29 |
+| ✅ | Dated Fluorite Bracelets | 4 | Dated Fluorite Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Fluorite Earrings | 4 | Dated Fluorite Earrings | Client-crafted at level 30 |
 | ✅ | Dated Fluorite Ring | 4 | Dated Fluorite Ring | Client-crafted at level 30 |
 | ✅ | Dated Iron Magnifiers (Red) | 4 | Dated Iron Magnifiers (Red) | Client-crafted at level 25 |
+| ✅ | Dated Lapis Lazuli Bracelets | 4 | Dated Lapis Lazuli Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Lapis Lazuli Earrings | 4 | Dated Lapis Lazuli Earrings | Client-crafted at level 30 |
 | ✅ | Dated Lapis Lazuli Ring | 4 | Dated Lapis Lazuli Ring | Client-crafted at level 30 |
+| ✅ | Dated Malachite Bracelets | 4 | Dated Malachite Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Malachite Earrings | 4 | Dated Malachite Earrings | Client-crafted at level 30 |
 | ✅ | Dated Malachite Ring | 4 | Dated Malachite Ring | Client-crafted at level 30 |
+| ✅ | Dated Pearl Bracelets | 4 | Dated Pearl Bracelets | Client-crafted at level 34 |
+| ✅ | Dated Pearl Earrings | 4 | Dated Pearl Earrings | Client-crafted at level 31 |
+| ✅ | Dated Pearl Ring | 4 | Dated Pearl Ring | Client-crafted at level 31 |
 | ✅ | Dated Silver Earrings | 4 | Dated Silver Earrings | Client-crafted at level 28 |
+| ✅ | Dated Silver Needle | 4 | Dated Silver Needle | Client-crafted at level 31 |
 | ✅ | Dated Silver Ring | 4 | Dated Silver Ring | Client-crafted at level 28 |
+| ✅ | Dated Sphene Bracelets | 4 | Dated Sphene Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Sphene Earrings | 4 | Dated Sphene Earrings | Client-crafted at level 30 |
 | ✅ | Dated Sphene Ring | 4 | Dated Sphene Ring | Client-crafted at level 30 |
+| ✅ | Dated Sunstone Bracelets | 4 | Dated Sunstone Bracelets | Client-crafted at level 31 |
 | ✅ | Dated Sunstone Earrings | 4 | Dated Sunstone Earrings | Client-crafted at level 29 |
 | ✅ | Dated Sunstone Ring | 4 | Dated Sunstone Ring | Client-crafted at level 30 |
+| ✅ | Decorated Buckler | 4 | Decorated Buckler | Client-crafted at level 34 |
+| ✅ | Decorated Silver Scepter | 4 | Decorated Silver Scepter | Client-crafted at level 31 |
 | ✅ | Earth Brand | 4 | Earth Brand | Client-crafted at level 29 |
 | ✅ | Eye of Earth | 4 | Eye of Earth | Client-crafted at level 19 |
 | ✅ | Eye of Fire | 4 | Eye of Fire | Client-crafted at level 19 |
@@ -279,6 +309,9 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Lapis Lazuli Ring | 4 | Lapis Lazuli Ring | Client-crafted at level 29 |
 | ✅ | Malachite Earrings | 4 | Malachite Earrings | Client-crafted at level 29 |
 | ✅ | Malachite Ring | 4 | Malachite Ring | Client-crafted at level 29 |
+| ✅ | Mythril Spectacles | 4 | Mythril Spectacles | Client-crafted at level 34 |
+| ✅ | Mythril Spectacles (Blue) | 4 | Mythril Spectacles (Blue) | Client-crafted at level 34 |
+| ✅ | Siltstone Wheel | 4 | Siltstone Wheel | Client-crafted at level 34 |
 | ✅ | Siltstone Whetstone | 4 | Siltstone Whetstone ×3 | Client-crafted at level 25 |
 | ✅ | Silver Choker | 4 | Silver Choker | Client-crafted at level 29 |
 | ✅ | Silver Goblet | 4 | Silver Goblet | Client-crafted at level 25 |
@@ -291,34 +324,21 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Sunstone Ring | 4 | Sunstone Ring | Client-crafted at level 29 |
 | ✅ | Tortoiseshell | 4 | Tortoiseshell | Client-crafted at level 28 |
 | ✅ | Tortoiseshell Harpoon Head | 4 | Tortoiseshell Harpoon Head | Client-crafted at level 29 |
+| ✅ | White Coral Arrowheads | 4 | White Coral Arrowheads ×12 | Client-crafted at level 31 |
+| ✅ | Wolf Earrings | 4 | Wolf Earrings | Client-crafted at level 34 |
 | ✅ | Yarzonshell Harpoon Butt | 4 | Yarzonshell Harpoon Butt | Client-crafted at level 29 |
+| ✅ | Dated Armored Cavalry Bow | 5 | Dated Armored Cavalry Bow | Client-crafted at level 34 |
+| ✅ | Dated Decorated Buckler | 5 | Dated Decorated Buckler | Client-crafted at level 31 |
+| ✅ | Dated Iron Preserves (Green) | 5 | Dated Iron Preserves (Green) | Client-crafted at level 34 |
 | ✅ | Dated Silver Spectacles | 5 | Dated Silver Spectacles | Client-crafted at level 30 |
 | ✅ | Dated Silver Spectacles (Yellow) | 5 | Dated Silver Spectacles (Yellow) | Client-crafted at level 30 |
-| ⬜ | Amethyst | 3 | Amethyst |  |
-| ⬜ | Aquamarine | 3 | Aquamarine |  |
-| ⬜ | Dated Darksilver Wristlets | 3 | Dated Darksilver Wristlets |  |
-| ⬜ | Dated Ice Brand | 3 | Dated Ice Brand |  |
-| ⬜ | Dated Lapis Lazuli Choker | 3 | Dated Lapis Lazuli Choker |  |
-| ⬜ | Dated Malachite Choker | 3 | Dated Malachite Choker |  |
-| ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
-| ⬜ | Electrum Nugget | 3 | Electrum Nugget ×12 |  |
-| ⬜ | Garnet | 3 | Garnet |  |
-| ⬜ | Goshenite | 3 | Goshenite |  |
-| ⬜ | Heliodor | 3 | Heliodor |  |
-| ⬜ | Mythril Nugget | 3 | Mythril Nugget ×8 |  |
-| ⬜ | Pearl | 3 | Pearl |  |
-| ⬜ | Peridot | 3 | Peridot |  |
-| ⬜ | Silver Throwing Dagger | 3 | Silver Throwing Dagger ×12 |  |
 | ⬜ | Amber | 4 | Amber |  |
 | ⬜ | Basilisk Whetstone | 4 | Basilisk Whetstone ×3 |  |
-| ⬜ | Blue Coral Breastpin | 4 | Blue Coral Breastpin |  |
-| ⬜ | Crabshell Hora | 4 | Crabshell Hora |  |
 | ⬜ | Dated Amethyst Choker | 4 | Dated Amethyst Choker |  |
 | ⬜ | Dated Aquamarine Choker | 4 | Dated Aquamarine Choker |  |
 | ⬜ | Dated Black Pearl Bracelets | 4 | Dated Black Pearl Bracelets |  |
 | ⬜ | Dated Black Pearl Earrings | 4 | Dated Black Pearl Earrings |  |
 | ⬜ | Dated Black Pearl Ring | 4 | Dated Black Pearl Ring |  |
-| ⬜ | Dated Danburite Bracelets | 4 | Dated Danburite Bracelets |  |
 | ⬜ | Dated Darksilver Circlet (Amethyst) | 4 | Dated Darksilver Circlet (Amethyst) |  |
 | ⬜ | Dated Darksilver Circlet (Aquamarine) | 4 | Dated Darksilver Circlet (Aquamarine) |  |
 | ⬜ | Dated Darksilver Circlet (Garnet) | 4 | Dated Darksilver Circlet (Garnet) |  |
@@ -327,29 +347,17 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Darksilver Circlet (Peridot) | 4 | Dated Darksilver Circlet (Peridot) |  |
 | ⬜ | Dated Darksilver Head Knife | 4 | Dated Darksilver Head Knife |  |
 | ⬜ | Dated Darksilver Ring | 4 | Dated Darksilver Ring |  |
-| ⬜ | Dated Decorated Horn Staff | 4 | Dated Decorated Horn Staff |  |
 | ⬜ | Dated Electrum Choker | 4 | Dated Electrum Choker |  |
 | ⬜ | Dated Electrum Wristlets | 4 | Dated Electrum Wristlets |  |
 | ⬜ | Dated Engraved Bhuj | 4 | Dated Engraved Bhuj |  |
 | ⬜ | Dated Fire Brand | 4 | Dated Fire Brand |  |
-| ⬜ | Dated Fluorite Bracelets | 4 | Dated Fluorite Bracelets |  |
 | ⬜ | Dated Garnet Choker | 4 | Dated Garnet Choker |  |
 | ⬜ | Dated Goshenite Choker | 4 | Dated Goshenite Choker |  |
 | ⬜ | Dated Heliodor Choker | 4 | Dated Heliodor Choker |  |
 | ⬜ | Dated Inferno Axe | 4 | Dated Inferno Axe |  |
-| ⬜ | Dated Lapis Lazuli Bracelets | 4 | Dated Lapis Lazuli Bracelets |  |
-| ⬜ | Dated Malachite Bracelets | 4 | Dated Malachite Bracelets |  |
-| ⬜ | Dated Pearl Bracelets | 4 | Dated Pearl Bracelets |  |
-| ⬜ | Dated Pearl Earrings | 4 | Dated Pearl Earrings |  |
-| ⬜ | Dated Pearl Ring | 4 | Dated Pearl Ring |  |
 | ⬜ | Dated Peridot Choker | 4 | Dated Peridot Choker |  |
-| ⬜ | Dated Silver Needle | 4 | Dated Silver Needle |  |
-| ⬜ | Dated Sphene Bracelets | 4 | Dated Sphene Bracelets |  |
-| ⬜ | Dated Sunstone Bracelets | 4 | Dated Sunstone Bracelets |  |
 | ⬜ | Dated Thousand Needle | 4 | Dated Thousand Needle |  |
-| ⬜ | Decorated Buckler | 4 | Decorated Buckler |  |
 | ⬜ | Decorated Iron Scutum | 4 | Decorated Iron Scutum |  |
-| ⬜ | Decorated Silver Scepter | 4 | Decorated Silver Scepter |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot |  |
 | ⬜ | Electrum Ingot | 4 | Electrum Ingot ×3 |  |
 | ⬜ | Fire Brand | 4 | Fire Brand |  |
@@ -363,18 +371,13 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Mythril Ring | 4 | Mythril Ring |  |
 | ⬜ | Mythril Rings | 4 | Mythril Rings |  |
 | ⬜ | Mythril Rings | 4 | Mythril Rings ×3 |  |
-| ⬜ | Mythril Spectacles | 4 | Mythril Spectacles |  |
-| ⬜ | Mythril Spectacles (Blue) | 4 | Mythril Spectacles (Blue) |  |
 | ⬜ | Mythril Wristlets | 4 | Mythril Wristlets |  |
 | ⬜ | Ogre Horn Sword Grip | 4 | Ogre Horn Sword Grip |  |
 | ⬜ | Rose Gold Nugget | 4 | Rose Gold Nugget |  |
 | ⬜ | Rubellite | 4 | Rubellite |  |
-| ⬜ | Siltstone Wheel | 4 | Siltstone Wheel |  |
 | ⬜ | Spinel | 4 | Spinel |  |
 | ⬜ | Tourmaline | 4 | Tourmaline |  |
 | ⬜ | Turquoise | 4 | Turquoise |  |
-| ⬜ | White Coral Arrowheads | 4 | White Coral Arrowheads ×12 |  |
-| ⬜ | Wolf Earrings | 4 | Wolf Earrings |  |
 | ⬜ | Wolf Necklace | 4 | Wolf Necklace |  |
 | ⬜ | Zircon | 4 | Zircon |  |
 | ⬜ | Amethyst Bracelets | 5 | Amethyst Bracelets |  |
@@ -403,10 +406,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Amethyst Ring | 5 | Dated Amethyst Ring |  |
 | ⬜ | Dated Aquamarine Earrings | 5 | Dated Aquamarine Earrings |  |
 | ⬜ | Dated Aquamarine Ring | 5 | Dated Aquamarine Ring |  |
-| ⬜ | Dated Armored Cavalry Bow | 5 | Dated Armored Cavalry Bow |  |
 | ⬜ | Dated Banneret Lance | 5 | Dated Banneret Lance |  |
 | ⬜ | Dated Crabshell Hora | 5 | Dated Crabshell Hora |  |
-| ⬜ | Dated Decorated Buckler | 5 | Dated Decorated Buckler |  |
 | ⬜ | Dated Decorated Iron Scutum | 5 | Dated Decorated Iron Scutum |  |
 | ⬜ | Dated Electrum Circlet (Amber) | 5 | Dated Electrum Circlet (Amber) |  |
 | ⬜ | Dated Electrum Circlet (Rubellite) | 5 | Dated Electrum Circlet (Rubellite) |  |
@@ -422,7 +423,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Goshenite Ring | 5 | Dated Goshenite Ring |  |
 | ⬜ | Dated Heliodor Earrings | 5 | Dated Heliodor Earrings |  |
 | ⬜ | Dated Heliodor Ring | 5 | Dated Heliodor Ring |  |
-| ⬜ | Dated Iron Preserves (Green) | 5 | Dated Iron Preserves (Green) |  |
 | ⬜ | Dated Iron Preserves (Red) | 5 | Dated Iron Preserves (Red) |  |
 | ⬜ | Dated Jade Hora | 5 | Dated Jade Hora |  |
 | ⬜ | Dated Jarl's Guisarme | 5 | Dated Jarl's Guisarme |  |

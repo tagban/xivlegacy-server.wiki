@@ -4,7 +4,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-1883 of 2118 working.
+1935 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1468,6 +1468,7 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Chef's Hat (Green) | 5 | Dated Chef's Hat (Green) | Client-crafted at level 43 |
 | ✅ | Dated Chef's Hat (Red) | 5 | Dated Chef's Hat (Red) | Client-crafted at level 43 |
 | ✅ | Dated Chef's Hat (Yellow) | 5 | Dated Chef's Hat (Yellow) | Client-crafted at level 43 |
+| ✅ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash | Client-crafted at level 48 |
 | ✅ | Dated Velveteen Acton | 5 | Dated Velveteen Acton | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Acton (Black) | 5 | Dated Velveteen Acton (Black) | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Acton (Green) | 5 | Dated Velveteen Acton (Green) | Client-crafted at level 40 |
@@ -1551,6 +1552,11 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Felt Robe (Brown) | 5 | Felt Robe (Brown) | Client-crafted at level 47 |
 | ✅ | Felt Robe (Green) | 5 | Felt Robe (Green) | Client-crafted at level 47 |
 | ✅ | Felt Robe (Red) | 5 | Felt Robe (Red) | Client-crafted at level 47 |
+| ✅ | Felt Robe of Casting | 5 | Felt Robe of Casting | Client-crafted at level 47 |
+| ✅ | Felt Robe of Casting (Blue) | 5 | Felt Robe of Casting (Blue) | Client-crafted at level 47 |
+| ✅ | Felt Robe of Casting (Brown) | 5 | Felt Robe of Casting (Brown) | Client-crafted at level 47 |
+| ✅ | Felt Robe of Casting (Green) | 5 | Felt Robe of Casting (Green) | Client-crafted at level 47 |
+| ✅ | Felt Robe of Casting (Red) | 5 | Felt Robe of Casting (Red) | Client-crafted at level 47 |
 | ✅ | Felt Robe of the Mind | 5 | Felt Robe of the Mind | Client-crafted at level 47 |
 | ✅ | Felt Robe of the Mind (Blue) | 5 | Felt Robe of the Mind (Blue) | Client-crafted at level 47 |
 | ✅ | Felt Robe of the Mind (Brown) | 5 | Felt Robe of the Mind (Brown) | Client-crafted at level 47 |
@@ -1681,6 +1687,8 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 | Client-crafted at level 40 |
 | ✅ | Shale-brown Linen | 5 | Shale-brown Linen ×3 | Client-crafted at level 40 |
 | ✅ | Swan Fletchings | 5 | Swan Fletchings ×12 | Client-crafted at level 40 |
+| ✅ | Undyed Felt | 5 | Undyed Felt | Client-crafted at level 48 |
+| ✅ | Undyed Felt | 5 | Undyed Felt ×3 | Client-crafted at level 48 |
 | ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth | Client-crafted at level 46 |
 | ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth ×3 | Client-crafted at level 46 |
 | ✅ | Velveteen Shirt Back | 5 | Velveteen Shirt Back | Client-crafted at level 34 |
@@ -1695,6 +1703,10 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Velveteen Shirt Front (Yellow) | 5 | Velveteen Shirt Front (Yellow) | Client-crafted at level 34 |
 | ✅ | Vintage Chef's Hat | 5 | Vintage Chef's Hat | Client-crafted at level 37 |
 | ✅ | Vintage Chef's Hat | 5 | Vintage Chef's Hat | Client-crafted at level 37 |
+| ✅ | Vintage Coif | 5 | Vintage Coif | Client-crafted at level 48 |
+| ✅ | Vintage Coif | 5 | Vintage Coif | Client-crafted at level 48 |
+| ✅ | Vintage Robe | 5 | Vintage Robe | Client-crafted at level 48 |
+| ✅ | Vintage Robe | 5 | Vintage Robe | Client-crafted at level 48 |
 | ✅ | Vulture Fletchings | 5 | Vulture Fletchings ×12 | Client-crafted at level 37 |
 | ✅ | Vulture Fly | 5 | Vulture Fly ×3 | Client-crafted at level 38 |
 | ✅ | Woolen Beret | 5 | Woolen Beret | Client-crafted at level 44 |
@@ -1888,9 +1900,49 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 46 |
+| ✅ | Felt Gown | 6 | Felt Gown | Client-crafted at level 48 |
+| ✅ | Felt Gown (Blue) | 6 | Felt Gown (Blue) | Client-crafted at level 48 |
+| ✅ | Felt Gown (Brown) | 6 | Felt Gown (Brown) | Client-crafted at level 48 |
+| ✅ | Felt Gown (Green) | 6 | Felt Gown (Green) | Client-crafted at level 48 |
 | ✅ | Musked Decoy | 6 | Musked Decoy | Client-crafted at level 46 |
 | ✅ | Reinforced Decoy | 6 | Reinforced Decoy | Client-crafted at level 46 |
 | ✅ | Spiked Decoy | 6 | Spiked Decoy | Client-crafted at level 46 |
+| ✅ | Woolen Cowl | 6 | Woolen Cowl | Client-crafted at level 47 |
+| ✅ | Woolen Cowl (Black) | 6 | Woolen Cowl (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Cowl (Grey) | 6 | Woolen Cowl (Grey) | Client-crafted at level 47 |
+| ✅ | Woolen Cowl (Red) | 6 | Woolen Cowl (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet | 6 | Woolen Doublet | Client-crafted at level 47 |
+| ✅ | Woolen Doublet (Black) | 6 | Woolen Doublet (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet (Purple) | 6 | Woolen Doublet (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet (Red) | 6 | Woolen Doublet (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Dexterity | 6 | Woolen Doublet of Dexterity | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Dexterity (Black) | 6 | Woolen Doublet of Dexterity (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Dexterity (Purple) | 6 | Woolen Doublet of Dexterity (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Dexterity (Red) | 6 | Woolen Doublet of Dexterity (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Strength | 6 | Woolen Doublet of Strength | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Strength (Black) | 6 | Woolen Doublet of Strength (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Doublet of Strength (Purple) | 6 | Woolen Doublet of Strength (Purple) | Client-crafted at level 48 |
+| ✅ | Woolen Doublet of Strength (Red) | 6 | Woolen Doublet of Strength (Red) | Client-crafted at level 48 |
+| ✅ | Woolen Doublet of Vitality | 6 | Woolen Doublet of Vitality | Client-crafted at level 48 |
+| ✅ | Woolen Doublet of Vitality (Black) | 6 | Woolen Doublet of Vitality (Black) | Client-crafted at level 48 |
+| ✅ | Woolen Doublet of Vitality (Purple) | 6 | Woolen Doublet of Vitality (Purple) | Client-crafted at level 48 |
+| ✅ | Woolen Doublet of Vitality (Red) | 6 | Woolen Doublet of Vitality (Red) | Client-crafted at level 48 |
+| ✅ | Woolen Slops | 6 | Woolen Slops | Client-crafted at level 47 |
+| ✅ | Woolen Slops (Black) | 6 | Woolen Slops (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Slops (Purple) | 6 | Woolen Slops (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Slops (Red) | 6 | Woolen Slops (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Strength | 6 | Woolen Slops of Strength | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Strength (Black) | 6 | Woolen Slops of Strength (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Strength (Purple) | 6 | Woolen Slops of Strength (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Strength (Red) | 6 | Woolen Slops of Strength (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Vitality | 6 | Woolen Slops of Vitality | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Vitality (Black) | 6 | Woolen Slops of Vitality (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Vitality (Purple) | 6 | Woolen Slops of Vitality (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of Vitality (Red) | 6 | Woolen Slops of Vitality (Red) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of the Mind | 6 | Woolen Slops of the Mind | Client-crafted at level 47 |
+| ✅ | Woolen Slops of the Mind (Black) | 6 | Woolen Slops of the Mind (Black) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of the Mind (Purple) | 6 | Woolen Slops of the Mind (Purple) | Client-crafted at level 47 |
+| ✅ | Woolen Slops of the Mind (Red) | 6 | Woolen Slops of the Mind (Red) | Client-crafted at level 47 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
 | ⬜ | Dated Linen Bottom | 5 | Dated Linen Bottom |  |
 | ⬜ | Dated Linen Bottom (Blue) | 5 | Dated Linen Bottom (Blue) |  |
@@ -1917,27 +1969,15 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Linen Wedge Cap (Brown) | 5 | Dated Linen Wedge Cap (Brown) |  |
 | ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
 | ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
-| ⬜ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash |  |
-| ⬜ | Felt Robe of Casting | 5 | Felt Robe of Casting |  |
-| ⬜ | Felt Robe of Casting (Blue) | 5 | Felt Robe of Casting (Blue) |  |
-| ⬜ | Felt Robe of Casting (Brown) | 5 | Felt Robe of Casting (Brown) |  |
-| ⬜ | Felt Robe of Casting (Green) | 5 | Felt Robe of Casting (Green) |  |
-| ⬜ | Felt Robe of Casting (Red) | 5 | Felt Robe of Casting (Red) |  |
 | ⬜ | Linen Coatee Body | 5 | Linen Coatee Body |  |
 | ⬜ | Linen Coatee Body (Blue) | 5 | Linen Coatee Body (Blue) |  |
 | ⬜ | Linen Coatee Body (Brown) | 5 | Linen Coatee Body (Brown) |  |
 | ⬜ | Linen Coatee Body (Pink) | 5 | Linen Coatee Body (Pink) |  |
 | ⬜ | Linen Coatee Body (Yellow) | 5 | Linen Coatee Body (Yellow) |  |
 | ⬜ | Twinthread | 5 | Twinthread |  |
-| ⬜ | Undyed Felt | 5 | Undyed Felt |  |
-| ⬜ | Undyed Felt | 5 | Undyed Felt ×3 |  |
 | ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
 | ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
 | ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
-| ⬜ | Vintage Coif | 5 | Vintage Coif |  |
-| ⬜ | Vintage Coif | 5 | Vintage Coif |  |
-| ⬜ | Vintage Robe | 5 | Vintage Robe |  |
-| ⬜ | Vintage Robe | 5 | Vintage Robe |  |
 | ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
 | ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
 | ⬜ | Felt Beret | 6 | Felt Beret |  |
@@ -1995,10 +2035,6 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Felt Gaskins (Brown) | 6 | Felt Gaskins (Brown) |  |
 | ⬜ | Felt Gaskins (Green) | 6 | Felt Gaskins (Green) |  |
 | ⬜ | Felt Gaskins (Red) | 6 | Felt Gaskins (Red) |  |
-| ⬜ | Felt Gown | 6 | Felt Gown |  |
-| ⬜ | Felt Gown (Blue) | 6 | Felt Gown (Blue) |  |
-| ⬜ | Felt Gown (Brown) | 6 | Felt Gown (Brown) |  |
-| ⬜ | Felt Gown (Green) | 6 | Felt Gown (Green) |  |
 | ⬜ | Felt Gown (Red) | 6 | Felt Gown (Red) |  |
 | ⬜ | Felt Gown of Intelligence | 6 | Felt Gown of Intelligence |  |
 | ⬜ | Felt Gown of Intelligence (Blue) | 6 | Felt Gown of Intelligence (Blue) |  |
@@ -2090,39 +2126,3 @@ As of **2026-11-16**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Vanya Silk | 6 | Vanya Silk |  |
 | ⬜ | Vanya Silk Robe Lining | 6 | Vanya Silk Robe Lining |  |
 | ⬜ | Weaver's Gibus | 6 | Weaver's Gibus |  |
-| ⬜ | Woolen Cowl | 6 | Woolen Cowl |  |
-| ⬜ | Woolen Cowl (Black) | 6 | Woolen Cowl (Black) |  |
-| ⬜ | Woolen Cowl (Grey) | 6 | Woolen Cowl (Grey) |  |
-| ⬜ | Woolen Cowl (Red) | 6 | Woolen Cowl (Red) |  |
-| ⬜ | Woolen Doublet | 6 | Woolen Doublet |  |
-| ⬜ | Woolen Doublet (Black) | 6 | Woolen Doublet (Black) |  |
-| ⬜ | Woolen Doublet (Purple) | 6 | Woolen Doublet (Purple) |  |
-| ⬜ | Woolen Doublet (Red) | 6 | Woolen Doublet (Red) |  |
-| ⬜ | Woolen Doublet of Dexterity | 6 | Woolen Doublet of Dexterity |  |
-| ⬜ | Woolen Doublet of Dexterity (Black) | 6 | Woolen Doublet of Dexterity (Black) |  |
-| ⬜ | Woolen Doublet of Dexterity (Purple) | 6 | Woolen Doublet of Dexterity (Purple) |  |
-| ⬜ | Woolen Doublet of Dexterity (Red) | 6 | Woolen Doublet of Dexterity (Red) |  |
-| ⬜ | Woolen Doublet of Strength | 6 | Woolen Doublet of Strength |  |
-| ⬜ | Woolen Doublet of Strength (Black) | 6 | Woolen Doublet of Strength (Black) |  |
-| ⬜ | Woolen Doublet of Strength (Purple) | 6 | Woolen Doublet of Strength (Purple) |  |
-| ⬜ | Woolen Doublet of Strength (Red) | 6 | Woolen Doublet of Strength (Red) |  |
-| ⬜ | Woolen Doublet of Vitality | 6 | Woolen Doublet of Vitality |  |
-| ⬜ | Woolen Doublet of Vitality (Black) | 6 | Woolen Doublet of Vitality (Black) |  |
-| ⬜ | Woolen Doublet of Vitality (Purple) | 6 | Woolen Doublet of Vitality (Purple) |  |
-| ⬜ | Woolen Doublet of Vitality (Red) | 6 | Woolen Doublet of Vitality (Red) |  |
-| ⬜ | Woolen Slops | 6 | Woolen Slops |  |
-| ⬜ | Woolen Slops (Black) | 6 | Woolen Slops (Black) |  |
-| ⬜ | Woolen Slops (Purple) | 6 | Woolen Slops (Purple) |  |
-| ⬜ | Woolen Slops (Red) | 6 | Woolen Slops (Red) |  |
-| ⬜ | Woolen Slops of Strength | 6 | Woolen Slops of Strength |  |
-| ⬜ | Woolen Slops of Strength (Black) | 6 | Woolen Slops of Strength (Black) |  |
-| ⬜ | Woolen Slops of Strength (Purple) | 6 | Woolen Slops of Strength (Purple) |  |
-| ⬜ | Woolen Slops of Strength (Red) | 6 | Woolen Slops of Strength (Red) |  |
-| ⬜ | Woolen Slops of Vitality | 6 | Woolen Slops of Vitality |  |
-| ⬜ | Woolen Slops of Vitality (Black) | 6 | Woolen Slops of Vitality (Black) |  |
-| ⬜ | Woolen Slops of Vitality (Purple) | 6 | Woolen Slops of Vitality (Purple) |  |
-| ⬜ | Woolen Slops of Vitality (Red) | 6 | Woolen Slops of Vitality (Red) |  |
-| ⬜ | Woolen Slops of the Mind | 6 | Woolen Slops of the Mind |  |
-| ⬜ | Woolen Slops of the Mind (Black) | 6 | Woolen Slops of the Mind (Black) |  |
-| ⬜ | Woolen Slops of the Mind (Purple) | 6 | Woolen Slops of the Mind (Purple) |  |
-| ⬜ | Woolen Slops of the Mind (Red) | 6 | Woolen Slops of the Mind (Red) |  |
