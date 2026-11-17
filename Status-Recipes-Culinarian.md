@@ -4,11 +4,30 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-5 of 177 working.
+24 of 177 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
+| ✅ | Exorcism Bean | 1 | Exorcism Bean ×16 | Client-crafted at level 3 |
+| ✅ | Maple Sugar | 1 | Maple Sugar ×6 | Client-crafted at level 1 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 1 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 1 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 2 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 2 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 3 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
+| ✅ | River Sand | 1 | River Sand | Client-crafted at level 4 |
 | ✅ | Salted Butter | 1 | Salted Butter ×6 | Client-tested (Culinarian 1-10, recipe level 5): materials and crystals used, item received, exp granted. |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 2 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 2 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 3 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 3 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 3 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 4 |
+| ✅ | Sea Sand | 1 | Sea Sand | Client-crafted at level 4 |
 | ✅ | Dried Prunes | 3 | Dried Prunes ×4 | Client-tested (Culinarian 21-30, recipe level 21): materials and crystals used, item received, exp granted. |
 | ✅ | Sea Sand | 3 | Sea Sand | Client-tested (Culinarian 11-20, recipe level 15): materials and crystals used, item received, exp granted. |
 | ✅ | Cream Cheese | 4 | Cream Cheese ×3 | Client-tested (Culinarian 31-40, recipe level 37): materials and crystals used, item received, exp granted. |
@@ -20,7 +39,6 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Braised Pipira | 1 | Braised Pipira ×6 |  |
 | ⬜ | Chanterelle Saute | 1 | Chanterelle Saute ×6 |  |
 | ⬜ | Crayfish Ball | 1 | Crayfish Ball ×24 |  |
-| ⬜ | Exorcism Bean | 1 | Exorcism Bean ×16 |  |
 | ⬜ | Flatbread | 1 | Flatbread ×6 |  |
 | ⬜ | Frumenty | 1 | Frumenty ×6 |  |
 | ⬜ | Grilled Carp | 1 | Grilled Carp ×6 |  |
@@ -28,31 +46,13 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Jack-o'-lantern | 1 | Jack-o'-lantern ×6 |  |
 | ⬜ | Kukuru Butter | 1 | Kukuru Butter ×12 |  |
 | ⬜ | Kukuru Powder | 1 | Kukuru Powder ×12 |  |
-| ⬜ | Maple Sugar | 1 | Maple Sugar ×6 |  |
 | ⬜ | Marmot Steak | 1 | Marmot Steak ×6 |  |
 | ⬜ | Mutton Stew | 1 | Mutton Stew ×6 |  |
 | ⬜ | Orange Juice | 1 | Orange Juice ×6 |  |
 | ⬜ | Ore Fruitcake | 1 | Ore Fruitcake ×6 |  |
 | ⬜ | Princess Pudding | 1 | Princess Pudding ×6 |  |
 | ⬜ | Raisins | 1 | Raisins ×6 |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
-| ⬜ | River Sand | 1 | River Sand |  |
 | ⬜ | Salt Cod | 1 | Salt Cod ×6 |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
-| ⬜ | Sea Sand | 1 | Sea Sand |  |
 | ⬜ | Sweet Cream | 1 | Sweet Cream ×6 |  |
 | ⬜ | Tomato Sauce | 1 | Tomato Sauce ×12 |  |
 | ⬜ | Tree Toad Legs | 1 | Tree Toad Legs ×6 |  |

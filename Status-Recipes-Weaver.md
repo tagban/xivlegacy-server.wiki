@@ -4,7 +4,7 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-2091 of 2118 working.
+2117 of 2118 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
@@ -1476,7 +1476,23 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Dated Linen Coatee | 5 | Dated Linen Coatee | Client-crafted at level 50 |
 | ✅ | Dated Linen Coatee (Blue) | 5 | Dated Linen Coatee (Blue) | Client-crafted at level 50 |
 | ✅ | Dated Linen Coatee (Brown) | 5 | Dated Linen Coatee (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Coatee (Pink) | 5 | Dated Linen Coatee (Pink) | Client-crafted at level 50 |
 | ✅ | Dated Linen Coatee (Yellow) | 5 | Dated Linen Coatee (Yellow) | Client-crafted at level 50 |
+| ✅ | Dated Linen Gaiters | 5 | Dated Linen Gaiters | Client-crafted at level 50 |
+| ✅ | Dated Linen Gaiters (Blue) | 5 | Dated Linen Gaiters (Blue) | Client-crafted at level 50 |
+| ✅ | Dated Linen Gaiters (Brown) | 5 | Dated Linen Gaiters (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Gaiters (Pink) | 5 | Dated Linen Gaiters (Pink) | Client-crafted at level 50 |
+| ✅ | Dated Linen Gaiters (Yellow) | 5 | Dated Linen Gaiters (Yellow) | Client-crafted at level 50 |
+| ✅ | Dated Linen Shortgloves | 5 | Dated Linen Shortgloves | Client-crafted at level 50 |
+| ✅ | Dated Linen Shortgloves (Blue) | 5 | Dated Linen Shortgloves (Blue) | Client-crafted at level 50 |
+| ✅ | Dated Linen Shortgloves (Brown) | 5 | Dated Linen Shortgloves (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Shortgloves (Pink) | 5 | Dated Linen Shortgloves (Pink) | Client-crafted at level 50 |
+| ✅ | Dated Linen Shortgloves (Yellow) | 5 | Dated Linen Shortgloves (Yellow) | Client-crafted at level 50 |
+| ✅ | Dated Linen Wedge Cap | 5 | Dated Linen Wedge Cap | Client-crafted at level 50 |
+| ✅ | Dated Linen Wedge Cap (Blue) | 5 | Dated Linen Wedge Cap (Blue) | Client-crafted at level 50 |
+| ✅ | Dated Linen Wedge Cap (Brown) | 5 | Dated Linen Wedge Cap (Brown) | Client-crafted at level 50 |
+| ✅ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) | Client-crafted at level 50 |
+| ✅ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) | Client-crafted at level 50 |
 | ✅ | Dated Tarred Velveteen Longsash | 5 | Dated Tarred Velveteen Longsash | Client-crafted at level 48 |
 | ✅ | Dated Velveteen Acton | 5 | Dated Velveteen Acton | Client-crafted at level 40 |
 | ✅ | Dated Velveteen Acton (Black) | 5 | Dated Velveteen Acton (Black) | Client-crafted at level 40 |
@@ -1701,10 +1717,14 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Saffron-yellow Linen | 5 | Saffron-yellow Linen ×3 | Client-crafted at level 40 |
 | ✅ | Shale-brown Linen | 5 | Shale-brown Linen ×3 | Client-crafted at level 40 |
 | ✅ | Swan Fletchings | 5 | Swan Fletchings ×12 | Client-crafted at level 40 |
+| ✅ | Twinthread | 5 | Twinthread | Client-crafted at level 50 |
 | ✅ | Undyed Felt | 5 | Undyed Felt | Client-crafted at level 48 |
 | ✅ | Undyed Felt | 5 | Undyed Felt ×3 | Client-crafted at level 48 |
 | ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth | Client-crafted at level 46 |
 | ✅ | Undyed Woolen Cloth | 5 | Undyed Woolen Cloth ×3 | Client-crafted at level 46 |
+| ✅ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining | Client-crafted at level 50 |
+| ✅ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining | Client-crafted at level 50 |
+| ✅ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining | Client-crafted at level 50 |
 | ✅ | Velveteen Shirt Back | 5 | Velveteen Shirt Back | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Black) | 5 | Velveteen Shirt Back (Black) | Client-crafted at level 34 |
 | ✅ | Velveteen Shirt Back (Green) | 5 | Velveteen Shirt Back (Green) | Client-crafted at level 34 |
@@ -1914,6 +1934,8 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Work Gloves of Vitality (Grey) | 5 | Woolen Work Gloves of Vitality (Grey) | Client-crafted at level 45 |
 | ✅ | Woolen Work Gloves of Vitality (Red) | 5 | Woolen Work Gloves of Vitality (Red) | Client-crafted at level 45 |
 | ✅ | Blessed Decoy | 6 | Blessed Decoy | Client-crafted at level 46 |
+| ✅ | Carpenter's Hood | 6 | Carpenter's Hood | Client-crafted at level 50 |
+| ✅ | Culinarian's Hat | 6 | Culinarian's Hat | Client-crafted at level 50 |
 | ✅ | Felt Beret | 6 | Felt Beret | Client-crafted at level 49 |
 | ✅ | Felt Beret (Blue) | 6 | Felt Beret (Blue) | Client-crafted at level 49 |
 | ✅ | Felt Beret (Brown) | 6 | Felt Beret (Brown) | Client-crafted at level 49 |
@@ -2063,6 +2085,10 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Vanya Robe (Purple) | 6 | Vanya Robe (Purple) | Client-crafted at level 50 |
 | ✅ | Vanya Robe (Red) | 6 | Vanya Robe (Red) | Client-crafted at level 50 |
 | ✅ | Vanya Robe (Yellow) | 6 | Vanya Robe (Yellow) | Client-crafted at level 50 |
+| ✅ | Vanya Sash | 6 | Vanya Sash | Client-crafted at level 50 |
+| ✅ | Vanya Silk | 6 | Vanya Silk | Client-crafted at level 50 |
+| ✅ | Vanya Silk Robe Lining | 6 | Vanya Silk Robe Lining | Client-crafted at level 50 |
+| ✅ | Weaver's Gibus | 6 | Weaver's Gibus | Client-crafted at level 50 |
 | ✅ | Woolen Cowl | 6 | Woolen Cowl | Client-crafted at level 47 |
 | ✅ | Woolen Cowl (Black) | 6 | Woolen Cowl (Black) | Client-crafted at level 47 |
 | ✅ | Woolen Cowl (Grey) | 6 | Woolen Cowl (Grey) | Client-crafted at level 47 |
@@ -2100,29 +2126,3 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Woolen Slops of the Mind (Purple) | 6 | Woolen Slops of the Mind (Purple) | Client-crafted at level 47 |
 | ✅ | Woolen Slops of the Mind (Red) | 6 | Woolen Slops of the Mind (Red) | Client-crafted at level 47 |
 | ⬜ | Canvas Robe Front | 3 | Canvas Robe Front | Client craft failed at level 30: no recipe list |
-| ⬜ | Dated Linen Coatee (Pink) | 5 | Dated Linen Coatee (Pink) |  |
-| ⬜ | Dated Linen Gaiters | 5 | Dated Linen Gaiters |  |
-| ⬜ | Dated Linen Gaiters (Blue) | 5 | Dated Linen Gaiters (Blue) |  |
-| ⬜ | Dated Linen Gaiters (Brown) | 5 | Dated Linen Gaiters (Brown) |  |
-| ⬜ | Dated Linen Gaiters (Pink) | 5 | Dated Linen Gaiters (Pink) |  |
-| ⬜ | Dated Linen Gaiters (Yellow) | 5 | Dated Linen Gaiters (Yellow) |  |
-| ⬜ | Dated Linen Shortgloves | 5 | Dated Linen Shortgloves |  |
-| ⬜ | Dated Linen Shortgloves (Blue) | 5 | Dated Linen Shortgloves (Blue) |  |
-| ⬜ | Dated Linen Shortgloves (Brown) | 5 | Dated Linen Shortgloves (Brown) |  |
-| ⬜ | Dated Linen Shortgloves (Pink) | 5 | Dated Linen Shortgloves (Pink) |  |
-| ⬜ | Dated Linen Shortgloves (Yellow) | 5 | Dated Linen Shortgloves (Yellow) |  |
-| ⬜ | Dated Linen Wedge Cap | 5 | Dated Linen Wedge Cap |  |
-| ⬜ | Dated Linen Wedge Cap (Blue) | 5 | Dated Linen Wedge Cap (Blue) |  |
-| ⬜ | Dated Linen Wedge Cap (Brown) | 5 | Dated Linen Wedge Cap (Brown) |  |
-| ⬜ | Dated Linen Wedge Cap (Pink) | 5 | Dated Linen Wedge Cap (Pink) |  |
-| ⬜ | Dated Linen Wedge Cap (Yellow) | 5 | Dated Linen Wedge Cap (Yellow) |  |
-| ⬜ | Twinthread | 5 | Twinthread |  |
-| ⬜ | Vanya Silk Crakow Lining | 5 | Vanya Silk Crakow Lining |  |
-| ⬜ | Vanya Silk Glove Lining | 5 | Vanya Silk Glove Lining |  |
-| ⬜ | Vanya Silk Hat Lining | 5 | Vanya Silk Hat Lining |  |
-| ⬜ | Carpenter's Hood | 6 | Carpenter's Hood |  |
-| ⬜ | Culinarian's Hat | 6 | Culinarian's Hat |  |
-| ⬜ | Vanya Sash | 6 | Vanya Sash |  |
-| ⬜ | Vanya Silk | 6 | Vanya Silk |  |
-| ⬜ | Vanya Silk Robe Lining | 6 | Vanya Silk Robe Lining |  |
-| ⬜ | Weaver's Gibus | 6 | Weaver's Gibus |  |

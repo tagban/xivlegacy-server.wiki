@@ -4,11 +4,17 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
-27 of 329 working.
+75 of 329 working.
 
 |  | Name | Level | Result | Notes |
 |---|---|---|---|---|
+| ✅ | Animal Glue | 1 | Animal Glue ×2 | Client-crafted at level 6 |
+| ✅ | Animal Glue | 1 | Animal Glue | Client-crafted at level 7 |
+| ✅ | Animal Glue | 1 | Animal Glue | Client-crafted at level 7 |
+| ✅ | Beeswax | 1 | Beeswax ×12 | Client-crafted at level 6 |
+| ✅ | Blood Drops | 1 | Blood Drops ×4 | Client-crafted at level 6 |
 | ✅ | Chalk | 1 | Chalk ×12 | Client-crafted at level 5 |
+| ✅ | Copper Dust | 1 | Copper Dust ×12 | Client-crafted at level 6 |
 | ✅ | Distilled Water | 1 | Distilled Water ×3 | Client-crafted at level 4 |
 | ✅ | Earth Shard | 1 | Earth Shard ×12 | Client-crafted at level 1 |
 | ✅ | Earth Shard | 1 | Earth Shard ×12 | Client-crafted at level 2 |
@@ -16,50 +22,72 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
 | ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 3 |
 | ✅ | Fire Shard | 1 | Fire Shard ×12 | Client-crafted at level 4 |
+| ✅ | Fish Oil | 1 | Fish Oil | Client-crafted at level 7 |
+| ✅ | Growth Formula Alpha | 1 | Growth Formula Alpha | Client-crafted at level 7 |
+| ✅ | Honey | 1 | Honey ×12 | Client-crafted at level 5 |
 | ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-crafted at level 1 |
 | ✅ | Ice Shard | 1 | Ice Shard ×12 | Client-crafted at level 1 |
+| ✅ | Lead-grey Hemp Dye | 1 | Lead-grey Hemp Dye ×12 | Client-crafted at level 8 |
 | ✅ | Lightning Shard | 1 | Lightning Shard ×6 | Client-crafted at level 4 |
 | ✅ | Lightning Shard | 1 | Lightning Shard ×12 | Client-crafted at level 4 |
 | ✅ | Lightning Shard | 1 | Lightning Shard ×12 | Client-crafted at level 4 |
 | ✅ | Maple Syrup | 1 | Maple Syrup ×12 | Client-crafted at level 4 |
+| ✅ | Mole-brown Hemp Dye | 1 | Mole-brown Hemp Dye ×12 | Client-crafted at level 8 |
 | ✅ | Natron | 1 | Natron | Client-crafted at level 5 |
 | ✅ | Natron | 1 | Natron ×3 | Client-crafted at level 5 |
+| ✅ | Potion | 1 | Potion ×6 | Client-crafted at level 8 |
+| ✅ | Quicksilver | 1 | Quicksilver ×2 | Client-crafted at level 6 |
+| ✅ | Rubber Sole | 1 | Rubber Sole ×3 | Client-crafted at level 11 |
 | ✅ | Rye Flour | 1 | Rye Flour ×12 | Client-crafted at level 5 |
+| ✅ | Sand-beige Hemp Dye | 1 | Sand-beige Hemp Dye ×12 | Client-crafted at level 8 |
+| ✅ | Slate-grey Sheep Leather Dye | 1 | Slate-grey Sheep Leather Dye ×12 | Client-crafted at level 12 |
+| ✅ | Sunset Wheat Flour | 1 | Sunset Wheat Flour ×12 | Client-crafted at level 5 |
 | ✅ | Table Salt | 1 | Table Salt ×12 | Client-crafted at level 4 |
 | ✅ | Table Salt | 1 | Table Salt ×16 | Client-crafted at level 4 |
+| ✅ | Taupe Sheep Leather Dye | 1 | Taupe Sheep Leather Dye ×12 | Client-crafted at level 12 |
 | ✅ | Water Shard | 1 | Water Shard ×12 | Client-crafted at level 2 |
 | ✅ | Water Shard | 1 | Water Shard ×12 | Client-crafted at level 3 |
 | ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
 | ✅ | Wind Shard | 1 | Wind Shard ×12 | Client-crafted at level 2 |
+| ✅ | Beehive Chip | 2 | Beehive Chip ×12 | Client-crafted at level 9 |
+| ✅ | Cherry Confetti | 2 | Cherry Confetti ×16 | Client-crafted at level 8 |
+| ✅ | Earth Shard | 2 | Earth Shard ×16 | Client-crafted at level 9 |
+| ✅ | Earth Shard | 2 | Earth Shard ×24 | Client-crafted at level 10 |
+| ✅ | Earth Shard | 2 | Earth Shard ×32 | Client-crafted at level 10 |
+| ✅ | Fire Shard | 2 | Fire Shard ×16 | Client-crafted at level 10 |
+| ✅ | Fire Shard | 2 | Fire Shard ×24 | Client-crafted at level 11 |
+| ✅ | Fire Shard | 2 | Fire Shard ×32 | Client-crafted at level 11 |
+| ✅ | Fish Oil | 2 | Fish Oil ×2 | Client-crafted at level 11 |
 | ✅ | Ice Crystal | 2 | Ice Crystal | Client-tested (Alchemist 11-20, recipe level 20): materials and crystals used, item received, exp granted. |
+| ✅ | Ice Shard | 2 | Ice Shard ×16 | Client-crafted at level 9 |
+| ✅ | Ice Shard | 2 | Ice Shard ×24 | Client-crafted at level 9 |
+| ✅ | Ice Shard | 2 | Ice Shard ×32 | Client-crafted at level 9 |
+| ✅ | Jellyfish Humours | 2 | Jellyfish Humours ×12 | Client-crafted at level 11 |
+| ✅ | Lanolin | 2 | Lanolin | Client-crafted at level 11 |
+| ✅ | Lanolin | 2 | Lanolin | Client-crafted at level 11 |
+| ✅ | Lanolin | 2 | Lanolin ×3 | Client-crafted at level 11 |
+| ✅ | Lanolin | 2 | Lanolin ×3 | Client-crafted at level 11 |
+| ✅ | Lightning Shard | 2 | Lightning Shard ×16 | Client-crafted at level 11 |
+| ✅ | Lightning Shard | 2 | Lightning Shard ×24 | Client-crafted at level 11 |
+| ✅ | Lightning Shard | 2 | Lightning Shard ×32 | Client-crafted at level 11 |
+| ✅ | Olive Oil | 2 | Olive Oil ×12 | Client-crafted at level 12 |
+| ✅ | Peach Confetti | 2 | Peach Confetti ×16 | Client-crafted at level 8 |
+| ✅ | Rubber | 2 | Rubber | Client-crafted at level 9 |
+| ✅ | Rubber | 2 | Rubber ×3 | Client-crafted at level 9 |
+| ✅ | Water Shard | 2 | Water Shard ×16 | Client-crafted at level 10 |
+| ✅ | Water Shard | 2 | Water Shard ×24 | Client-crafted at level 10 |
+| ✅ | Water Shard | 2 | Water Shard ×32 | Client-crafted at level 10 |
+| ✅ | Wind Shard | 2 | Wind Shard ×16 | Client-crafted at level 10 |
+| ✅ | Wind Shard | 2 | Wind Shard ×24 | Client-crafted at level 10 |
+| ✅ | Wind Shard | 2 | Wind Shard ×32 | Client-crafted at level 10 |
 | ✅ | Crab Oil | 3 | Crab Oil ×2 | Client-tested (Alchemist 21-30, recipe level 25): materials and crystals used, item received, exp granted. |
 | ✅ | Growth Formula Delta | 4 | Growth Formula Delta | Client-tested (Alchemist 41-50, recipe level 45): materials and crystals used, item received, exp granted. |
 | ✅ | Disabling Powder | 5 | Disabling Powder ×4 | Client-tested (Alchemist 31-40, recipe level 33): materials and crystals used, item received, exp granted. |
-| ⬜ | Animal Glue | 1 | Animal Glue ×2 |  |
-| ⬜ | Animal Glue | 1 | Animal Glue |  |
-| ⬜ | Animal Glue | 1 | Animal Glue |  |
-| ⬜ | Beeswax | 1 | Beeswax ×12 |  |
-| ⬜ | Blood Drops | 1 | Blood Drops ×4 |  |
-| ⬜ | Copper Dust | 1 | Copper Dust ×12 |  |
-| ⬜ | Fish Oil | 1 | Fish Oil |  |
 | ⬜ | Gelatin | 1 | Gelatin ×12 |  |
-| ⬜ | Growth Formula Alpha | 1 | Growth Formula Alpha |  |
-| ⬜ | Honey | 1 | Honey ×12 |  |
-| ⬜ | Lead-grey Hemp Dye | 1 | Lead-grey Hemp Dye ×12 |  |
-| ⬜ | Mole-brown Hemp Dye | 1 | Mole-brown Hemp Dye ×12 |  |
-| ⬜ | Potion | 1 | Potion ×6 |  |
-| ⬜ | Quicksilver | 1 | Quicksilver ×2 |  |
-| ⬜ | Rubber Sole | 1 | Rubber Sole ×3 |  |
-| ⬜ | Sand-beige Hemp Dye | 1 | Sand-beige Hemp Dye ×12 |  |
-| ⬜ | Slate-grey Sheep Leather Dye | 1 | Slate-grey Sheep Leather Dye ×12 |  |
-| ⬜ | Sunset Wheat Flour | 1 | Sunset Wheat Flour ×12 |  |
-| ⬜ | Taupe Sheep Leather Dye | 1 | Taupe Sheep Leather Dye ×12 |  |
 | ⬜ | Azure Lacquer | 2 | Azure Lacquer ×12 |  |
-| ⬜ | Beehive Chip | 2 | Beehive Chip ×12 |  |
 | ⬜ | Blinding Powder | 2 | Blinding Powder ×4 |  |
 | ⬜ | Brown Enamel | 2 | Brown Enamel ×12 |  |
 | ⬜ | Celeste-blue Cotton Dye | 2 | Celeste-blue Cotton Dye ×12 |  |
-| ⬜ | Cherry Confetti | 2 | Cherry Confetti ×16 |  |
 | ⬜ | Clear Glass Lens | 2 | Clear Glass Lens |  |
 | ⬜ | Clear Glass Lens | 2 | Clear Glass Lens ×3 |  |
 | ⬜ | Clove Oil | 2 | Clove Oil |  |
@@ -69,43 +97,23 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Dated Silencing Dagger | 2 | Dated Silencing Dagger |  |
 | ⬜ | Dawn Drops | 2 | Dawn Drops ×4 |  |
 | ⬜ | Earth Crystal | 2 | Earth Crystal |  |
-| ⬜ | Earth Shard | 2 | Earth Shard ×16 |  |
-| ⬜ | Earth Shard | 2 | Earth Shard ×24 |  |
-| ⬜ | Earth Shard | 2 | Earth Shard ×32 |  |
 | ⬜ | Ether | 2 | Ether ×6 |  |
 | ⬜ | Eye Drops | 2 | Eye Drops ×4 |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
 | ⬜ | Fire Crystal | 2 | Fire Crystal |  |
-| ⬜ | Fire Shard | 2 | Fire Shard ×16 |  |
-| ⬜ | Fire Shard | 2 | Fire Shard ×24 |  |
-| ⬜ | Fire Shard | 2 | Fire Shard ×32 |  |
 | ⬜ | Fish Glue | 2 | Fish Glue |  |
-| ⬜ | Fish Oil | 2 | Fish Oil ×2 |  |
 | ⬜ | Green Enamel | 2 | Green Enamel ×12 |  |
 | ⬜ | Growth Formula Beta | 2 | Growth Formula Beta |  |
 | ⬜ | Ice Crystal | 2 | Ice Crystal |  |
-| ⬜ | Ice Shard | 2 | Ice Shard ×16 |  |
-| ⬜ | Ice Shard | 2 | Ice Shard ×24 |  |
-| ⬜ | Ice Shard | 2 | Ice Shard ×32 |  |
 | ⬜ | Illuminating Salts | 2 | Illuminating Salts ×4 |  |
 | ⬜ | Ironhide Unguent | 2 | Ironhide Unguent ×3 |  |
-| ⬜ | Jellyfish Humours | 2 | Jellyfish Humours ×12 |  |
-| ⬜ | Lanolin | 2 | Lanolin |  |
-| ⬜ | Lanolin | 2 | Lanolin |  |
-| ⬜ | Lanolin | 2 | Lanolin ×3 |  |
-| ⬜ | Lanolin | 2 | Lanolin ×3 |  |
 | ⬜ | Lightning Crystal | 2 | Lightning Crystal |  |
-| ⬜ | Lightning Shard | 2 | Lightning Shard ×16 |  |
-| ⬜ | Lightning Shard | 2 | Lightning Shard ×24 |  |
-| ⬜ | Lightning Shard | 2 | Lightning Shard ×32 |  |
 | ⬜ | Maize-yellow Cotton Dye | 2 | Maize-yellow Cotton Dye ×12 |  |
 | ⬜ | Mesa-red Cotton Dye | 2 | Mesa-red Cotton Dye ×12 |  |
 | ⬜ | Midnight-black Dodo Leather Dye | 2 | Midnight-black Dodo Leather Dye ×12 |  |
-| ⬜ | Olive Oil | 2 | Olive Oil ×12 |  |
 | ⬜ | Olive-green Cotton Dye | 2 | Olive-green Cotton Dye ×12 |  |
-| ⬜ | Peach Confetti | 2 | Peach Confetti ×16 |  |
 | ⬜ | Potion of Dexterity | 2 | Potion of Dexterity ×4 |  |
 | ⬜ | Potion of Intelligence | 2 | Potion of Intelligence ×4 |  |
 | ⬜ | Potion of Mind | 2 | Potion of Mind ×4 |  |
@@ -114,21 +122,13 @@ As of **2026-11-17**. Back to [Recipes](Status-Recipes) · [[Status]].
 | ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
 | ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
 | ⬜ | Potion of Vitality | 2 | Potion of Vitality ×4 |  |
-| ⬜ | Rubber | 2 | Rubber |  |
-| ⬜ | Rubber | 2 | Rubber ×3 |  |
 | ⬜ | Rubber Band | 2 | Rubber Band ×3 |  |
 | ⬜ | Silencing Powder | 2 | Silencing Powder ×4 |  |
 | ⬜ | Speaking Salts | 2 | Speaking Salts ×4 |  |
 | ⬜ | Vert Lacquer | 2 | Vert Lacquer ×12 |  |
 | ⬜ | Water Crystal | 2 | Water Crystal |  |
-| ⬜ | Water Shard | 2 | Water Shard ×16 |  |
-| ⬜ | Water Shard | 2 | Water Shard ×24 |  |
-| ⬜ | Water Shard | 2 | Water Shard ×32 |  |
 | ⬜ | Wind Crystal | 2 | Wind Crystal |  |
 | ⬜ | Wind Crystal | 2 | Wind Crystal |  |
-| ⬜ | Wind Shard | 2 | Wind Shard ×16 |  |
-| ⬜ | Wind Shard | 2 | Wind Shard ×24 |  |
-| ⬜ | Wind Shard | 2 | Wind Shard ×32 |  |
 | ⬜ | Black Glass Lens | 3 | Black Glass Lens |  |
 | ⬜ | Black Urushi | 3 | Black Urushi ×12 |  |
 | ⬜ | Blue Enamel | 3 | Blue Enamel ×12 |  |
