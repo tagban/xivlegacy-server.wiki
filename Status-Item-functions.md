@@ -8,393 +8,393 @@ Every usable item (isUseable = 1, 343) plus item-system functions. ItemCommand h
 
 | Group | ✅ | 🔧 | ❌ | ⬜ | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [CmnBadStatusItem](#cmnbadstatusitem) | 0 | 0 | 0 | 8 | 8 | 0% |
-| [CmnGoodStatusItem](#cmngoodstatusitem) | 0 | 0 | 0 | 27 | 27 | 0% |
-| [CmnRemoveStatusItem](#cmnremovestatusitem) | 0 | 0 | 0 | 8 | 8 | 0% |
-| [EnchantMedicineItem](#enchantmedicineitem) | 0 | 0 | 0 | 29 | 29 | 0% |
-| [FoodItem](#fooditem) | 1 | 0 | 0 | 242 | 243 | 0% |
-| [PotionItem](#potionitem) | 1 | 0 | 0 | 24 | 25 | 4% |
+| [CmnBadStatusItem](#cmnbadstatusitem) | 7 | 0 | 0 | 1 | 8 | 88% |
+| [CmnGoodStatusItem](#cmngoodstatusitem) | 27 | 0 | 0 | 0 | 27 | 100% |
+| [CmnRemoveStatusItem](#cmnremovestatusitem) | 8 | 0 | 0 | 0 | 8 | 100% |
+| [EnchantMedicineItem](#enchantmedicineitem) | 29 | 0 | 0 | 0 | 29 | 100% |
+| [FoodItem](#fooditem) | 243 | 0 | 0 | 0 | 243 | 100% |
+| [PotionItem](#potionitem) | 25 | 0 | 0 | 0 | 25 | 100% |
 | [RaiseItem](#raiseitem) | 0 | 0 | 0 | 3 | 3 | 0% |
 | [System](#system) | 5 | 0 | 0 | 5 | 10 | 50% |
-| **All** | 7 | 0 | 0 | 346 | 353 | 2% |
+| **All** | 344 | 0 | 0 | 9 | 353 | 97% |
 
 ## CmnBadStatusItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ⬜ | Blinding Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Disabling Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Paralyzing Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Poisoning Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Silencing Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Sleeping Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Smothering Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
-| ⬜ | Venom Potion | CmnBadStatusItem |  | Not handled: ItemCommand refuses CmnBadStatusItem items ("cannot be used now"). |
+| ✅ | Blinding Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned dodo; Blind icon on the dodo, "You use a flask of blinding potion on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Disabling Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Poison + Paralysis landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Paralyzing Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Paralysis landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Poisoning Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Poison (20 s) landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Silencing Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Silence landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Sleeping Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Sleep landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ✅ | Smothering Potion | CmnBadStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used on a spawned fat dodo; Poison + Silence landed with its icon on the dodo, text "You use a flask of ... on the fat dodo." Used on yourself it is refused (integration test). |
+| ⬜ | Venom Potion | CmnBadStatusItem |  | Refused ("cannot be used now"): an unreleased placeholder with no effect data in the client or item table. |
 
 ## CmnGoodStatusItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ⬜ | Bombard Bloom | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Cherry Confetti | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Company-issue Engineering Manual | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Company-issue Engineering Manual II | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Company-issue Survival Manual | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Company-issue Survival Manual II | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Flame Tracer | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Gridanian Sparkler | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Ironhide Unguent | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Ironwill Unguent | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Lominsan Sparkler | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Lunar Curtain | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Crimson Star) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Emerald Star) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Harbor Herald) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Immortal Flames) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Indigo Star) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Maelstrom) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Mythril Eye) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (The Raven) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Magicked Prism (Twin Adder) | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Peach Confetti | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Sanction | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Serpent Tracer | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Storm Tracer | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | Ul'dahn Sparkler | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
-| ⬜ | [en] | CmnGoodStatusItem |  | Not handled: ItemCommand refuses CmnGoodStatusItem items ("cannot be used now"). |
+| ✅ | Bombard Bloom | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a bombard bloom." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Cherry Confetti | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a cherry confetti." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Company-issue Engineering Manual | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: icon (3:00:00). Crafting (Engineering) or gathering (Survival) EXP +50%, until the bonus pool runs out (EXP bonus unit-tested). Effects: EXP +50% (max 4000). |
+| ✅ | Company-issue Engineering Manual II | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: icon (3:00:00). Crafting (Engineering) or gathering (Survival) EXP +50%, until the bonus pool runs out (EXP bonus unit-tested). Effects: EXP +50% (max 9000). |
+| ✅ | Company-issue Survival Manual | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: icon (3:00:00). Crafting (Engineering) or gathering (Survival) EXP +50%, until the bonus pool runs out (EXP bonus unit-tested). Effects: EXP +50% (max 4000). |
+| ✅ | Company-issue Survival Manual II | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: icon (3:00:00). Crafting (Engineering) or gathering (Survival) EXP +50%, until the bonus pool runs out (EXP bonus unit-tested). Effects: EXP +50% (max 9000). |
+| ✅ | Flame Tracer | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a flame tracer." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Gridanian Sparkler | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a gridanian sparkler." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Ironhide Unguent | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Protect icon (5:00). |
+| ✅ | Ironwill Unguent | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Shell icon (5:00). Shell raises the six elemental resistances by 4.56 per point (our estimate, mirroring Protect). |
+| ✅ | Lominsan Sparkler | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a lominsan sparkler." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Lunar Curtain | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Lunar Veil icon (0:15). Only matters against Dalamud's magic, which is not built (STUCK.md). |
+| ✅ | Magicked Prism (Crimson Star) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (crimson star)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Emerald Star) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (emerald star)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Harbor Herald) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (harbor herald)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Immortal Flames) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (immortal flames)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Indigo Star) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (indigo star)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Maelstrom) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (maelstrom)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Mythril Eye) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (mythril eye)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (The Raven) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (the raven)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Magicked Prism (Twin Adder) | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a magicked prism (twin adder)." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Peach Confetti | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a peach confetti." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Sanction | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Sanction icon (3:00:00). The gear "Sanction effect" bonuses are not in our item data, so the status does nothing yet (STUCK.md). |
+| ✅ | Serpent Tracer | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a serpent tracer." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Storm Tracer | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a storm tracer." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | Ul'dahn Sparkler | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: used, "You use a ul'dahn sparkler." No firework or confetti visual is sent (STUCK.md). |
+| ✅ | [en] | CmnGoodStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: refused as expected. Refused ("cannot be used now"): an unreleased placeholder with no effect data in the client or item table. |
 
 ## CmnRemoveStatusItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ⬜ | Blood Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Dawn Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Eye Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Gold Needle | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Heart Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Lung Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Spine Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
-| ⬜ | Throat Drops | CmnRemoveStatusItem |  | Not handled: ItemCommand refuses CmnRemoveStatusItem items ("cannot be used now"). |
+| ✅ | Blood Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Dawn Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Eye Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Gold Needle | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Heart Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Lung Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Spine Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
+| ✅ | Throat Drops | CmnRemoveStatusItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: put the statuses on with !addeffect; the item took them off. |
 
 ## EnchantMedicineItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ⬜ | Bloodwall Hi-potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Bloodwall Mega-potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Bloodwall Potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Giant's Drink | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +6%. |
-| ⬜ | Hi-potion of Dexterity | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Accuracy +20% (max 30); type 30: 60; DEX +18%. |
-| ⬜ | Hi-potion of Intelligence | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +20% (max 30); type 30: 60; INT +18%. |
-| ⬜ | Hi-potion of Mind | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Healing magic +20% (max 30); type 30: 60; MND +18%. |
-| ⬜ | Hi-potion of Piety | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic evasion +20% (max 30); type 30: 60; PIE +18%. |
-| ⬜ | Hi-potion of Strength | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack +22% (max 30); type 30: 90; STR +18%. |
-| ⬜ | Hi-potion of Vitality | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +22% (max 30); type 30: 90; VIT +18%. |
-| ⬜ | Maddening Potion | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15052: 100. |
-| ⬜ | Manawall Hi-potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Manawall Mega-potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Manawall Potion | EnchantMedicineItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Mega-potion of Dexterity | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Accuracy +16% (max 40); type 40: 80; DEX +14%. |
-| ⬜ | Mega-potion of Intelligence | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +16% (max 40); type 40: 80; INT +14%. |
-| ⬜ | Mega-potion of Mind | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Healing magic +16% (max 40); type 40: 80; MND +14%. |
-| ⬜ | Mega-potion of Piety | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic evasion +16% (max 40); type 40: 80; PIE +14%. |
-| ⬜ | Mega-potion of Strength | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack +18% (max 40); type 40: 125; STR +14%. |
-| ⬜ | Mega-potion of Vitality | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +18% (max 40); type 40: 125; VIT +14%. |
-| ⬜ | Muscle Restorative | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +5%. |
-| ⬜ | Nerve Drops | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15052: -80. |
-| ⬜ | Over-aspected Crystal | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +20% (max 90); type 90: 60; Attack +22%. |
-| ⬜ | Potion of Dexterity | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Accuracy +24% (max 20); type 20: 40; DEX +22%. |
-| ⬜ | Potion of Intelligence | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +24% (max 20); type 20: 40; INT +22%. |
-| ⬜ | Potion of Mind | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Healing magic +24% (max 20); type 20: 40; MND +22%. |
-| ⬜ | Potion of Piety | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic evasion +24% (max 20); type 20: 40; PIE +22%. |
-| ⬜ | Potion of Strength | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack +26% (max 20); type 20: 45; STR +22%. |
-| ⬜ | Potion of Vitality | EnchantMedicineItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +26% (max 20); type 20: 45; VIT +22%. |
+| ✅ | Bloodwall Hi-potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Def&Eva bonus icon (0:40). Stats: Defense 70->85, Evasion 24->28. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Bloodwall Mega-potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Def&Eva bonus icon (0:40). Stats: Defense 70->82, Evasion 28->32. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Bloodwall Potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Def&Eva bonus icon (0:40). Stats: Defense 70->88, Evasion 0->24. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Giant's Drink | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (10:00). Stats: HP 2280->2416. Effects: HP +6% (max 300). |
+| ✅ | Hi-potion of Dexterity | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:40). Stats: DEX 108->127, Accuracy 72->86. Effects: DEX +18% (max 30); Accuracy +20% (max 60). |
+| ✅ | Hi-potion of Intelligence | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: INT 108->127, Attack magic 27->32. Effects: INT +18% (max 30); Attack magic +20% (max 60). |
+| ✅ | Hi-potion of Mind | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: MND 106->125, Healing magic 26->31. Effects: MND +18% (max 30); Healing magic +20% (max 60). |
+| ✅ | Hi-potion of Piety | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: PIE 106->125, Magic evasion 26->31. Effects: PIE +18% (max 30); Magic evasion +20% (max 60). |
+| ✅ | Hi-potion of Strength | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: STR 106->125, Attack 70->85. Effects: STR +18% (max 30); Attack +22% (max 90). |
+| ✅ | Hi-potion of Vitality | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: VIT 106->125, Defense 70->85. Effects: VIT +18% (max 30); Defense +22% (max 90). |
+| ✅ | Maddening Potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: Enmity 0->100. Effects: Enmity +100. |
+| ✅ | Manawall Hi-potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: MDef&MEva bonus icon (0:40). Stats: Magic evasion 30->36, Fire res 45->135, Ice res 45->135, Wind res 45->135, Earth res 45->135, Lightning res 45->135, Water res 45->135. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Manawall Mega-potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: MDef&MEva bonus icon (0:40). Stats: Magic evasion 30->34, Fire res 135->260, Ice res 135->260, Wind res 135->260, Earth res 135->260, Lightning res 135->260, Water res 135->260. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Manawall Potion | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: MDef&MEva bonus icon (0:40). Stats: Magic evasion 30->37, Fire res 0->45, Ice res 0->45, Wind res 0->45, Earth res 0->45, Lightning res 0->45, Water res 0->45. Bonus sizes are our estimates (no 1.0 numbers found). |
+| ✅ | Mega-potion of Dexterity | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:40). Stats: DEX 108->123, Accuracy 72->83. Effects: DEX +14% (max 40); Accuracy +16% (max 80). |
+| ✅ | Mega-potion of Intelligence | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: INT 108->123, Attack magic 27->31. Effects: INT +14% (max 40); Attack magic +16% (max 80). |
+| ✅ | Mega-potion of Mind | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: MND 106->120, Healing magic 26->30. Effects: MND +14% (max 40); Healing magic +16% (max 80). |
+| ✅ | Mega-potion of Piety | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: PIE 106->120, Magic evasion 26->30. Effects: PIE +14% (max 40); Magic evasion +16% (max 80). |
+| ✅ | Mega-potion of Strength | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: STR 106->120, Attack 70->82. Effects: STR +14% (max 40); Attack +18% (max 125). |
+| ✅ | Mega-potion of Vitality | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: VIT 106->120, Defense 70->82. Effects: VIT +14% (max 40); Defense +18% (max 125). |
+| ✅ | Muscle Restorative | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (10:00). Stats: HP 2280->2394. Effects: HP +5% (max 250). |
+| ✅ | Nerve Drops | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: Enmity 100->20. Effects: Enmity -80. |
+| ✅ | Over-aspected Crystal | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:40). Stats: Attack 70->85, Attack magic 27->32. Effects: Attack +22% (max 90); Attack magic +20% (max 60). |
+| ✅ | Potion of Dexterity | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:40). Stats: DEX 108->128, Accuracy 72->89. Effects: DEX +22% (max 20); Accuracy +24% (max 40). |
+| ✅ | Potion of Intelligence | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: INT 108->128, Attack magic 27->33. Effects: INT +22% (max 20); Attack magic +24% (max 40). |
+| ✅ | Potion of Mind | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: MND 106->126, Healing magic 26->32. Effects: MND +22% (max 20); Healing magic +24% (max 40). |
+| ✅ | Potion of Piety | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: PIE 106->126, Magic evasion 26->32. Effects: PIE +22% (max 20); Magic evasion +24% (max 40). |
+| ✅ | Potion of Strength | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (0:30). Stats: STR 106->126, Attack 70->88. Effects: STR +22% (max 20); Attack +26% (max 45). |
+| ✅ | Potion of Vitality | EnchantMedicineItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Medicated icon (1:00). Stats: VIT 106->126, Defense 70->88. Effects: VIT +22% (max 20); Defense +26% (max 45). |
 
 ## FoodItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ✅ | Boiled Egg | FoodItem | [#9](https://github.com/tagban/xivlegacy-server/pull/9) | Client: Well Fed, 30:00, max HP +15% (cap 30). Effects: HP +15% |
-| ⬜ | Acorn Cookie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: VIT +3% (max 41); type 41: 6; Defense +8%. |
-| ⬜ | Ala Mhigan Fighting Fish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Aldgoat Chuck | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Aldgoat Milk | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +20% (max 5); type 5: 5; Craftsmanship +20%. |
-| ⬜ | Aldgoat Steak | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: STR +4% (max 30); type 30: 5; Attack +9%. |
-| ⬜ | Allagan Snail | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Alligator Garfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Alligator Pear | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Alligator Salad | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +16% (max 22); VIT +4% (max 11); type 22: 11 (max 5); Evasion +8%. |
-| ⬜ | Aloe | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Alpine Parsnip | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Antelope Shank | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Apkallu Egg | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Apkallu Omelette | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +5%. |
-| ⬜ | Apple Juice | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +14% (max 120); type 120: 12; MP +7%. |
-| ⬜ | Apple Tart | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +5% (max 10); type 10: 4; Attack magic +10%. |
-| ⬜ | Ash Tuna | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Baked Sole | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +9% (max 15); INT +4% (max 7); type 15: 7 (max 5); Accuracy +9%. |
-| ⬜ | Beef Stew | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +12% (max 32); type 15001: 15 (max 15); type 32: 15; Magic evasion +6%. |
-| ⬜ | Bianaq Bream | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Black Eel | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Black Ghost | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Black Sole | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Black Truffle | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Blindfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Blood Currant Tart | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +3% (max 24); type 24: 6; Attack magic +7%. |
-| ⬜ | Blood Currants | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Blowfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Blue Cheese | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +16% (max 10); type 10: 10; Craftsmanship +16%. |
-| ⬜ | Boiled Bream | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +9% (max 17); type 15020: 10 (max 7); type 17: 7; Accuracy +9%. |
-| ⬜ | Boiled Crayfish | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 7); PIE +7% (max 3); type 7: 3 (max 3); Accuracy +13%. |
-| ⬜ | Bone Crayfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Bouillabaisse | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +12% (max 31); INT +3% (max 15); type 31: 15 (max 7); Magic evasion +6%. |
-| ⬜ | Box Turtle | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Braised Pipira | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 7); DEX +7% (max 3); type 7: 3 (max 3); Accuracy +13%. |
-| ⬜ | Brass Loach | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Bubble Chocolate | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +5% (max 9); type 9: 4; Attack magic +10%. |
-| ⬜ | Buffalo Beans | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Buffalo Milk | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +18% (max 7); type 7: 7; Craftsmanship +18%. |
-| ⬜ | Buffalo Sirloin | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Button Mushroom | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Button Mushroom Saute | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +3% (max 32); type 32: 7; Magic accuracy +7%. |
-| ⬜ | Buttons in a Blanket | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +3% (max 34); type 34: 7; Magic accuracy +7%. |
-| ⬜ | Cave Cherax | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Cawl Cennin | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +14% (max 25); PIE +3% (max 12); type 25: 12 (max 6); Magic evasion +7%. |
-| ⬜ | Chamomile Tea | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +16% (max 80); type 80: 10; MP +8%. |
-| ⬜ | Chanterelle | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Chanterelle Saute | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +7% (max 7); type 7: 3; Magic accuracy +13%. |
-| ⬜ | Chicken Breast | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Chicken Egg | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Chicken and Mushrooms | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +5% (max 11); type 11: 4; Magic accuracy +11%. |
-| ⬜ | Cieldalaes Clam | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Cieldalaes Spinach | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Cinderfoot Olive | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Coerthas Carrot | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Consecrated Chocolate | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +10%. |
-| ⬜ | Coral Butterfly | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Cornbread | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: DEX +4% (max 32); type 32: 5; Defense +9%. |
-| ⬜ | Cottage Cheese | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +18% (max 8); type 8: 8; Craftsmanship +18%. |
-| ⬜ | Crayfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Cream Cheese | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +14% (max 12); type 12: 12; Craftsmanship +14%. |
-| ⬜ | Crimson Crayfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Crowned Cake | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +3% (max 34); type 34: 7; Attack magic +6%. |
-| ⬜ | Crumpet | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +4% (max 17); type 17: 5; Attack magic +8%. |
-| ⬜ | Dalamud Nut | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Dark Bass | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Dark Pretzel | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: VIT +4% (max 30); type 30: 5; Defense +9%. |
-| ⬜ | Dart Frog | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Deviled Eggs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +6%. |
-| ⬜ | Dinichthys | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Dodo Egg | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Dodo Omelette | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15005: 2 (max 45); HP +13%. |
-| ⬜ | Dodo Tenderloin | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Dried Prunes | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15038: 5 (max 15); Attack magic +8%. |
-| ⬜ | Dzemael Gratin | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +12% (max 31); MND +3% (max 15); type 31: 15 (max 7); Magic evasion +6%. |
-| ⬜ | Eel Pie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 12); STR +5% (max 5); type 12: 5 (max 4); Accuracy +11%. |
-| ⬜ | Eft Steak | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +3% (max 51); type 51: 7; Attack +7%. |
-| ⬜ | Eft Tail | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Emperor Fish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Faerie Apple | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Finger Sandwich | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: DEX +3% (max 53); type 53: 7; Defense +7%. |
-| ⬜ | Finger Shrimp | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Fish Soup | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +12% (max 31); PIE +3% (max 15); type 31: 15 (max 7); Magic evasion +6%. |
-| ⬜ | Flatbread | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: VIT +7% (max 15); type 15: 3; Defense +13%. |
-| ⬜ | Forest Miq'abob | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +4% (max 16); type 16: 5; Magic accuracy +9%. |
-| ⬜ | Fried Egg | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +8%. |
-| ⬜ | Frumenty | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +20% (max 10); PIE +7% (max 5); type 10: 5 (max 3); Magic evasion +12%. |
-| ⬜ | Giant Catfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Giant Donko | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Giant Squid | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Gigant Octopus | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Gil Bun | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Ginger Cookie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +4% (max 17); type 17: 5; Attack magic +8%. |
-| ⬜ | Grape Juice | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +18% (max 50); type 50: 7; MP +10%. |
-| ⬜ | Gridanian Chestnut | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Gridanian Walnut | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Grilled Carp | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 7); VIT +7% (max 3); type 7: 3 (max 3); Accuracy +13%. |
-| ⬜ | Grilled Dodo | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: DEX +5% (max 22); type 22: 4; Attack +11%. |
-| ⬜ | Grilled Trout | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 7); INT +7% (max 3); type 7: 3 (max 3); Accuracy +13%. |
-| ⬜ | Gysahl Greens | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Hammerhead Shark | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Haraldr Haddock | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Heart Chocolate | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +10%. |
-| ⬜ | Helmet Crab | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Highland Parsley | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Honey Muffin | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: DEX +5% (max 22); type 22: 4; Defense +11%. |
-| ⬜ | Hourglass Biscuit | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +13%. |
-| ⬜ | Indigo Herring | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Iron Acorn | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Jack-o'-lantern | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +20% (max 10); VIT +7% (max 5); type 10: 5 (max 3); Evasion +12%. |
-| ⬜ | Jade Peas | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Jellyfish Umbrella | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Jerked Beef | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: PIE +3% (max 51); type 51: 7; Attack +7%. |
-| ⬜ | King Crab | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Knight's Bread | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: DEX +3% (max 41); type 41: 6; Defense +8%. |
-| ⬜ | Kukuru Bean | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | La Noscean Lettuce | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | La Noscean Orange | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | La Noscean Toast | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: VIT +3% (max 51); type 51: 7; Defense +7%. |
-| ⬜ | Lalafellin Lentil | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Lamp Marimo | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Landtrap Salad | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +12% (max 31); INT +3% (max 15); type 31: 15 (max 7); Evasion +6%. |
-| ⬜ | Lava Toad | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Lava Toad Legs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +8% (max 34); INT +3% (max 11); type 34: 11 (max 7); Accuracy +7%. |
-| ⬜ | Lentils & Chestnuts | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +18% (max 15); PIE +5% (max 7); type 15: 7 (max 4); Magic evasion +10%. |
-| ⬜ | Lowland Grapes | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Maiden Artichoke | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Maiden Carp | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Malm Kelp | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Marmot Meat | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Marmot Steak | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: STR +7% (max 15); type 15: 3; Attack +13%. |
-| ⬜ | Mazlaya Marlin | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Meat Miq'abob | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: PIE +5% (max 22); type 22: 4; Attack +11%. |
-| ⬜ | Megalocrab Leg | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Megalodon | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Merlthor Goby | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Midland Cabbage | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Millioncorn | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Mineral Water | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Mizzenmast Biscuit | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +13%. |
-| ⬜ | Mole Loaf | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: STR +5% (max 24); type 24: 4; Attack +11%. |
-| ⬜ | Mole Meat | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Monke Onke | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Moon Nut | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Mugwort Carp | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +9% (max 23); type 15001: 10 (max 9); type 23: 9; Accuracy +8%. |
-| ⬜ | Mulled Tea | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +12% (max 160); type 15009: 3 (max 16); type 160: 16; MP +6%. |
-| ⬜ | Mustard Eggs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +10%. |
-| ⬜ | Mutton Loin | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Mutton Stew | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +20% (max 10); MND +7% (max 5); type 10: 5 (max 3); Magic evasion +12%. |
-| ⬜ | Nautilus | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Nether Newt | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Nopales | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Northern Pike | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Ocean Cloud | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Ogre Pumpkin | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Orange Juice | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +20% (max 30); type 30: 5; MP +15%. |
-| ⬜ | Ore Fruitcake | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +12%. |
-| ⬜ | Orobon Liver | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Orobon Stew | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +16% (max 22); MND +4% (max 10); type 22: 10 (max 5); Magic evasion +8%. |
-| ⬜ | Parsnip Salad | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +18% (max 17); INT +5% (max 7); type 17: 7 (max 4); Evasion +10%. |
-| ⬜ | Pastry Fish | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MND +3% (max 33); type 33: 7; Attack magic +6%. |
-| ⬜ | Pea Soup | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +16% (max 20); INT +4% (max 10); type 20: 10 (max 5); Magic evasion +8%. |
-| ⬜ | Pearl Chocolate | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15038: 5 (max 9); Attack magic +10%. |
-| ⬜ | Pineapple Juice | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Magic craftsmanship +12% (max 190); type 190: 15; MP +5%. |
-| ⬜ | Pipira | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Pirarucu | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Pixie Plums | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Popoto | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Prickly Pineapple | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Princess Pudding | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +12%. |
-| ⬜ | Pudding Flesh | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Puk Egg | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Pumpkin Cookie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +12%. |
-| ⬜ | Rabbit Pie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +5% (max 24); type 24: 4; Attack +11%. |
-| ⬜ | Rainbow Trout | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Raisins | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +7% (max 6); type 6: 3; Attack magic +12%. |
-| ⬜ | Ramhorn Zucchini | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Raptor Shank | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Raptor Stew | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: INT +3% (max 23); type 23: 6; Magic accuracy +8%. |
-| ⬜ | Ratatouille | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +14% (max 25); type 15001: 15 (max 12); type 25: 12; Magic evasion +7%. |
-| ⬜ | Ratstool | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Raw Oyster | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 11); DEX +5% (max 5); type 11: 5 (max 4); Accuracy +11%. |
-| ⬜ | Razor Clam | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | River Crab | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Roast Dodo | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack +9%. |
-| ⬜ | Roasted Nopales | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +18% (max 15); VIT +5% (max 7); type 15: 7 (max 4); Evasion +10%. |
-| ⬜ | Rock Lobster | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Rolanberry | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Rolanberry Cheese | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +11% (max 15); type 15: 15; Craftsmanship +12%. |
-| ⬜ | Rolanberry Lassi | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Perception +12% (max 15); type 15: 15; Craftsmanship +11%. |
-| ⬜ | Roost Biscuit | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Defense +13%. |
-| ⬜ | Rothlyt Oyster | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Ruby Tomato | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Saber Sardine | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Salamander Tail | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Salmon Meuniere | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 11); PIE +5% (max 5); type 11: 5 (max 4); Accuracy +11%. |
-| ⬜ | Salt Cod | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 7); MND +7% (max 3); type 7: 3 (max 3); Accuracy +13%. |
-| ⬜ | Salt Cod Puffs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +8% (max 34); DEX +3% (max 11); type 34: 11 (max 7); Accuracy +7%. |
-| ⬜ | Salt Leek | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sandfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sauerkraut | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +14% (max 25); INT +3% (max 13); type 25: 13 (max 6); Evasion +7%. |
-| ⬜ | Scrambled Eggs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP +7%. |
-| ⬜ | Sea Cucumber | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sea Pickle | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Shepherd's Pie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15022: 10 (max 32); Attack +9%. |
-| ⬜ | Shriekshroom | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Silver Shark | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Smoked Raptor | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: STR +3% (max 41); type 41: 6; Attack +8%. |
-| ⬜ | Snowflake Peak | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +10%. |
-| ⬜ | Southern Pike | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Spinach Saute | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +16% (max 20); INT +4% (max 10); type 20: 10 (max 5); Evasion +8%. |
-| ⬜ | Starlight Log | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +7%. |
-| ⬜ | Sticky Rice | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Stone Soup | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +16% (max 20); PIE +4% (max 10); type 20: 10 (max 5); Magic evasion +8%. |
-| ⬜ | Striped Goby | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Stuffed Artichoke | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +14% (max 28); VIT +3% (max 12); type 28: 12 (max 6); Evasion +7%. |
-| ⬜ | Stuffed Cabbage | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +8% (max 34); PIE +3% (max 11); type 34: 11 (max 7); Accuracy +7%. |
-| ⬜ | Sun Lemon | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sunfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sunflower Seeds | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Sweet Rice Cake | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +10%. |
-| ⬜ | Takitaro | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Tiger Cod | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Titanic Sawfish | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Tomato Pie | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Gathering +12% (max 33); VIT +3% (max 16); type 33: 16 (max 7); Evasion +6%. |
-| ⬜ | Trapper's Quiche | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: type 15005: 10 (max 230); HP +5%. |
-| ⬜ | Tree Toad | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Tree Toad Legs | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +10% (max 8); STR +7% (max 3); type 8: 3 (max 3); Accuracy +13%. |
-| ⬜ | Tricorn | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Tuna Miq'abob | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Control +9% (max 24); STR +3% (max 9); type 24: 9 (max 6); Accuracy +8%. |
-| ⬜ | Velodyna Carp | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Vongola Clam | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Wahoo | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Walnut Bread | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: VIT +5% (max 22); type 22: 4; Defense +11%. |
-| ⬜ | White Chocolate | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Attack magic +10%. |
-| ⬜ | White Truffle | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Wild Onion | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Wizard Eggplant | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Young Dodo Roaster | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Yugr'am Salmon | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Zoni | FoodItem |  | Same path as the tested Boiled Egg ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: Output +20% (max 11); type 11: 5; Magic evasion +12%. |
-| ⬜ | [en] | FoodItem |  | Refused ("cannot be used now"): no effect data in the item table. |
+| ✅ | Acorn Cookie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->75, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +8% (max 41); VIT +3% (max 6); EXP +3%. |
+| ✅ | Ala Mhigan Fighting Fish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Aldgoat Chuck | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Aldgoat Milk | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 11->13. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +20% (max 5); Perception +20% (max 5); EXP +3%. |
+| ✅ | Aldgoat Steak | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 85->92, STR 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +9% (max 30); STR +4% (max 5); EXP +3%. |
+| ✅ | Allagan Snail | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Alligator Garfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Alligator Pear | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Alligator Salad | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 144->155, Gathering 22->25, VIT 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +8% (max 22); Gathering +16% (max 11); VIT +4% (max 5); EXP +3%. |
+| ✅ | Aloe | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Alpine Parsnip | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Antelope Shank | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Apkallu Egg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Apkallu Omelette | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2362. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +5% (max 220); EXP +3%. |
+| ✅ | Apple Juice | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->682, Magic craftsmanship 2->2. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +7% (max 120); Magic craftsmanship +14% (max 12); EXP +3%. |
+| ✅ | Apple Tart | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); INT +5% (max 4); EXP +3%. |
+| ✅ | Ash Tuna | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Baked Sole | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->78, Control 3->3, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +9% (max 15); Control +9% (max 7); INT +4% (max 5); EXP +3%. |
+| ✅ | Beef Stew | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 5->5, HP 2250->2265. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +6% (max 32); Output +12% (max 15); HP (flat) +15; EXP +3%. |
+| ✅ | Bianaq Bream | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Black Eel | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Black Ghost | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Black Sole | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Black Truffle | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Blindfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Blood Currant Tart | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->28, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +7% (max 24); INT +3% (max 6); EXP +3%. |
+| ✅ | Blood Currants | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Blowfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Blue Cheese | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 8->9. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +16% (max 10); Perception +16% (max 10); EXP +3%. |
+| ✅ | Boiled Bream | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->78, Control 3->3, Crit rate 0->10. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +9% (max 17); Control +9% (max 7); Crit rate (flat) +10; EXP +3%. |
+| ✅ | Boiled Crayfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 7); Control +10% (max 3); PIE +7% (max 3); EXP +3%. |
+| ✅ | Boiled Egg | FoodItem | [#9](https://github.com/tagban/xivlegacy-server/pull/9), [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2280. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +15% (max 30); EXP +3%. |
+| ✅ | Bone Crayfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Bouillabaisse | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 6->6, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +6% (max 31); Output +12% (max 15); INT +3% (max 7); EXP +3%. |
+| ✅ | Box Turtle | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Braised Pipira | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, DEX 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 7); Control +10% (max 3); DEX +7% (max 3); EXP +3%. |
+| ✅ | Brass Loach | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Bubble Chocolate | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, MND 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 9); MND +5% (max 4); EXP +3%. |
+| ✅ | Buffalo Beans | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Buffalo Milk | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 13->15. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +18% (max 7); Perception +18% (max 7); EXP +3%. |
+| ✅ | Buffalo Sirloin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Button Mushroom | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Button Mushroom Saute | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->27, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +7% (max 32); MND +3% (max 7); EXP +3%. |
+| ✅ | Buttons in a Blanket | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->27, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +7% (max 34); INT +3% (max 7); EXP +3%. |
+| ✅ | Cave Cherax | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Cawl Cennin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 5->5, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +7% (max 25); Output +14% (max 12); PIE +3% (max 6); EXP +3%. |
+| ✅ | Chamomile Tea | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->689, Magic craftsmanship 2->2. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +8% (max 80); Magic craftsmanship +16% (max 10); EXP +3%. |
+| ✅ | Chanterelle | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Chanterelle Saute | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->29, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +13% (max 7); MND +7% (max 3); EXP +3%. |
+| ✅ | Chicken Breast | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Chicken Egg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Chicken and Mushrooms | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->28, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +11% (max 11); INT +5% (max 4); EXP +3%. |
+| ✅ | Cieldalaes Clam | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Cieldalaes Spinach | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Cinderfoot Olive | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Coerthas Carrot | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Consecrated Chocolate | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); EXP +3%. |
+| ✅ | Coral Butterfly | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Cornbread | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->76, DEX 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +9% (max 32); DEX +4% (max 5); EXP +3%. |
+| ✅ | Cottage Cheese | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 0->8. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +18% (max 8); Perception +18% (max 8); EXP +3%. |
+| ✅ | Crayfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Cream Cheese | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 9->10. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +14% (max 12); Perception +14% (max 12); EXP +3%. |
+| ✅ | Crimson Crayfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Crowned Cake | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->28, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +6% (max 34); INT +3% (max 7); EXP +3%. |
+| ✅ | Crumpet | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +8% (max 17); INT +4% (max 5); EXP +3%. |
+| ✅ | Dalamud Nut | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Dark Bass | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Dark Pretzel | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->76, VIT 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +9% (max 30); VIT +4% (max 5); EXP +3%. |
+| ✅ | Dart Frog | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Deviled Eggs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2385. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +6% (max 180); EXP +3%. |
+| ✅ | Dinichthys | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Dodo Egg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Dodo Omelette | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2295, VIT 106->108. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +13% (max 45); VIT (flat) +2; EXP +3%. |
+| ✅ | Dodo Tenderloin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Dried Prunes | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, mod 37 0->5. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +8% (max 15); type 15038 +5; EXP +3%. |
+| ✅ | Dzemael Gratin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 5->5, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +6% (max 31); Output +12% (max 15); MND +3% (max 7); EXP +3%. |
+| ✅ | Eel Pie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, STR 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +11% (max 12); Control +10% (max 5); STR +5% (max 4); EXP +3%. |
+| ✅ | Eft Steak | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->74, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +7% (max 51); INT +3% (max 7); EXP +3%. |
+| ✅ | Eft Tail | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Emperor Fish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Faerie Apple | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Finger Sandwich | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->74, DEX 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +7% (max 53); DEX +3% (max 7); EXP +3%. |
+| ✅ | Finger Shrimp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Fish Soup | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 6->6, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +6% (max 31); Output +12% (max 15); PIE +3% (max 7); EXP +3%. |
+| ✅ | Flatbread | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->79, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +13% (max 15); VIT +7% (max 3); EXP +3%. |
+| ✅ | Forest Miq'abob | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->28, MND 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +9% (max 16); MND +4% (max 5); EXP +3%. |
+| ✅ | Fried Egg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2340. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +8% (max 90); EXP +3%. |
+| ✅ | Frumenty | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->29, Output 0->5, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +12% (max 10); Output +20% (max 5); PIE +7% (max 3); EXP +3%. |
+| ✅ | Giant Catfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Giant Donko | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Giant Squid | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Gigant Octopus | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Gil Bun | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Ginger Cookie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, MND 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +8% (max 17); MND +4% (max 5); EXP +3%. |
+| ✅ | Grape Juice | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->688, Magic craftsmanship 2->2. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +10% (max 50); Magic craftsmanship +18% (max 7); EXP +3%. |
+| ✅ | Gridanian Chestnut | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Gridanian Walnut | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Grilled Carp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 0->3, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 7); Control +10% (max 3); VIT +7% (max 3); EXP +3%. |
+| ✅ | Grilled Dodo | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->77, DEX 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +11% (max 22); DEX +5% (max 4); EXP +3%. |
+| ✅ | Grilled Trout | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 7); Control +10% (max 3); INT +7% (max 3); EXP +3%. |
+| ✅ | Gysahl Greens | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Hammerhead Shark | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Haraldr Haddock | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Heart Chocolate | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); EXP +3%. |
+| ✅ | Helmet Crab | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Highland Parsley | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Honey Muffin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->77, DEX 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +11% (max 22); DEX +5% (max 4); EXP +3%. |
+| ✅ | Hourglass Biscuit | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->79. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +13% (max 20); EXP +3%. |
+| ✅ | Indigo Herring | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Iron Acorn | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Jack-o'-lantern | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 90->100, Gathering 10->12, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +12% (max 10); Gathering +20% (max 5); VIT +7% (max 3); EXP +3%. |
+| ✅ | Jade Peas | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Jellyfish Umbrella | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Jerked Beef | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->74, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +7% (max 51); PIE +3% (max 7); EXP +3%. |
+| ✅ | King Crab | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Knight's Bread | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->75, DEX 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +8% (max 41); DEX +3% (max 6); EXP +3%. |
+| ✅ | Kukuru Bean | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | La Noscean Lettuce | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | La Noscean Orange | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | La Noscean Toast | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->74, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +7% (max 51); VIT +3% (max 7); EXP +3%. |
+| ✅ | Lalafellin Lentil | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Lamp Marimo | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Landtrap Salad | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 100->106, Gathering 12->13, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +6% (max 31); Gathering +12% (max 15); INT +3% (max 7); EXP +3%. |
+| ✅ | Lava Toad | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Lava Toad Legs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->77, Control 3->3, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +7% (max 34); Control +8% (max 11); INT +3% (max 7); EXP +3%. |
+| ✅ | Lentils & Chestnuts | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->28, Output 5->5, PIE 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +10% (max 15); Output +18% (max 7); PIE +5% (max 4); EXP +3%. |
+| ✅ | Lowland Grapes | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Maiden Artichoke | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Maiden Carp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Malm Kelp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Marmot Meat | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Marmot Steak | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->79, STR 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +13% (max 15); STR +7% (max 3); EXP +3%. |
+| ✅ | Mazlaya Marlin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Meat Miq'abob | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 85->94, PIE 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +11% (max 22); PIE +5% (max 4); EXP +3%. |
+| ✅ | Megalocrab Leg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Megalodon | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Merlthor Goby | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Midland Cabbage | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Millioncorn | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Mineral Water | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Mizzenmast Biscuit | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->79. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +13% (max 20); EXP +3%. |
+| ✅ | Mole Loaf | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->77, STR 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +11% (max 24); STR +5% (max 4); EXP +3%. |
+| ✅ | Mole Meat | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Monke Onke | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Moon Nut | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Mugwort Carp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->77, Control 3->3, HP 2250->2260. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +8% (max 23); Control +9% (max 9); HP (flat) +10; EXP +3%. |
+| ✅ | Mulled Tea | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->676, Magic craftsmanship 2->2, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +6% (max 160); Magic craftsmanship +12% (max 16); PIE (flat) +3; EXP +3%. |
+| ✅ | Mustard Eggs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2320. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +10% (max 70); EXP +3%. |
+| ✅ | Mutton Loin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Mutton Stew | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->29, Output 5->6, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +12% (max 10); Output +20% (max 5); MND +7% (max 3); EXP +3%. |
+| ✅ | Nautilus | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Nether Newt | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Nopales | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Northern Pike | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Ocean Cloud | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Ogre Pumpkin | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Orange Juice | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->668, Magic craftsmanship 2->2. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +15% (max 30); Magic craftsmanship +20% (max 5); EXP +3%. |
+| ✅ | Ore Fruitcake | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->30. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +12% (max 7); EXP +3%. |
+| ✅ | Orobon Liver | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Orobon Stew | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->28, Output 7->8, MND 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +8% (max 22); Output +16% (max 10); MND +4% (max 5); EXP +3%. |
+| ✅ | Parsnip Salad | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 106->116, Gathering 13->15, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +10% (max 17); Gathering +18% (max 7); INT +5% (max 4); EXP +3%. |
+| ✅ | Pastry Fish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->28, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +6% (max 33); MND +3% (max 7); EXP +3%. |
+| ✅ | Pea Soup | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->28, Output 5->5, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +8% (max 20); Output +16% (max 10); INT +4% (max 5); EXP +3%. |
+| ✅ | Pearl Chocolate | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29, mod 37 5->10. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 9); type 15038 +5; EXP +3%. |
+| ✅ | Pineapple Juice | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: MP 638->669, Magic craftsmanship 2->2. The EXP bonus applies to every EXP gain (unit-tested). Effects: MP +5% (max 190); Magic craftsmanship +12% (max 15); EXP +3%. |
+| ✅ | Pipira | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Pirarucu | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Pixie Plums | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Popoto | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Prickly Pineapple | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Princess Pudding | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->30. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +12% (max 7); EXP +3%. |
+| ✅ | Pudding Flesh | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Puk Egg | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Pumpkin Cookie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->30. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +12% (max 7); EXP +3%. |
+| ✅ | Rabbit Pie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->77, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +11% (max 24); INT +5% (max 4); EXP +3%. |
+| ✅ | Rainbow Trout | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Raisins | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->30, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +12% (max 6); INT +7% (max 3); EXP +3%. |
+| ✅ | Ramhorn Zucchini | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Raptor Shank | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Raptor Stew | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic accuracy 26->28, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic accuracy +8% (max 23); INT +3% (max 6); EXP +3%. |
+| ✅ | Ratatouille | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->27, Output 5->5, HP 2250->2265. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +7% (max 25); Output +14% (max 12); HP (flat) +15; EXP +3%. |
+| ✅ | Ratstool | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Raw Oyster | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, DEX 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +11% (max 11); Control +10% (max 5); DEX +5% (max 4); EXP +3%. |
+| ✅ | Razor Clam | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | River Crab | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Roast Dodo | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->76. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +9% (max 33); EXP +3%. |
+| ✅ | Roasted Nopales | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 131->144, Gathering 19->22, VIT 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +10% (max 15); Gathering +18% (max 7); VIT +5% (max 4); EXP +3%. |
+| ✅ | Rock Lobster | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Rolanberry | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Rolanberry Cheese | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 10->11. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +12% (max 15); Perception +11% (max 15); EXP +3%. |
+| ✅ | Rolanberry Lassi | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Craftsmanship 3->3, Perception 15->16. The EXP bonus applies to every EXP gain (unit-tested). Effects: Craftsmanship +11% (max 15); Perception +12% (max 15); EXP +3%. |
+| ✅ | Roost Biscuit | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->79. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +13% (max 20); EXP +3%. |
+| ✅ | Rothlyt Oyster | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Ruby Tomato | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Saber Sardine | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Salamander Tail | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Salmon Meuniere | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, PIE 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +11% (max 11); Control +10% (max 5); PIE +5% (max 4); EXP +3%. |
+| ✅ | Salt Cod | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->79, Control 3->3, MND 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 7); Control +10% (max 3); MND +7% (max 3); EXP +3%. |
+| ✅ | Salt Cod Puffs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->77, Control 3->3, DEX 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +7% (max 34); Control +8% (max 11); DEX +3% (max 7); EXP +3%. |
+| ✅ | Salt Leek | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sandfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sauerkraut | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 116->124, Gathering 15->17, INT 108->111. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +7% (max 25); Gathering +14% (max 13); INT +3% (max 6); EXP +3%. |
+| ✅ | Scrambled Eggs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2380. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +7% (max 130); EXP +3%. |
+| ✅ | Sea Cucumber | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sea Pickle | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Shepherd's Pie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->76, Crit power 0->10. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +9% (max 32); Crit power (flat) +10; EXP +3%. |
+| ✅ | Shriekshroom | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Silver Shark | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Smoked Raptor | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack 70->75, STR 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack +8% (max 41); STR +3% (max 6); EXP +3%. |
+| ✅ | Snowflake Peak | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); EXP +3%. |
+| ✅ | Southern Pike | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Spinach Saute | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 84->90, Gathering 0->10, INT 108->112. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +8% (max 20); Gathering +16% (max 10); INT +4% (max 5); EXP +3%. |
+| ✅ | Starlight Log | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->28. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +7% (max 24); EXP +3%. |
+| ✅ | Sticky Rice | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Stone Soup | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->28, Output 5->5, PIE 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +8% (max 20); Output +16% (max 10); PIE +4% (max 5); EXP +3%. |
+| ✅ | Striped Goby | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Stuffed Artichoke | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 155->165, Gathering 25->28, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +7% (max 28); Gathering +14% (max 12); VIT +3% (max 6); EXP +3%. |
+| ✅ | Stuffed Cabbage | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->77, Control 3->3, PIE 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +7% (max 34); Control +8% (max 11); PIE +3% (max 7); EXP +3%. |
+| ✅ | Sun Lemon | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sunfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sunflower Seeds | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Sweet Rice Cake | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); EXP +3%. |
+| ✅ | Takitaro | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Tiger Cod | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Titanic Sawfish | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Tomato Pie | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Evasion 124->131, Gathering 17->19, VIT 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Evasion +6% (max 33); Gathering +12% (max 16); VIT +3% (max 7); EXP +3%. |
+| ✅ | Trapper's Quiche | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: HP 2250->2362, VIT 106->116. The EXP bonus applies to every EXP gain (unit-tested). Effects: HP +5% (max 230); VIT (flat) +10; EXP +3%. |
+| ✅ | Tree Toad | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Tree Toad Legs | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->80, Control 3->3, STR 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +13% (max 8); Control +10% (max 3); STR +7% (max 3); EXP +3%. |
+| ✅ | Tricorn | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Tuna Miq'abob | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Accuracy 72->77, Control 3->3, STR 106->109. The EXP bonus applies to every EXP gain (unit-tested). Effects: Accuracy +8% (max 24); Control +9% (max 9); STR +3% (max 6); EXP +3%. |
+| ✅ | Velodyna Carp | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Vongola Clam | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Wahoo | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Walnut Bread | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Defense 70->77, VIT 106->110. The EXP bonus applies to every EXP gain (unit-tested). Effects: Defense +11% (max 22); VIT +5% (max 4); EXP +3%. |
+| ✅ | White Chocolate | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Attack magic 27->29. The EXP bonus applies to every EXP gain (unit-tested). Effects: Attack magic +10% (max 10); EXP +3%. |
+| ✅ | White Truffle | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Wild Onion | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Wizard Eggplant | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Young Dodo Roaster | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Yugr'am Salmon | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
+| ✅ | Zoni | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: Magic evasion 26->29, Output 6->7. The EXP bonus applies to every EXP gain (unit-tested). Effects: Magic evasion +12% (max 11); Output +20% (max 5); EXP +3%. |
+| ✅ | [en] | FoodItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: Well Fed icon (30:00). Stats: EXP only. The EXP bonus applies to every EXP gain (unit-tested). Effects: EXP +3%. |
 
 ## PotionItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ✅ | Potion | PotionItem | [#9](https://github.com/tagban/xivlegacy-server/pull/9) | Client: heals 100 at 40% of max; second use inside the recast refused. Effects: HP restore 40% |
-| ⬜ | Dusken Draught | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 50%. |
-| ⬜ | Earth Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Earth Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | Elixir | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30% (max 2000); type 2000: 1050; HP restore 50%. |
-| ⬜ | Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 40%. |
-| ⬜ | Fire Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Fire Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | Hi-ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Hi-potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 30%. |
-| ⬜ | Hyper Ether | PotionItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | Ice Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Ice Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | Kiss of the Morning Meadow | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Lightning Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Lightning Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | Mega-ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 20%. |
-| ⬜ | Mega-potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 20%. |
-| ⬜ | Onyx Tears | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 20% (max 850); type 850: 600; HP restore 20%. |
-| ⬜ | Water Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Water Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | Wind Ether | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: MP restore 30%. |
-| ⬜ | Wind Potion | PotionItem |  | Same path as the tested Potion ([#9](https://github.com/tagban/xivlegacy-server/pull/9)). Effects: HP restore 40%. |
-| ⬜ | [en] | PotionItem |  | Refused ("cannot be used now"): no effect data in the item table. |
-| ⬜ | [en] | PotionItem |  | Refused ("cannot be used now"): no effect data in the item table. |
+| ✅ | Dusken Draught | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +1125. Effects: HP restore +50% (max 2000). |
+| ✅ | Earth Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 630/638 +8. Effects: MP restore +30% (max 50). |
+| ✅ | Earth Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | Elixir | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +1125; MP 638/638 +0. A pool that was already full gains 0 (MP/TP were not drained first). Effects: HP restore +50% (max 2000); MP restore +30% (max 1050). |
+| ✅ | Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 62/638 +100. Effects: MP restore +40% (max 100). |
+| ✅ | Fire Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 480/638 +50. Effects: MP restore +30% (max 50). |
+| ✅ | Fire Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | Hi-ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 162/638 +191. Effects: MP restore +30% (max 300). |
+| ✅ | Hi-potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +300. Effects: HP restore +30% (max 300). |
+| ✅ | Hyper Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: refused as expected. Refused ("cannot be used now"): an unreleased placeholder with no effect data in the client or item table. |
+| ✅ | Ice Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 638/638 +0. A pool that was already full gains 0 (MP/TP were not drained first). Effects: MP restore +30% (max 50). |
+| ✅ | Ice Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | Kiss of the Morning Meadow | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 638/638 +0. A pool that was already full gains 0 (MP/TP were not drained first). Effects: MP restore +30% (max 1050). |
+| ✅ | Lightning Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 638/638 +0. A pool that was already full gains 0 (MP/TP were not drained first). Effects: MP restore +30% (max 50). |
+| ✅ | Lightning Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | Mega-ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 353/638 +127. Effects: MP restore +20% (max 600). |
+| ✅ | Mega-potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +450. Effects: HP restore +20% (max 600). |
+| ✅ | Onyx Tears | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +450; MP 638/638 +0. A pool that was already full gains 0 (MP/TP were not drained first). Effects: HP restore +20% (max 850); MP restore +20% (max 600). |
+| ✅ | Potion | PotionItem | [#9](https://github.com/tagban/xivlegacy-server/pull/9), [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 345/2250 +100. Effects: HP restore +40% (max 100). |
+| ✅ | Water Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 530/638 +50. Effects: MP restore +30% (max 50). |
+| ✅ | Water Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | Wind Ether | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): MP 580/638 +50. Effects: MP restore +30% (max 50). |
+| ✅ | Wind Potion | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: drink text shown; restored (had/max +gained): HP 300/2250 +50. Effects: HP restore +40% (max 50). |
+| ✅ | [en] | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: refused as expected. Refused ("cannot be used now"): an unreleased placeholder with no effect data in the client or item table. |
+| ✅ | [en] | PotionItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Client: refused as expected. Refused ("cannot be used now"): an unreleased placeholder with no effect data in the client or item table. |
 
 ## RaiseItem
 
 |  | Name | Kind | PRs | Notes |
 |---|---|---|---|---|
-| ⬜ | Company-issue Expectorant | RaiseItem |  | Not handled: ItemCommand refuses RaiseItem items ("cannot be used now"). |
-| ⬜ | Company-issue Tonic | RaiseItem |  | Not handled: ItemCommand refuses RaiseItem items ("cannot be used now"). |
-| ⬜ | Over-aspected Cluster | RaiseItem |  | Not handled: ItemCommand refuses RaiseItem items ("cannot be used now"). |
+| ⬜ | Company-issue Expectorant | RaiseItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Revives a KO'd ally (60% chance). Integration-tested (Tonic raises a KO'd ally, refuses a living one); not client-tested, it needs a second player. |
+| ⬜ | Company-issue Tonic | RaiseItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Revives a KO'd ally (100% chance). Integration-tested (Tonic raises a KO'd ally, refuses a living one); not client-tested, it needs a second player. |
+| ⬜ | Over-aspected Cluster | RaiseItem | [#314](https://github.com/tagban/xivlegacy-server/pull/314) | Revives a KO'd ally (100% chance). Integration-tested (Tonic raises a KO'd ally, refuses a living one); not client-tested, it needs a second player. |
 
 ## System
 

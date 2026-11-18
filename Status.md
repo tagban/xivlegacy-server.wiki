@@ -7,10 +7,10 @@ What works in XIVLegacy today, as of **2026-11-18**. "Working" means it was play
 | Area | ✅ Working | 🔧 In progress | ❌ Not working | ⬜ Untested | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Quests](Status-Quests) | 276 | 0 | 0 | 5 | 281 | 98% |
-| [Levequests](Status-Levequests) | 29 | 1 | 0 | 331 | 361 | 8% |
+| [Levequests](Status-Levequests) | 232 | 0 | 0 | 129 | 361 | 64% |
 | [Battle actions](Status-Battle-actions) | 182 | 2 | 0 | 5 | 189 | 96% |
 | [Status effects](Status-Status-effects) | 99 | 0 | 0 | 17 | 116 | 85% |
-| [Item functions](Status-Item-functions) | 7 | 0 | 0 | 346 | 353 | 2% |
+| [Item functions](Status-Item-functions) | 344 | 0 | 0 | 9 | 353 | 97% |
 | [Monster abilities](Status-Monster-abilities) | 448 | 0 | 0 | 48 | 496 | 90% |
 | [Dungeons](Status-Dungeons) | 75 | 0 | 0 | 0 | 75 | 100% |
 | [Recipes](Status-Recipes) | 5384 | 0 | 0 | 0 | 5384 | 100% |
