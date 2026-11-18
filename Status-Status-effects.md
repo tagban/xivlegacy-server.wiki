@@ -8,9 +8,9 @@ Every client status in server_statuseffects plus Well Fed (99; five server-only 
 
 | Group | ✅ | 🔧 | ❌ | ⬜ | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Other](#other) | 90 | 0 | 0 | 2 | 92 | 98% |
+| [Other](#other) | 90 | 0 | 0 | 10 | 100 | 90% |
 | [Prevent](#prevent) | 9 | 0 | 0 | 0 | 9 | 100% |
-| **All** | 99 | 0 | 0 | 2 | 101 | 98% |
+| **All** | 99 | 0 | 0 | 10 | 109 | 91% |
 
 ## Other
 
@@ -106,8 +106,16 @@ Every client status in server_statuseffects plus Well Fed (99; five server-only 
 | ✅ | Transfixion | [#126](https://github.com/tagban/xivlegacy-server/pull/126) | Client (battle client pass, 2026-11-09, !addeffect next to a swinging monster): icon yes, with countdown; stat change: []; tick: —; expiry: icon gone on time. [#126](https://github.com/tagban/xivlegacy-server/pull/126) audit: Lands ⚠️, icon ✅, stat —, tick —, expires ✅, stacks GE. No script, no prevent flags; nothing applies it. No effect. Effect script: none. |
 | ✅ | Vengeance | [#126](https://github.com/tagban/xivlegacy-server/pull/126) | Client (battle client pass, 2026-11-09, !addeffect next to a swinging monster): icon yes, with countdown; stat change: []; tick: —; expiry: icon gone on time. [#126](https://github.com/tagban/xivlegacy-server/pull/126) audit: Lands ✅, icon ✅, stat —, tick —, expires ✅, stacks Always. Hooks: onDamageTaken. Applied by: Vengeance. Effect script: yes. |
 | ✅ | Well Fed | [#9](https://github.com/tagban/xivlegacy-server/pull/9) | Client: "You are well fed.", 30:00 timer, max HP +15% (cap 30) from a Boiled Egg. Food and medicine bonuses ride it; not a server_statuseffects row (item code uses id 223999 directly). |
+| ⬜ | Burn | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Choke | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Drown | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Frost | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Gold Lung | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Goldbile | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Rasp | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Shock | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Shock Spikes |  | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Stygian Spikes |  | Not applied by any player battle command. Effect script: yes. |
 
 ## Prevent
 
