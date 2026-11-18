@@ -6,13 +6,13 @@ What works in XIVLegacy today, as of **2026-11-17**. "Working" means it was play
 
 | Area | ✅ Working | 🔧 In progress | ❌ Not working | ⬜ Untested | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Quests](Status-Quests) | 267 | 0 | 0 | 14 | 281 | 95% |
+| [Quests](Status-Quests) | 273 | 0 | 0 | 8 | 281 | 97% |
 | [Levequests](Status-Levequests) | 29 | 1 | 0 | 331 | 361 | 8% |
 | [Battle actions](Status-Battle-actions) | 182 | 2 | 0 | 5 | 189 | 96% |
 | [Status effects](Status-Status-effects) | 99 | 0 | 0 | 2 | 101 | 98% |
 | [Item functions](Status-Item-functions) | 7 | 0 | 0 | 346 | 353 | 2% |
-| [Monster abilities](Status-Monster-abilities) | 63 | 1 | 0 | 432 | 496 | 13% |
-| [Dungeons](Status-Dungeons) | 53 | 12 | 3 | 7 | 75 | 71% |
+| [Monster abilities](Status-Monster-abilities) | 444 | 0 | 1 | 51 | 496 | 90% |
+| [Dungeons](Status-Dungeons) | 71 | 4 | 0 | 0 | 75 | 95% |
 | [Recipes](Status-Recipes) | 5384 | 0 | 0 | 0 | 5384 | 100% |
 | [Gathering](Status-Gathering) | 15 | 99 | 0 | 0 | 114 | 13% |
 | [Zones](Status-Zones) | 85 | 1 | 25 | 0 | 111 | 77% |

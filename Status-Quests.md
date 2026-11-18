@@ -28,7 +28,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Sum](#sum) | 4 | 0 | 0 | 0 | 4 | 100% |
 | [Side quests](#side-quests) | 67 | 0 | 0 | 5 | 72 | 93% |
 | [Wld](#wld) | 12 | 0 | 0 | 0 | 12 | 100% |
-| [Spl](#spl) | 3 | 0 | 0 | 9 | 12 | 25% |
+| [Spl](#spl) | 9 | 0 | 0 | 3 | 12 | 75% |
 | [Warrior](#warrior) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [Monk](#monk) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [White Mage](#white-mage) | 6 | 0 | 0 | 0 | 6 | 100% |
@@ -40,7 +40,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Gcl](#gcl) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcg](#gcg) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcu](#gcu) | 14 | 0 | 0 | 0 | 14 | 100% |
-| **All** | 267 | 0 | 0 | 14 | 281 | 95% |
+| **All** | 273 | 0 | 0 | 8 | 281 | 97% |
 
 ## Main story
 
@@ -270,7 +270,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | The Ultimate Prank | Etc1g6 | 35 | [#203](https://github.com/tagban/xivlegacy-server/pull/203), [#205](https://github.com/tagban/xivlegacy-server/pull/205), [#210](https://github.com/tagban/xivlegacy-server/pull/210) | Mun-Tuy Cellars is filled and reachable from North Shroud ([#210](https://github.com/tagban/xivlegacy-server/pull/210)). Hunt counters tested in the client: Wandering Wight, Gnawing Gnats, Opo-opo. Turn-ins replayed to the reward in the client on 2026-11-14. |
 | ✅ | Traumaturgy | Etc1u8 | 36 | [#175](https://github.com/tagban/xivlegacy-server/pull/175) | Level 31-36 side quests. Fights and hand-ins passed in the client before [#175](https://github.com/tagban/xivlegacy-server/pull/175) merged. |
 | ✅ | Last Respects | Etc2g1 | 40 | [#203](https://github.com/tagban/xivlegacy-server/pull/203), [#204](https://github.com/tagban/xivlegacy-server/pull/204), [#205](https://github.com/tagban/xivlegacy-server/pull/205) | Quest giver placed ([#204](https://github.com/tagban/xivlegacy-server/pull/204)), field hunt spawned ([#205](https://github.com/tagban/xivlegacy-server/pull/205)), offer to reward played in the client. |
-| ✅ | A Light in the Dark | Etc200 | 45 | [#176](https://github.com/tagban/xivlegacy-server/pull/176) | Level 45-47 side quests. Fights and hand-ins passed in the client before [#176](https://github.com/tagban/xivlegacy-server/pull/176) merged. Some spots are estimates (strongbox, entry and resting-place spots; quest markers unprobed). |
+| ✅ | A Light in the Dark | Etc200 | 45 | [#176](https://github.com/tagban/xivlegacy-server/pull/176), [#303](https://github.com/tagban/xivlegacy-server/pull/303) | Played end to end in the client with its 3,500 EXP reward, including the Cutter's Cry steps ([#303](https://github.com/tagban/xivlegacy-server/pull/303)): the tomb sits by the Chimera's chamber, and leaving from it no longer stops NPC talk. |
 | ✅ | Blood Price | Etc2i2 | 45 | [#263](https://github.com/tagban/xivlegacy-server/pull/263) | Blood Price: Gwyr-Aen near Foxe at Owl's Nest, night ambush and duty, played in the client ([#263](https://github.com/tagban/xivlegacy-server/pull/263)). |
 | ✅ | Dressed to Be Killed | Etc1u2 | 45 | [#203](https://github.com/tagban/xivlegacy-server/pull/203), [#205](https://github.com/tagban/xivlegacy-server/pull/205), [#211](https://github.com/tagban/xivlegacy-server/pull/211) | Nanawa and Copperbell Mines filled ([#211](https://github.com/tagban/xivlegacy-server/pull/211)). Hunt tested in the client: Bomb Embers, Cursed Eyes, Dapper Cadavers. Turn-ins replayed to the reward in the client on 2026-11-14. |
 | ✅ | Monster of Maw Most Massive | Etc3u9 | 45 | [#203](https://github.com/tagban/xivlegacy-server/pull/203) | Offer to reward in the client; real EXP and the client table's gil/items are paid. |
@@ -307,15 +307,15 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | Gone with the Snow | Spl0i4 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
 | ✅ | Impish Impositions | Spl0i2 | 1 | [#277](https://github.com/tagban/xivlegacy-server/pull/277) | All Saints' Wake, behind the seasonal switch: runner, pumpkin-head cookie trade and imp riddles played in the client in Limsa ([#277](https://github.com/tagban/xivlegacy-server/pull/277)). Gridania/Ul'dah runners, the other eight imps and a real dusk/dawn change not seen in the client. |
 | ✅ | Winter Is Not Coming | Spl0i3 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
+| ✅ | The Dreamer's Dilemma (Gridania) | Spl0g2 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
+| ✅ | The Dreamer's Dilemma (Limsa Lominsa) | Spl0l2 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
+| ✅ | The Dreamer's Dilemma (Ul'dah) | Spl0u2 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
+| ✅ | The Dreamer's Gospel (Gridania) | Spl0g1 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
+| ✅ | The Dreamer's Gospel (Limsa Lominsa) | Spl0l1 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
+| ✅ | The Dreamer's Gospel (Ul'dah) | Spl0u1 | 5 | [#298](https://github.com/tagban/xivlegacy-server/pull/298), [#299](https://github.com/tagban/xivlegacy-server/pull/299) | Hatching-tide 2011: played in the client with the event switched on (!easter, [#298](https://github.com/tagban/xivlegacy-server/pull/298)) ([#299](https://github.com/tagban/xivlegacy-server/pull/299)). |
 | ⬜ | Bombard Backlash | Spl102 | 1 |  | Seasonal (Moonfire Faire bomb dance); not built. Seasonal events are outside the 100% count. |
 | ⬜ | Scrambled Eggs | Spl101 | 1 |  | Seasonal (Hatching-tide egg hunt); not built. Seasonal events are outside the 100% count. |
 | ⬜ | The Heat Is On | Spl0i1 | 1 |  | Seasonal (Moonfire Faire); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Dilemma (Gridania) | Spl0g2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Dilemma (Limsa Lominsa) | Spl0l2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Dilemma (Ul'dah) | Spl0u2 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Gospel (Gridania) | Spl0g1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Gospel (Limsa Lominsa) | Spl0l1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Dreamer's Gospel (Ul'dah) | Spl0u1 | 5 |  | Seasonal (Hatching-tide 2011); not built. Seasonal events are outside the 100% count. |
 
 ## Warrior
 
