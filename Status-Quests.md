@@ -1,6 +1,6 @@
 # Quests
 
-As of **2026-11-17**. Back to [[Status]].
+As of **2026-11-18**. Back to [[Status]].
 
 Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Small Talk carriers, tutorial stubs and journal category headers such as Guild Tasks are left out). The main story is scripted through Man406, the last playable 1.23b quest. The Lv20 guild quests of the seven battle classes are done; crafting and gathering guild quests wait for those systems. The side quests of #167-#169 and #174-#176 were client-tested before merging. Only scripts that have a recorded client run are Working; the other ported side-quest scripts from ioncannon/quest_system have no recorded run.
 
@@ -28,7 +28,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Sum](#sum) | 4 | 0 | 0 | 0 | 4 | 100% |
 | [Side quests](#side-quests) | 67 | 0 | 0 | 5 | 72 | 93% |
 | [Wld](#wld) | 12 | 0 | 0 | 0 | 12 | 100% |
-| [Spl](#spl) | 9 | 0 | 0 | 3 | 12 | 75% |
+| [Spl](#spl) | 12 | 0 | 0 | 0 | 12 | 100% |
 | [Warrior](#warrior) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [Monk](#monk) | 6 | 0 | 0 | 0 | 6 | 100% |
 | [White Mage](#white-mage) | 6 | 0 | 0 | 0 | 6 | 100% |
@@ -40,7 +40,7 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | [Gcl](#gcl) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcg](#gcg) | 14 | 0 | 0 | 0 | 14 | 100% |
 | [Gcu](#gcu) | 14 | 0 | 0 | 0 | 14 | 100% |
-| **All** | 273 | 0 | 0 | 8 | 281 | 97% |
+| **All** | 276 | 0 | 0 | 5 | 281 | 98% |
 
 ## Main story
 
@@ -304,8 +304,11 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 
 |  | Name | Code | Level | PRs | Notes |
 |---|---|---|---|---|---|
+| ✅ | Bombard Backlash | Spl102 | 1 | [#319](https://github.com/tagban/xivlegacy-server/pull/319) | Bombard Backlash: client-run in Limsa to completion. |
 | ✅ | Gone with the Snow | Spl0i4 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
 | ✅ | Impish Impositions | Spl0i2 | 1 | [#277](https://github.com/tagban/xivlegacy-server/pull/277) | All Saints' Wake, behind the seasonal switch: runner, pumpkin-head cookie trade and imp riddles played in the client in Limsa ([#277](https://github.com/tagban/xivlegacy-server/pull/277)). Gridania/Ul'dah runners, the other eight imps and a real dusk/dawn change not seen in the client. |
+| ✅ | Scrambled Eggs | Spl101 | 1 | [#318](https://github.com/tagban/xivlegacy-server/pull/318), [#319](https://github.com/tagban/xivlegacy-server/pull/319) | Scrambled Eggs: client-run to completion (rings, Chocobo ring); spriggan thief untested. |
+| ✅ | The Heat Is On | Spl0i1 | 1 | [#319](https://github.com/tagban/xivlegacy-server/pull/319) | The Heat Is On: client-run in Limsa to completion. |
 | ✅ | Winter Is Not Coming | Spl0i3 | 1 | [#268](https://github.com/tagban/xivlegacy-server/pull/268) | Starlight Celebration, behind the seasonal switch (!event starlight on); both quests played to completion in the client ([#268](https://github.com/tagban/xivlegacy-server/pull/268)). /snowball and the title are gaps (STUCK.md). |
 | ✅ | The Dreamer's Dilemma (Gridania) | Spl0g2 | 5 | [#299](https://github.com/tagban/xivlegacy-server/pull/299), [#306](https://github.com/tagban/xivlegacy-server/pull/306) | Hatching-tide 2011: The Dreamer's Gospel and The Dreamer's Dilemma played start to finish in the client in all three cities ([#299](https://github.com/tagban/xivlegacy-server/pull/299), carried onto develop by [#306](https://github.com/tagban/xivlegacy-server/pull/306)). |
 | ✅ | The Dreamer's Dilemma (Limsa Lominsa) | Spl0l2 | 5 | [#299](https://github.com/tagban/xivlegacy-server/pull/299), [#306](https://github.com/tagban/xivlegacy-server/pull/306) | Hatching-tide 2011: The Dreamer's Gospel and The Dreamer's Dilemma played start to finish in the client in all three cities ([#299](https://github.com/tagban/xivlegacy-server/pull/299), carried onto develop by [#306](https://github.com/tagban/xivlegacy-server/pull/306)). |
@@ -313,9 +316,6 @@ Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Sma
 | ✅ | The Dreamer's Gospel (Gridania) | Spl0g1 | 5 | [#299](https://github.com/tagban/xivlegacy-server/pull/299), [#306](https://github.com/tagban/xivlegacy-server/pull/306) | Hatching-tide 2011: The Dreamer's Gospel and The Dreamer's Dilemma played start to finish in the client in all three cities ([#299](https://github.com/tagban/xivlegacy-server/pull/299), carried onto develop by [#306](https://github.com/tagban/xivlegacy-server/pull/306)). |
 | ✅ | The Dreamer's Gospel (Limsa Lominsa) | Spl0l1 | 5 | [#299](https://github.com/tagban/xivlegacy-server/pull/299), [#306](https://github.com/tagban/xivlegacy-server/pull/306) | Hatching-tide 2011: The Dreamer's Gospel and The Dreamer's Dilemma played start to finish in the client in all three cities ([#299](https://github.com/tagban/xivlegacy-server/pull/299), carried onto develop by [#306](https://github.com/tagban/xivlegacy-server/pull/306)). |
 | ✅ | The Dreamer's Gospel (Ul'dah) | Spl0u1 | 5 | [#299](https://github.com/tagban/xivlegacy-server/pull/299), [#306](https://github.com/tagban/xivlegacy-server/pull/306) | Hatching-tide 2011: The Dreamer's Gospel and The Dreamer's Dilemma played start to finish in the client in all three cities ([#299](https://github.com/tagban/xivlegacy-server/pull/299), carried onto develop by [#306](https://github.com/tagban/xivlegacy-server/pull/306)). |
-| ⬜ | Bombard Backlash | Spl102 | 1 |  | Seasonal (Moonfire Faire bomb dance); not built. Seasonal events are outside the 100% count. |
-| ⬜ | Scrambled Eggs | Spl101 | 1 |  | Seasonal (Hatching-tide egg hunt); not built. Seasonal events are outside the 100% count. |
-| ⬜ | The Heat Is On | Spl0i1 | 1 |  | Seasonal (Moonfire Faire); not built. Seasonal events are outside the 100% count. |
 
 ## Warrior
 

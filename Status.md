@@ -1,15 +1,15 @@
 # Status
 
-What works in XIVLegacy today, as of **2026-11-17**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
+What works in XIVLegacy today, as of **2026-11-18**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
 | Area | ✅ Working | 🔧 In progress | ❌ Not working | ⬜ Untested | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Quests](Status-Quests) | 273 | 0 | 0 | 8 | 281 | 97% |
+| [Quests](Status-Quests) | 276 | 0 | 0 | 5 | 281 | 98% |
 | [Levequests](Status-Levequests) | 29 | 1 | 0 | 331 | 361 | 8% |
 | [Battle actions](Status-Battle-actions) | 182 | 2 | 0 | 5 | 189 | 96% |
-| [Status effects](Status-Status-effects) | 99 | 0 | 0 | 10 | 109 | 91% |
+| [Status effects](Status-Status-effects) | 99 | 0 | 0 | 17 | 116 | 85% |
 | [Item functions](Status-Item-functions) | 7 | 0 | 0 | 346 | 353 | 2% |
 | [Monster abilities](Status-Monster-abilities) | 448 | 0 | 0 | 48 | 496 | 90% |
 | [Dungeons](Status-Dungeons) | 75 | 0 | 0 | 0 | 75 | 100% |

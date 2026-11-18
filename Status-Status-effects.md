@@ -1,6 +1,6 @@
 # Status effects
 
-As of **2026-11-17**. Back to [[Status]].
+As of **2026-11-18**. Back to [[Status]].
 
 Every client status in server_statuseffects plus Well Fed (99; five server-only rows, the proc and EXP-chain counters, left out; names ending in 2 or 3 are separate client ids that share a name). Stat changes run since #112, every effect was audited in #126, and combat formulas read accuracy, evasion, potency and resistances since #128. Prevent-type statuses hold monsters (#95) and players (#126). Statuses the level 1-20 tests (#170) check are noted, but only client checks make a row Working.
 
@@ -8,9 +8,9 @@ Every client status in server_statuseffects plus Well Fed (99; five server-only 
 
 | Group | ✅ | 🔧 | ❌ | ⬜ | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Other](#other) | 90 | 0 | 0 | 10 | 100 | 90% |
+| [Other](#other) | 90 | 0 | 0 | 17 | 107 | 84% |
 | [Prevent](#prevent) | 9 | 0 | 0 | 0 | 9 | 100% |
-| **All** | 99 | 0 | 0 | 10 | 109 | 91% |
+| **All** | 99 | 0 | 0 | 17 | 116 | 85% |
 
 ## Other
 
@@ -106,13 +106,20 @@ Every client status in server_statuseffects plus Well Fed (99; five server-only 
 | ✅ | Transfixion | [#126](https://github.com/tagban/xivlegacy-server/pull/126) | Client (battle client pass, 2026-11-09, !addeffect next to a swinging monster): icon yes, with countdown; stat change: []; tick: —; expiry: icon gone on time. [#126](https://github.com/tagban/xivlegacy-server/pull/126) audit: Lands ⚠️, icon ✅, stat —, tick —, expires ✅, stacks GE. No script, no prevent flags; nothing applies it. No effect. Effect script: none. |
 | ✅ | Vengeance | [#126](https://github.com/tagban/xivlegacy-server/pull/126) | Client (battle client pass, 2026-11-09, !addeffect next to a swinging monster): icon yes, with countdown; stat change: []; tick: —; expiry: icon gone on time. [#126](https://github.com/tagban/xivlegacy-server/pull/126) audit: Lands ✅, icon ✅, stat —, tick —, expires ✅, stacks Always. Hooks: onDamageTaken. Applied by: Vengeance. Effect script: yes. |
 | ✅ | Well Fed | [#9](https://github.com/tagban/xivlegacy-server/pull/9) | Client: "You are well fed.", 30:00 timer, max HP +15% (cap 30) from a Boiled Egg. Food and medicine bonuses ride it; not a server_statuseffects row (item code uses id 223999 directly). |
+| ⬜ | Bloodwall |  | Not applied by any player battle command. Effect script: none. |
 | ⬜ | Burn | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Choke | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Crafters Prime |  | Not applied by any player battle command. Effect script: none. |
 | ⬜ | Drown | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Frost | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Gatherers Prime |  | Not applied by any player battle command. Effect script: none. |
 | ⬜ | Gold Lung | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Goldbile | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Lunar Curtain |  | Not applied by any player battle command. Effect script: none. |
+| ⬜ | Manawall |  | Not applied by any player battle command. Effect script: none. |
 | ⬜ | Rasp | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
+| ⬜ | Sanction |  | Not applied by any player battle command. Effect script: none. |
+| ⬜ | Shell | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Shock | [#112](https://github.com/tagban/xivlegacy-server/pull/112) | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Shock Spikes |  | Not applied by any player battle command. Effect script: yes. |
 | ⬜ | Stygian Spikes |  | Not applied by any player battle command. Effect script: yes. |
