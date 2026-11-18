@@ -86,9 +86,9 @@ Every monster move in server_battle_commands (476 client moves, classJob 0) with
 | [Magitek Vanguard](#magitek-vanguard) | 3 | 0 | 0 | 0 | 3 | 100% |
 | [Bahamut](#bahamut) | 0 | 0 | 0 | 11 | 11 | 0% |
 | [Nael van Darnus](#nael-van-darnus) | 13 | 0 | 0 | 0 | 13 | 100% |
-| [System](#system) | 7 | 0 | 0 | 7 | 14 | 50% |
+| [System](#system) | 8 | 0 | 0 | 6 | 14 | 57% |
 | [Dungeons](#dungeons) | 2 | 0 | 0 | 4 | 6 | 33% |
-| **All** | 447 | 0 | 0 | 49 | 496 | 90% |
+| **All** | 448 | 0 | 0 | 48 | 496 | 90% |
 
 ## Chimera
 
@@ -962,13 +962,13 @@ Every monster move in server_battle_commands (476 client moves, classJob 0) with
 |---|---|---|---|---|---|
 | ✅ | !usemove GM command | System |  | [#161](https://github.com/tagban/xivlegacy-server/pull/161), [#164](https://github.com/tagban/xivlegacy-server/pull/164) | Client ([#161](https://github.com/tagban/xivlegacy-server/pull/161)): all six Morbol moves fired on command. [#164](https://github.com/tagban/xivlegacy-server/pull/164)'s nearest-monster fallback is not client-checked yet. |
 | ✅ | "Readies" announcement | System |  | [#150](https://github.com/tagban/xivlegacy-server/pull/150), [#161](https://github.com/tagban/xivlegacy-server/pull/161) | The battle log shows "&lt;monster> readies &lt;move>." during the wind-up. Client ([#161](https://github.com/tagban/xivlegacy-server/pull/161)): the Morbol's moves readied before landing. |
+| ✅ | Enemy casters | System |  | [#148](https://github.com/tagban/xivlegacy-server/pull/148), [#149](https://github.com/tagban/xivlegacy-server/pull/149), [#311](https://github.com/tagban/xivlegacy-server/pull/311) | Client ([#311](https://github.com/tagban/xivlegacy-server/pull/311)): level 50 thaumaturge and conjurer enemies cast all 27 list spells with their real effects: elemental nukes, damage-over-time, enfeebles, and Stoneskin/Spikes on themselves; a self-buff no longer turns the caster on itself. |
 | ✅ | Magic moves scale with the monster | System |  | [#156](https://github.com/tagban/xivlegacy-server/pull/156) | Client: a level 52 Goblin's Bomb Toss hit for 462 instead of a flat 57. |
 | ✅ | Monster move client sweep | System |  | [#164](https://github.com/tagban/xivlegacy-server/pull/164), [#300](https://github.com/tagban/xivlegacy-server/pull/300) | Every move with a spawnable monster was forced with !usemove on a GM spawn at its level ([#300](https://github.com/tagban/xivlegacy-server/pull/300)): 328 resolved on the player; primal and raid moves were forced in their own fights. Per-move results are in each row. |
 | ✅ | Monster move lists | System |  | [#146](https://github.com/tagban/xivlegacy-server/pull/146), [#147](https://github.com/tagban/xivlegacy-server/pull/147), [#148](https://github.com/tagban/xivlegacy-server/pull/148) | 429 of 476 client moves placed in 73 kind, class and boss lists, with level gates (a monster below a move's level can't use it). Families from ZAM and archived 1.0 Gamer Escape pages. |
 | ✅ | Monsters face a target just past their reach | System |  | [#160](https://github.com/tagban/xivlegacy-server/pull/160) | Client: the Morbol faces the player while winding up and its Bad Breath hits. |
 | ✅ | Monsters use TP moves at 1000 TP | System |  | [#149](https://github.com/tagban/xivlegacy-server/pull/149), [#165](https://github.com/tagban/xivlegacy-server/pull/165) | A monster banks TP and uses a random move that reaches its target, at most one every 10 s. Client ([#165](https://github.com/tagban/xivlegacy-server/pull/165)): Shaula used her own moves at 1000 TP. |
 | ⬜ | A missed swing pulls the monster | System |  | [#157](https://github.com/tagban/xivlegacy-server/pull/157) | Misses add base hate, so a monster you keep missing fights back. Unit-tested; the client check is still to come. |
-| ⬜ | Enemy casters | System |  | [#148](https://github.com/tagban/xivlegacy-server/pull/148), [#149](https://github.com/tagban/xivlegacy-server/pull/149) | Pools with a spell list (12 caster pools) cast a random spell from it. Unit-tested only. |
 | ⬜ | Gladiator, archer and weapon-class enemies | System |  | [#151](https://github.com/tagban/xivlegacy-server/pull/151), [#154](https://github.com/tagban/xivlegacy-server/pull/154) | Enemies of those classes, and classless bandits by their weapon, use the player weaponskills at their learn level. Unit-tested only. |
 | ⬜ | Knockback moves | System |  | [#152](https://github.com/tagban/xivlegacy-server/pull/152) | Six moves carry the client's knockback bits (strengths guessed). Not checked in the client. |
 | ⬜ | Leash and walk home | System |  | [#155](https://github.com/tagban/xivlegacy-server/pull/155) | A monster led over 50 yalms from its spawn drops the fight and walks home. Unit-tested only. |
