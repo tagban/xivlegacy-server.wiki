@@ -9,9 +9,9 @@ Each 1.23b dungeon split into its parts (zone, entrances, monsters, bosses, adds
 | Group | ✅ | 🔧 | ❌ | ⬜ | Total | Done |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Thousand Maws of Toto-Rak](#thousand-maws-of-toto-rak) | 9 | 0 | 0 | 0 | 9 | 100% |
-| [Dzemael Darkhold](#dzemael-darkhold) | 8 | 1 | 0 | 0 | 9 | 89% |
-| [Aurum Vale](#aurum-vale) | 9 | 1 | 0 | 0 | 10 | 90% |
-| [Cutter's Cry](#cutters-cry) | 7 | 2 | 0 | 0 | 9 | 78% |
+| [Dzemael Darkhold](#dzemael-darkhold) | 9 | 0 | 0 | 0 | 9 | 100% |
+| [Aurum Vale](#aurum-vale) | 10 | 0 | 0 | 0 | 10 | 100% |
+| [Cutter's Cry](#cutters-cry) | 9 | 0 | 0 | 0 | 9 | 100% |
 | [Mun-Tuy Cellars](#mun-tuy-cellars) | 5 | 0 | 0 | 0 | 5 | 100% |
 | [Nanawa Mines](#nanawa-mines) | 5 | 0 | 0 | 0 | 5 | 100% |
 | [Copperbell Mines](#copperbell-mines) | 5 | 0 | 0 | 0 | 5 | 100% |
@@ -21,7 +21,7 @@ Each 1.23b dungeon split into its parts (zone, entrances, monsters, bosses, adds
 | [U'Ghamaro Mines](#ughamaro-mines) | 5 | 0 | 0 | 0 | 5 | 100% |
 | [Shposhae](#shposhae) | 4 | 0 | 0 | 0 | 4 | 100% |
 | [Castrum Novum Transmission Tower](#castrum-novum-transmission-tower) | 1 | 0 | 0 | 0 | 1 | 100% |
-| **All** | 71 | 4 | 0 | 0 | 75 | 95% |
+| **All** | 75 | 0 | 0 | 0 | 75 | 100% |
 
 ## Thousand Maws of Toto-Rak
 
@@ -47,9 +47,9 @@ Each 1.23b dungeon split into its parts (zone, entrances, monsters, bosses, adds
 | ✅ | Dzemael Darkhold | Boss placement | [#165](https://github.com/tagban/xivlegacy-server/pull/165), [#252](https://github.com/tagban/xivlegacy-server/pull/252) | Batraal, All-seeing Eye and Soulgazer are placed with BossRoom rows (15 s seal, 30 s loss, Return). Batraal's seal and loss were client-tested; the other two were seen standing on the floor. |
 | ✅ | Dzemael Darkhold | Boss move lists | [#165](https://github.com/tagban/xivlegacy-server/pull/165) | Batraal has 12 moves and the two ahrimans 3 each. Every move was forced with !usemove on bosses spawned in a field zone and resolved; none was tested in the dungeon. |
 | ✅ | Dzemael Darkhold | Adds and other monsters | [#165](https://github.com/tagban/xivlegacy-server/pull/165), [#252](https://github.com/tagban/xivlegacy-server/pull/252) | 28 empty rooms got packs of 3-4 from the dungeon's own kinds, with deepvoid slave, chain bearer and purgatory mage pools mixed in. Positions come from the client floor graph. |
+| ✅ | Dzemael Darkhold | Doors, terminal and treasure | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#62](https://github.com/tagban/xivlegacy-server/pull/62), [#63](https://github.com/tagban/xivlegacy-server/pull/63), [#64](https://github.com/tagban/xivlegacy-server/pull/64), [#258](https://github.com/tagban/xivlegacy-server/pull/258), [#260](https://github.com/tagban/xivlegacy-server/pull/260), [#310](https://github.com/tagban/xivlegacy-server/pull/310) | All 7 layout doors spawn and open. The magitek terminal takes anyone out of the copy to Boulder Downs ([#310](https://github.com/tagban/xivlegacy-server/pull/310), client-tested). No layout gate stands at a boss room, so there's nothing to seal. |
 | ✅ | Dzemael Darkhold | Quests that use it | [#62](https://github.com/tagban/xivlegacy-server/pull/62), [#63](https://github.com/tagban/xivlegacy-server/pull/63), [#64](https://github.com/tagban/xivlegacy-server/pull/64) | Com5u1/g1/l1 Into the Dark: entry, a kill inside and the terminal exit were client-tested. |
 | ✅ | Dzemael Darkhold | Party entry | [#46](https://github.com/tagban/xivlegacy-server/pull/46), [#219](https://github.com/tagban/xivlegacy-server/pull/219) | Client 2026-11-17: party entry with two clients works in Dzemael. |
-| 🔧 | Dzemael Darkhold | Doors, terminal and treasure | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#62](https://github.com/tagban/xivlegacy-server/pull/62), [#63](https://github.com/tagban/xivlegacy-server/pull/63), [#64](https://github.com/tagban/xivlegacy-server/pull/64), [#258](https://github.com/tagban/xivlegacy-server/pull/258), [#260](https://github.com/tagban/xivlegacy-server/pull/260) | All 7 layout doors now spawn in the copy (4 added in [#258](https://github.com/tagban/xivlegacy-server/pull/258)); door_04 close/open was client-tested, 05/06/e1 use the same rows. None seals a boss room. Boss chests are still to come. Boss chest spawns after the boss and drops gear, client-tested in a Dzemael copy ([#260](https://github.com/tagban/xivlegacy-server/pull/260)). |
 
 ## Aurum Vale
 
@@ -62,23 +62,23 @@ Each 1.23b dungeon split into its parts (zone, entrances, monsters, bosses, adds
 | ✅ | Aurum Vale | Boss move lists | [#165](https://github.com/tagban/xivlegacy-server/pull/165) | Coincounter has 12 moves and Miser's Mistress 9. All were forced with !usemove outside the dungeon and resolved. |
 | ✅ | Aurum Vale | Adds and other monsters | [#165](https://github.com/tagban/xivlegacy-server/pull/165), [#253](https://github.com/tagban/xivlegacy-server/pull/253) | Giltraps and aloes rosetraps wait by Miser's Mistress; 24 empty rooms got packs from the Vale's kinds plus victuals and slugs. |
 | ✅ | Aurum Vale | Hazards (goldbile pools, Gold Lung) | [#261](https://github.com/tagban/xivlegacy-server/pull/261), [#274](https://github.com/tagban/xivlegacy-server/pull/274) | Goldbile pools and Gold Lung gas played in the client ([#261](https://github.com/tagban/xivlegacy-server/pull/261), [#274](https://github.com/tagban/xivlegacy-server/pull/274)). Gold Lung stacks; Blood Drops or Esuna cure it, or it wears off 2 min after leaving the gas (cures checked by tests, wear-off in the client). |
+| ✅ | Aurum Vale | Doors and treasure | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#253](https://github.com/tagban/xivlegacy-server/pull/253), [#258](https://github.com/tagban/xivlegacy-server/pull/258), [#260](https://github.com/tagban/xivlegacy-server/pull/260), [#307](https://github.com/tagban/xivlegacy-server/pull/307) | Both layout doors open, the Coincounter barrier gates his fight, and the boss chest opens ([#307](https://github.com/tagban/xivlegacy-server/pull/307)): the director's zone-in fade lock used to block all talk in the copy. Client-tested on an unpatched client. |
 | ✅ | Aurum Vale | Quests that use it |  | Etc201 What Glitters Always Isn't Gold played end to end in the client (2026-11-17). |
 | ✅ | Aurum Vale | Party entry | [#46](https://github.com/tagban/xivlegacy-server/pull/46), [#219](https://github.com/tagban/xivlegacy-server/pull/219) | Client 2026-11-17: party entry with two clients works in Aurum Vale. One client crashed once during a party hand-over and could not be reproduced (STUCK.md). |
-| 🔧 | Aurum Vale | Doors and treasure | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#253](https://github.com/tagban/xivlegacy-server/pull/253), [#258](https://github.com/tagban/xivlegacy-server/pull/258), [#260](https://github.com/tagban/xivlegacy-server/pull/260) | Both layout doors spawn and open, and the Coincounter barrier gates his fight. Boss chests spawn but can't be opened: the copy's raid mode blocks talking to them (STUCK.md; waiting on a design call: loot at the kill, or a client patch). |
 
 ## Cutter's Cry
 
 |  | Name | Part | PRs | Notes |
 |---|---|---|---|---|
 | ✅ | Cutter's Cry | Zone loads | [#46](https://github.com/tagban/xivlegacy-server/pull/46), [#47](https://github.com/tagban/xivlegacy-server/pull/47) | Solo enter/leave was client-tested. |
+| ✅ | Cutter's Cry | Entrances | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#176](https://github.com/tagban/xivlegacy-server/pull/176), [#254](https://github.com/tagban/xivlegacy-server/pull/254), [#305](https://github.com/tagban/xivlegacy-server/pull/305) | Flame Private Stark at the Cutter's Pass camp (Northern Thanalan) asks "Begin your duty in Cutter's Cry?" and takes the party in, checking every member ([#305](https://github.com/tagban/xivlegacy-server/pull/305)). His exact 1.21 spot isn't in any data; placed by the camp's aetherial gate. |
 | ✅ | Cutter's Cry | Regular monster spawns | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#301](https://github.com/tagban/xivlegacy-server/pull/301) | Client ([#301](https://github.com/tagban/xivlegacy-server/pull/301)): fuller packs, the whole copy toured in the client. |
 | ✅ | Cutter's Cry | Boss placement | [#165](https://github.com/tagban/xivlegacy-server/pull/165), [#254](https://github.com/tagban/xivlegacy-server/pull/254) | Myrmidon Princess stands in the arena pit and the Chimera in the open, both targetable. The layout's chimerabeya room has no floor in the client. |
 | ✅ | Cutter's Cry | Boss move lists | [#165](https://github.com/tagban/xivlegacy-server/pull/165) | All moves were forced with !usemove outside the dungeon. Voice of the Dragon (ring) hit from 18 yalms; the Scorpion's Sting rear cone missed from the front as designed. |
 | ✅ | Cutter's Cry | Adds and other monsters | [#165](https://github.com/tagban/xivlegacy-server/pull/165), [#254](https://github.com/tagban/xivlegacy-server/pull/254) | Myrmidon guards at the gatekeeper markers, a marshal, scavengers at the ant middens, and 29 empty rooms filled. Tunnel worms are left out (no class path; they would crash the client). |
 | ✅ | Cutter's Cry | Quests that use it | [#176](https://github.com/tagban/xivlegacy-server/pull/176), [#303](https://github.com/tagban/xivlegacy-server/pull/303) | Client ([#303](https://github.com/tagban/xivlegacy-server/pull/303)): Etc200 A Light in the Dark played end to end with its 3,500 EXP reward. The tomb moved next to the Chimera's chamber (the layout's room is walled off in the client); leaving from the tomb no longer stops NPC talk. |
+| ✅ | Cutter's Cry | Treasure and timer | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#260](https://github.com/tagban/xivlegacy-server/pull/260), [#307](https://github.com/tagban/xivlegacy-server/pull/307) | The Chimera's chest opens and hands out its loot ([#307](https://github.com/tagban/xivlegacy-server/pull/307)), client-tested. No time limit (user's call). |
 | ✅ | Cutter's Cry | Party entry | [#46](https://github.com/tagban/xivlegacy-server/pull/46), [#219](https://github.com/tagban/xivlegacy-server/pull/219) | Client 2026-11-17: party entry with two clients works in Cutter's Cry. |
-| 🔧 | Cutter's Cry | Entrances | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#176](https://github.com/tagban/xivlegacy-server/pull/176), [#254](https://github.com/tagban/xivlegacy-server/pull/254) | Copies start at the east mouth and a lost fight returns players there. The 1.21 entry rule is written, but the Immortal Flames sentry's actor class id is unknown, so there is no entry NPC yet (STUCK.md). |
-| 🔧 | Cutter's Cry | Treasure and timer | [#47](https://github.com/tagban/xivlegacy-server/pull/47), [#260](https://github.com/tagban/xivlegacy-server/pull/260) | The boss chest spawns but can't be opened: the copy's raid mode blocks talking to it (STUCK.md; waiting on a design call). No time limit (user's call). |
 
 ## Mun-Tuy Cellars
 
