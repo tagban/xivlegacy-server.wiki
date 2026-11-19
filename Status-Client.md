@@ -45,7 +45,7 @@ What works in the XIVLegacy client today, as of **2026-11-18**. "Works" means it
 | Zone-in crash in the sound filter | [#27](https://github.com/tagban/xivlegacy-launcher/pull/27) | 0.1.24 |
 | The game no longer closes at startup when a controller is plugged in (Windows) | [#32](https://github.com/tagban/xivlegacy-launcher/pull/32) | 0.1.24 |
 
-The last release is **0.1.26** (2026-11-18): Windows can build the game again (0.1.24 and 0.1.25 failed with "undefined symbol: rt_hook_actor_lookup" when building the game on a player's PC). Before it, 0.1.25 added the Monster Points shop window and 0.1.24 carried the stability fixes above. The macOS downloads follow shortly (waiting on Apple notarization).
+The last release is **0.1.27** (2026-11-18), for Windows and macOS (notarized): the camera no longer freezes, swoops back or turns the character when it passes near an NPC on Windows (confirmed on Windows), and the Monster Mode camera no longer calls into the game for player bodies. 0.1.26 fixed the Windows game build (0.1.24 and 0.1.25 failed to link on players' PCs); 0.1.25 added the Monster Points shop window and 0.1.24 the stability fixes above. A Windows speed test build, [0.1.27-speed1](https://github.com/tagban/xivlegacy-launcher/releases/tag/v0.1.27-speed1), is a pre-release for A/B testing and is never offered as an update.
 
 ## Known issues
 
