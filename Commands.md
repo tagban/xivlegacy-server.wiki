@@ -27,9 +27,9 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | `!up / !down` | GM | `!up [yalms] [name]` | Straight up or down, 5 yalms unless you say. | `!up 10` |
 | `!home` | GM | `!home [name]` | To their home point. Also `!homepoint`. | `!home` |
 | `!posfix` | GM | `!posfix <name>` | To their home city. Works on offline characters, for someone who can't log in. | `!posfix Raya Senna` |
-| `!pos` | GM | `!pos [name]` | Where someone is: zone, coordinates, and the !warp that comes back. Also `!where`. | `!pos` |
+| `!pos` | Player | `!pos [name]` | Where someone is: zone, coordinates, and the !warp that comes back. Also `!where`. Players see only themselves. | `!pos` |
 | `!speed` | GM | `!speed <multiplier> [name]` | Run faster or slower; 1 is normal. Also `!fixspeed`. | `!speed 3` |
-| `!dismount` | GM | `!dismount [name]` | Off the chocobo. | `!dismount` |
+| `!dismount` | Player | `!dismount [name]` | Off the chocobo; also ends a chocobo rental early. Players use it on themselves. | `!dismount` |
 
 ## Looking after players
 
@@ -37,7 +37,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | --- | --- | --- | --- | --- |
 | `!endevent` | GM | `!endevent [name]` | Frees someone held by a conversation, cutscene or menu. Also `!release`. | `!endevent Raya Senna` |
 | `!revive` | GM | `!revive [name]` | Brings someone back from KO. Also `!raise`. | `!revive` |
-| `!wake` | GM | `!wake [name]` | Wakes someone who is resting. | `!wake` |
+| `!wake` | Player | `!wake [name]` | Wakes someone who is resting or stuck in a dream. Players use it on themselves. | `!wake` |
 | `!jail` | GM | `!jail <First Last> [cell] [reason]` | Holds someone in Mordion Gaol: no commands, only /say, and they're put back if they leave. | `!jail Raya Senna 1 spamming shout` |
 | `!pardon` | GM | `!pardon <name>` | Releases someone from the gaol to their home city. | `!pardon Raya Senna` |
 | `!logoff` | Senior GM | `!logoff <name>` | Disconnects someone. | `!logoff Raya Senna` |
@@ -80,7 +80,8 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 
 | Command | Who | Usage | What it does | Example |
 | --- | --- | --- | --- | --- |
-| `!setmusic` | GM | `!setmusic <music id> [name]` | Plays a music track for someone. | `!setmusic 20` |
+| `!setmusic` | Player | `!setmusic <music id or name> [name]` | Plays a music track for yourself (GMs: for someone) until you log out. `!setmusic list` shows named tracks, `!setmusic off` goes back to the area's music. Also `!music`. | `!setmusic 20` |
+| `!myweather` | Player | `!myweather <weather id or clear, snow, dalamud, off>` | Weather only you see, until you change zones. | `!myweather snow` |
 | `!setweather` | GM | `!setweather <weather id>` | The weather for everyone in your zone. | `!setweather <weather id>` |
 
 ## Server
