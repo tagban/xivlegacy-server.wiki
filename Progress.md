@@ -28,6 +28,7 @@ For the row-by-row state of every quest, leve, battle action, dungeon, recipe, g
 | Inventory and gear | Items survive login and zone changes; equipping from the Gear window | XIVLegacy | [#7](https://github.com/tagban/xivlegacy-server/pull/7), [#8](https://github.com/tagban/xivlegacy-server/pull/8) |
 | Quests, usable items, spawns | With GM test tools | XIVLegacy | [#9](https://github.com/tagban/xivlegacy-server/pull/9) |
 | The Final Days | `!worldend`, Dalamud's red sky, an optional module | XIVLegacy | [#12](https://github.com/tagban/xivlegacy-server/pull/12), [#14](https://github.com/tagban/xivlegacy-server/pull/14) |
+| World chat | Optional module: /say reaches every zone, login lines, a Discord channel link both ways | XIVLegacy | [#340](https://github.com/tagban/xivlegacy-server/pull/340) |
 | Battle leves | Levemete offers, camp start, kill tracking, gil rewards, abandon | XIVLegacy | [#16](https://github.com/tagban/xivlegacy-server/pull/16) |
 | Opening relog | Relogging during an opening replays it instead of locking the tutorial | XIVLegacy | [#17](https://github.com/tagban/xivlegacy-server/pull/17) (also Garlemald [#217](https://github.com/swstegall/Garlemald-Server/pull/217)) |
 | Ul'dah landing and GM warps | Land in the plaza; no floor camera; same-zone quick warp | XIVLegacy | [#15](https://github.com/tagban/xivlegacy-server/pull/15), [#18](https://github.com/tagban/xivlegacy-server/pull/18), [#20](https://github.com/tagban/xivlegacy-server/pull/20) |

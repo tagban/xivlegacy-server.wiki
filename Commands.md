@@ -16,7 +16,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 
 | Command | Who | Usage | What it does | Example |
 | --- | --- | --- | --- | --- |
-| `!zone` | GM | `!zone <zone id or name> [name]` | To a zone's spawn point, or beside its aetheryte. Part of a name is enough; apostrophes and case don't matter. | `!zone central shroud` |
+| `!zone` | Player | `!zone <zone id or name> [name]` | To a zone's spawn point, or beside its aetheryte. Part of a name is enough; apostrophes and case don't matter. Players move only themselves, and only to the cities, open fields, Mor Dhona and the open-world dungeons; GMs move anyone anywhere. | `!zone central shroud` |
 | `!camp` | GM | `!camp [camp name] [name]` | To an aetheryte camp or gate by part of its name. On its own, lists the camps. | `!camp bearded rock` |
 | `!warp` | GM | `!warp <x> <y> <z>  ·  !warp <zone> <x> <y> <z> [name]` | To exact coordinates. | `!warp 133 -444 39.5 191` |
 | `!goto` | GM | `!goto <name>` | To where someone is. | `!goto Questria Redwind` |
@@ -25,9 +25,9 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | `!send` | GM | `!send <name> to <name>` | One player to another. | `!send Raya Senna to Questria Redwind` |
 | `!return` | GM | `!return [name]` | Back to where the last command moved them from. | `!return` |
 | `!up / !down` | GM | `!up [yalms] [name]` | Straight up or down, 5 yalms unless you say. | `!up 10` |
-| `!home` | GM | `!home [name]` | To their home point. Also `!homepoint`. | `!home` |
+| `!home` | Player | `!home [name]` | To their home point, revived if knocked out. Also `!homepoint`. Players use it on themselves; GMs on anyone. | `!home` |
 | `!gmcottage` | GM | `!gmcottage [name]` | To the GM Cottage (zone 201), in its sunken living room. Also `!gmhome`. | `!gmcottage` |
-| `!posfix` | GM | `!posfix <name>` | To their home city. Works on offline characters, for someone who can't log in. | `!posfix Raya Senna` |
+| `!posfix` | Player | `!posfix <name>` | To their home city. Works on offline characters, for someone who can't log in. Players can name any character on their own account; GMs anyone. | `!posfix Raya Senna` |
 | `!pos` | Player | `!pos [name]` | Where someone is: zone, coordinates, and the !warp that comes back. Also `!where`. Players see only themselves. | `!pos` |
 | `!speed` | GM | `!speed <multiplier> [name]` | Run faster or slower; 1 is normal. Also `!fixspeed`. | `!speed 3` |
 | `!dismount` | Player | `!dismount [name]` | Off the chocobo; also ends a chocobo rental early. Players use it on themselves. | `!dismount` |
@@ -81,7 +81,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 
 | Command | Who | Usage | What it does | Example |
 | --- | --- | --- | --- | --- |
-| `!setmusic` | Player | `!setmusic <music id or name> [name]` | Plays a music track for yourself (GMs: for someone) until you log out. `!setmusic list` shows named tracks, `!setmusic off` goes back to the area's music. Also `!music`. | `!setmusic 20` |
+| `!setmusic` | Player | `!setmusic <music id or name> [name]` | Plays a music track for yourself until you log out. GMs: no name plays it for everyone in your zone, `world` for everyone online, a name for that player. `!setmusic list` shows named tracks, `!setmusic off` goes back to the area's music. Also `!music`. | `!setmusic 20` |
 | `!myweather` | Player | `!myweather <weather id or clear, snow, dalamud, off>` | Weather only you see, until you change zones. | `!myweather snow` |
 | `!setweather` | GM | `!setweather <weather id>` | The weather for everyone in your zone. | `!setweather <weather id>` |
 
