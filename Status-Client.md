@@ -103,5 +103,6 @@ The last release is **0.1.30** (2026-11-19), for Windows and macOS (notarized): 
 | [#44](https://github.com/tagban/xivlegacy-launcher/pull/44) | Release 0.1.29 | 2026-11-19 |
 | [#45](https://github.com/tagban/xivlegacy-launcher/pull/45) | Windows speed: arrows, number pad 1–9 and Num Lock no longer start the menu naps (running 2x faster); Direct3D 12 by default; translated code reads the guest base once; the launcher replaces a changed host of the same size; Speed tests H, I, P, a Windows sampling profiler and frame-pacing timings in the fps log; in 0.1.30 | 2026-11-19 |
 | [#46](https://github.com/tagban/xivlegacy-launcher/pull/46) | Release 0.1.30 | 2026-11-19 |
+| [#47](https://github.com/tagban/xivlegacy-launcher/pull/47) | Journal: the Map button opens the map for every quest, around the player when the quest has no map marker (with server [#332](https://github.com/tagban/xivlegacy-server/pull/332)); in the next release | 2026-11-19 |
 
 Found a problem? Press Ctrl+F12 in the game, or tell us on the [XIVLegacy Discord](https://discord.gg/D9k3khqvy8).
