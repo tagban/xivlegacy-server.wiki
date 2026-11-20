@@ -26,6 +26,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | `!return` | GM | `!return [name]` | Back to where the last command moved them from. | `!return` |
 | `!up / !down` | GM | `!up [yalms] [name]` | Straight up or down, 5 yalms unless you say. | `!up 10` |
 | `!home` | GM | `!home [name]` | To their home point. Also `!homepoint`. | `!home` |
+| `!gmcottage` | GM | `!gmcottage [name]` | To the GM Cottage (zone 201), in its sunken living room. Also `!gmhome`. | `!gmcottage` |
 | `!posfix` | GM | `!posfix <name>` | To their home city. Works on offline characters, for someone who can't log in. | `!posfix Raya Senna` |
 | `!pos` | Player | `!pos [name]` | Where someone is: zone, coordinates, and the !warp that comes back. Also `!where`. Players see only themselves. | `!pos` |
 | `!speed` | GM | `!speed <multiplier> [name]` | Run faster or slower; 1 is normal. Also `!fixspeed`. | `!speed 3` |
