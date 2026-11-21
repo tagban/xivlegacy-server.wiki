@@ -1,6 +1,6 @@
 # Quests
 
-As of **2026-11-18**. Back to [[Status]].
+As of **2026-11-20**. Back to [[Status]].
 
 Every quest released in 1.23b, from gamedata_quests (unreleased "[en]" rows, Small Talk carriers, tutorial stubs and journal category headers such as Guild Tasks are left out). The main story is scripted through Man406, the last playable 1.23b quest. The Lv20 guild quests of the seven battle classes are done; crafting and gathering guild quests wait for those systems. The side quests of #167-#169 and #174-#176 were client-tested before merging. Only scripts that have a recorded client run are Working; the other ported side-quest scripts from ioncannon/quest_system have no recorded run.
 

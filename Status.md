@@ -1,6 +1,6 @@
 # Status
 
-What works in XIVLegacy today, as of **2026-11-18**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
+What works in XIVLegacy today, as of **2026-11-20**. "Working" means it was played or used in the 1.23b client. These pages are generated from the same data as the [live status tracker](https://claude.ai/artifact/MD6MVP8wXLrTsutNWeKgSZ), which also has search and filters.
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 
