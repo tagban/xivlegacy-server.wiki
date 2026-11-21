@@ -1,6 +1,6 @@
 # Battle actions
 
-As of **2026-11-20**. Back to [[Status]].
+As of **2026-11-21**. Back to [[Status]].
 
 Every player row in server_battle_commands (142; monster moves are on the Monster abilities tab) plus battle-system rows. The battle audit (#95, rerun over all rows in #146) resolves every command, the level 50 client pass (#115-#118) covers the seven classes, and the level 1-20 behavior tests (#170) check 51 commands against their descriptions. Rows without a client run are Untested. Commands changed by #170 (proc weaponskills, Aegis Boon, Decoy, Provoke, Flash) are Untested until they are re-checked in the client.
 
