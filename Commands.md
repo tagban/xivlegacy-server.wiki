@@ -19,6 +19,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | `!zone` | Player | `!zone <zone id or name> [name]` | To a zone's spawn point, or beside its aetheryte. Part of a name is enough; apostrophes and case don't matter. Players move only themselves, and only to the cities, open fields, Mor Dhona and the open-world dungeons; GMs move anyone anywhere. | `!zone central shroud` |
 | `!camp` | GM | `!camp [camp name] [name]` | To an aetheryte camp or gate by part of its name. On its own, lists the camps. | `!camp bearded rock` |
 | `!warp` | GM | `!warp <x> <y> <z>  ·  !warp <zone> <x> <y> <z> [name]` | To exact coordinates. | `!warp 133 -444 39.5 191` |
+| `!cutscene` | GM | `!cutscene <name>  ·  !cutscene stop` (also `!cs`) | Plays a client cutscene where you stand, from any zone; the scene brings its own setting. Names are on the Reference site's Cutscenes page. | `!cutscene man50250` |
 | `!goto` | GM | `!goto <name>` | To where someone is. | `!goto Questria Redwind` |
 | `!bring` | GM | `!bring <name>` | Someone to where you are. | `!bring Raya Senna` |
 | `!bringall` | Senior GM | `!bringall` | Everyone online to where you are. | `!bringall` |
@@ -83,6 +84,7 @@ Leave off `[name]` to use a command on yourself; below GM level, commands only w
 | --- | --- | --- | --- | --- |
 | `!setmusic` | Player | `!setmusic <music id or name> [name]` | Plays a music track for yourself until you log out. GMs: no name plays it for everyone in your zone, `world` for everyone online, a name for that player. `!setmusic list` shows named tracks, `!setmusic off` goes back to the area's music. Also `!music`. | `!setmusic 20` |
 | `!myweather` | Player | `!myweather <weather id or clear, snow, dalamud, off>` | Weather only you see, until you change zones. | `!myweather snow` |
+| `!mydalamud` | Player | `!mydalamud <0-7, hide or off>` | Dalamud at a chosen size, only for you, until you change zones. `off` goes back to your story's size. | `!mydalamud 7` |
 | `!setweather` | GM | `!setweather <weather id>` | The weather for everyone in your zone. | `!setweather <weather id>` |
 
 ## Server

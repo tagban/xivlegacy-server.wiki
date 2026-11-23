@@ -58,6 +58,8 @@ For the row-by-row state of every quest, leve, battle action, dungeon, recipe, g
 | GM toolkit | Set class, level, job and gear live; `!giveexp`, `!gmhelp`, `!finditem`, `!usemove` | XIVLegacy | [#161](https://github.com/tagban/xivlegacy-server/pull/161), [#164](https://github.com/tagban/xivlegacy-server/pull/164), [#280](https://github.com/tagban/xivlegacy-server/pull/280), [#281](https://github.com/tagban/xivlegacy-server/pull/281) |
 | Character window and stability | Gear stat bonuses in the character window; no login crash from bag slot 200; no warp-in crash in zones 204, 205, 238 and 264; warps to unloaded zones refused; gear only goes in its own slot, so a class change no longer leaves a white hat | XIVLegacy | [#292](https://github.com/tagban/xivlegacy-server/pull/292)–[#295](https://github.com/tagban/xivlegacy-server/pull/295), [#326](https://github.com/tagban/xivlegacy-server/pull/326) |
 | Terrain heights | Monsters and NPCs stand on the ground, read from the client's own collision data | XIVLegacy | [#114](https://github.com/tagban/xivlegacy-server/pull/114) |
+| Dalamud in the sky | The red moon is always up and grows with each player's main story (4 sizes); `!mydalamud` previews a stage; `dalamud_by_story` setting | XIVLegacy | [#375](https://github.com/tagban/xivlegacy-server/pull/375) |
+| Cutscene player | `!cutscene <name>` plays any client cutscene in place, no warp, no client patch; `!cutscene stop` | XIVLegacy | [#376](https://github.com/tagban/xivlegacy-server/pull/376) |
 
 ### Combat
 
