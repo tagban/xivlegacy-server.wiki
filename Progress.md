@@ -60,6 +60,7 @@ For the row-by-row state of every quest, leve, battle action, dungeon, recipe, g
 | Terrain heights | Monsters and NPCs stand on the ground, read from the client's own collision data | XIVLegacy | [#114](https://github.com/tagban/xivlegacy-server/pull/114) |
 | Dalamud in the sky | The red moon is always up and grows with each player's main story (4 sizes); `!mydalamud` previews a stage; `dalamud_by_story` setting | XIVLegacy | [#375](https://github.com/tagban/xivlegacy-server/pull/375) |
 | Cutscene player | `!cutscene <name>` plays any client cutscene in place, no warp, no client patch; `!cutscene stop` | XIVLegacy | [#376](https://github.com/tagban/xivlegacy-server/pull/376) |
+| HTTPS sign-in (optional) | `[tls]` in web.toml: a free Let's Encrypt certificate fetched and renewed by the server, or your own PEM files; off by default, plain HTTP keeps working; guide in docs/https.md | XIVLegacy | [#383](https://github.com/tagban/xivlegacy-server/pull/383) |
 
 ### Combat
 
