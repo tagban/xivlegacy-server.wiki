@@ -1,6 +1,6 @@
 # Recipes: Carpenter
 
-As of **2026-11-21**. Back to [Recipes](Status-Recipes) · [[Status]].
+As of **2026-11-23**. Back to [Recipes](Status-Recipes) · [[Status]].
 
 ✅ Working: tested in the client · 🔧 In progress: being worked on now · ❌ Not working: known broken · ⬜ Untested: no client run recorded yet (not the same as broken)
 

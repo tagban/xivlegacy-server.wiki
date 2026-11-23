@@ -1,6 +1,6 @@
 # Gathering
 
-As of **2026-11-21**. Back to [[Status]].
+As of **2026-11-23**. Back to [[Status]].
 
 Gathering point areas: one row per kind, region and grade, with the items ZAM lists for it. The 1.23b client has minigames for mining, logging and fishing (quarrying and harvesting rows use those minigames; spearfishing pools are listed under Fishing). The client holds no point positions, so each area is placed near a camp of matching level (our choice). In progress means mapped but not placed; Working means placed on the server and gathered in the client.
 

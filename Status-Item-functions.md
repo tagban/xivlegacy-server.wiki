@@ -1,6 +1,6 @@
 # Item functions
 
-As of **2026-11-21**. Back to [[Status]].
+As of **2026-11-23**. Back to [[Status]].
 
 Every usable item (isUseable = 1, 343) plus item-system functions. ItemCommand handles only potions (HP/MP/TP restore) and food/medicine (Well Fed with stat bonuses); other usable categories are refused.
 
