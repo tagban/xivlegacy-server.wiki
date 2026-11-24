@@ -1,6 +1,6 @@
 # Dungeons
 
-As of **2026-11-23**. Back to [[Status]].
+As of **2026-11-24**. Back to [[Status]].
 
 Each 1.23b dungeon split into its parts (zone, entrances, monsters, bosses, adds, hazards, doors, quests, party entry). "Derived from" names where the data came from: Caladius's mob placement sheets, Gamer Escape 1.x rosters, the 1.23b client's collision, map and name data, archived ZAM / Gamer Escape move pages, or spots placed by hand after walking them in the client. Working means a client check is recorded; Broken here means the part is missing. The four instanced dungeons load and have monsters, but only Toto-Rak has its bosses placed. Each dungeon below shows how many of its parts work, then lists the parts by status. Since #219-#221 Toto-Rak's copy has working doors and barriers, party entry and a sealed boss room with the 30-second loss rule. Five open-world dungeons were filled in #210-#212; Tam-Tara Deepcroft, U'Ghamaro Mines (outside its GC quest) and Shposhae are still empty.
 
