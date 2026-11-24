@@ -6,3 +6,4 @@
 - [[Status]]
 - [[Commands]]
 - [[GM Guide]]
+- [[Walking test characters]]
