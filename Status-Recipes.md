@@ -1,6 +1,6 @@
 # Recipes
 
-As of **2026-11-24**. Back to [[Status]].
+As of **2026-11-25**. Back to [[Status]].
 
 Synthesis work: [#270](https://github.com/tagban/xivlegacy-server/pull/270), [#278](https://github.com/tagban/xivlegacy-server/pull/278), [#282](https://github.com/tagban/xivlegacy-server/pull/282). Untested rows: Client-crafted at level 43
 

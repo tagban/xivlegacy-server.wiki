@@ -1,6 +1,6 @@
 # Zones
 
-As of **2026-11-24**. Back to [[Status]].
+As of **2026-11-25**. Back to [[Status]].
 
 Every row in server_zones (111), each visited with a test client on the native 1.23b client (warped in with GM commands). Working means the zone loads without a crash or hang, the player stands on the ground, NPCs and monsters stand on the ground, music plays, and leaving and coming back works. Load is the time from the warp to the first steady frame; FPS is standing still at the landing spot with up to three test clients sharing the Mac, so it reads low against a single client; Memory is the client's committed guest memory after the load (memstat). Placeholder rows have no map name in server_zones, so the server does not load them; content copies are duty and quest copies of another zone's map. Each zone has one screenshot in the visit notes.
 
