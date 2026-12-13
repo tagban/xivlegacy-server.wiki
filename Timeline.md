@@ -283,3 +283,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#694](https://github.com/tagban/xivlegacy-server/pull/694) | Spawns: 28 out-of-reach monsters in Thanalan moved onto reachable floors, plus the tools/nav/spawn_reach audit tool; batch 3 of #658. |
 | 2026-12-13 | [#696](https://github.com/tagban/xivlegacy-server/pull/696) | Fsh306: N'nmulika now asks for the nautilus the quest takes, not a Rothlyt oyster (#695). |
 | 2026-12-13 | [#697](https://github.com/tagban/xivlegacy-server/pull/697) | Spawns: 11 Dzemael Darkhold monsters that floated above the floor now stand on it; walking-tool offsets for Dzemael and Shposhae. Closes the #658 sweep. |
+| 2026-12-13 | [#700](https://github.com/tagban/xivlegacy-server/pull/700) | Zones: walking in a dungeon or interior that overlaps a field zone's seam box no longer moves you into the field zone mid-walk (Shposhae into La Noscea); only your own zone's seams apply (#699). |
