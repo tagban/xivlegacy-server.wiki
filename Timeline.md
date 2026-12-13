@@ -275,3 +275,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#680](https://github.com/tagban/xivlegacy-server/pull/680) | Crafting: a second synthesis in the same window now sees your bag as it is, so it offers and uses the right recipe (#678). |
 | 2026-12-13 | [#682](https://github.com/tagban/xivlegacy-server/pull/682) | Fsh200: the pixie remora fishing point now sits on the Cedarwood cliff edge, where the client offers it, instead of down on the sea (#681). |
 | 2026-12-13 | [#689](https://github.com/tagban/xivlegacy-server/pull/689) | Fishing: eight fishing and spearfishing points that sat down on the water under cliffs now stand on the edge above, where the client offers them (#683). |
+| 2026-12-13 | [#686](https://github.com/tagban/xivlegacy-server/pull/686) | Gcg102: the Battlewarrens cast, the Garleans and the duty's set-down spot now stand on the ground at the foot of the rock, so the duty can be done on foot (#685). |
