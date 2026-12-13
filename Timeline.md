@@ -263,3 +263,5 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#655](https://github.com/tagban/xivlegacy-server/pull/655) | Gc?701: the reward window now shows only the experience, as the client's reward sheet has it, instead of a "-1 gil" row; the unsourced 2,000-seal stipend is gone (#650). |
 | 2026-12-13 | [#659](https://github.com/tagban/xivlegacy-server/pull/659) | Elder mosshorns (group 10264, Gcu702) now stand on the ground instead of inside the cliff, so they can be seen and targeted (#657). |
 | 2026-12-13 | [#662](https://github.com/tagban/xivlegacy-server/pull/662) | Bsm200: the Naldiq trembler is now made from three bronze ingots, as Iofa says, instead of bronze nuggets no shop sells (#660). |
+| 2026-12-13 | [#656](https://github.com/tagban/xivlegacy-server/pull/656) | Quest reward window: the server now drops rows outside 1-16, repeats, and anything past five before the window opens, so a script mistake can't crash the client (#654). |
+| 2026-12-13 | [#663](https://github.com/tagban/xivlegacy-server/pull/663) | Gc?702: script note corrected; the client shows elder mosshorns only by day. |
