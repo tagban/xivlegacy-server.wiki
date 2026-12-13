@@ -262,3 +262,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#653](https://github.com/tagban/xivlegacy-server/pull/653) | Etc2l5: the strongbox spot now stands on the kobold camp floor instead of a rock shelf nobody can reach on foot, so the quest can be finished (#652). |
 | 2026-12-13 | [#655](https://github.com/tagban/xivlegacy-server/pull/655) | Gc?701: the reward window now shows only the experience, as the client's reward sheet has it, instead of a "-1 gil" row; the unsourced 2,000-seal stipend is gone (#650). |
 | 2026-12-13 | [#659](https://github.com/tagban/xivlegacy-server/pull/659) | Elder mosshorns (group 10264, Gcu702) now stand on the ground instead of inside the cliff, so they can be seen and targeted (#657). |
+| 2026-12-13 | [#662](https://github.com/tagban/xivlegacy-server/pull/662) | Bsm200: the Naldiq trembler is now made from three bronze ingots, as Iofa says, instead of bronze nuggets no shop sells (#660). |
