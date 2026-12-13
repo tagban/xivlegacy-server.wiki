@@ -281,3 +281,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#692](https://github.com/tagban/xivlegacy-server/pull/692) | Spawns: ten quest-target monsters that stood on rock tops or over open water (spriggans, crabs, a ladybug, an Amalj'aa) now stand where a walk reaches them; first batch of #658. |
 | 2026-12-13 | [#693](https://github.com/tagban/xivlegacy-server/pull/693) | Spawns: 62 open-world monsters in La Noscea, the Shroud, Coerthas and Mor Dhona that stood out of reach now stand where a walk reaches them; batch 2 of #658. |
 | 2026-12-13 | [#694](https://github.com/tagban/xivlegacy-server/pull/694) | Spawns: 28 out-of-reach monsters in Thanalan moved onto reachable floors, plus the tools/nav/spawn_reach audit tool; batch 3 of #658. |
+| 2026-12-13 | [#696](https://github.com/tagban/xivlegacy-server/pull/696) | Fsh306: N'nmulika now asks for the nautilus the quest takes, not a Rothlyt oyster (#695). |
