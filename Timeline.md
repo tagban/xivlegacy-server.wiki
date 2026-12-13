@@ -272,3 +272,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#668](https://github.com/tagban/xivlegacy-server/pull/668) | Hatching-tide eggs now drop from spriggans only while the event runs, not all year (#667). |
 | 2026-12-13 | [#676](https://github.com/tagban/xivlegacy-server/pull/676) | Bsm306: the earplug mold takes two bronze ingots, as the quest says (#673), and you can move again after the Hope's Bourn scenes, with no relog (#675). |
 | 2026-12-13 | [#677](https://github.com/tagban/xivlegacy-server/pull/677) | Quest rewards: the 50 quests the client has no reward rows for (guild 200/300/306 and others) no longer open a reward window that read "-1 gil"; rewards still go to the chat log. Spl0i3/4 now show their items (#664). |
+| 2026-12-13 | [#680](https://github.com/tagban/xivlegacy-server/pull/680) | Crafting: a second synthesis in the same window now sees your bag as it is, so it offers and uses the right recipe (#678). |
