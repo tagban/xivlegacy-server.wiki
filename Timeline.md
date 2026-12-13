@@ -287,3 +287,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#703](https://github.com/tagban/xivlegacy-server/pull/703) | War0j4 and Brd0j5: the Turning Leaf armor circles moved off an unreachable rock ledge onto the camp floor by the aetheryte gate (#702). |
 | 2026-12-13 | [#701](https://github.com/tagban/xivlegacy-server/pull/701) | Gcg701: First Commander Vorsaile and the duty's return spot moved down onto the ground, so he can be targeted and talked to on foot (#698). |
 | 2026-12-13 | [#704](https://github.com/tagban/xivlegacy-server/pull/704) | Aurum Vale and Cutter's Cry: leaving no longer pops a client script error; the directors now tell the client which raid it is (#679). |
+| 2026-12-13 | [#707](https://github.com/tagban/xivlegacy-server/pull/707) | Gcg701: the seven Ixal moved out of an unreachable hollow onto Vorsaile's side of the clearing, so the fight can be won on foot (#698). |
