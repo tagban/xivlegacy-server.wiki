@@ -267,3 +267,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#663](https://github.com/tagban/xivlegacy-server/pull/663) | Gc?702: script note corrected; the client shows elder mosshorns only by day. |
 | 2026-12-13 | [#666](https://github.com/tagban/xivlegacy-server/pull/666) | Crafting: you can walk and turn again after the synthesis window closes, with no relog; the craft stance states that rooted the client are no longer sent (#661). |
 | 2026-12-13 | [#670](https://github.com/tagban/xivlegacy-server/pull/670) | Bsm300: the Nanawa Mines cave-in spot now stands on the floor in front of the rock wall instead of inside it, so the rescue can start (#669). |
+| 2026-12-13 | [#672](https://github.com/tagban/xivlegacy-server/pull/672) | Bsm300: the ferry captain's spot now stands on the deck in front of the Ferry Docks doors instead of on the closed pier behind them, so the quest can be finished (#671). |
