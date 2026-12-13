@@ -265,3 +265,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#662](https://github.com/tagban/xivlegacy-server/pull/662) | Bsm200: the Naldiq trembler is now made from three bronze ingots, as Iofa says, instead of bronze nuggets no shop sells (#660). |
 | 2026-12-13 | [#656](https://github.com/tagban/xivlegacy-server/pull/656) | Quest reward window: the server now drops rows outside 1-16, repeats, and anything past five before the window opens, so a script mistake can't crash the client (#654). |
 | 2026-12-13 | [#663](https://github.com/tagban/xivlegacy-server/pull/663) | Gc?702: script note corrected; the client shows elder mosshorns only by day. |
+| 2026-12-13 | [#666](https://github.com/tagban/xivlegacy-server/pull/666) | Crafting: you can walk and turn again after the synthesis window closes, with no relog; the craft stance states that rooted the client are no longer sent (#661). |
