@@ -270,3 +270,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#672](https://github.com/tagban/xivlegacy-server/pull/672) | Bsm300: the ferry captain's spot now stands on the deck in front of the Ferry Docks doors instead of on the closed pier behind them, so the quest can be finished (#671). |
 | 2026-12-13 | [#674](https://github.com/tagban/xivlegacy-server/pull/674) | Getting Started: Momodi, Baderon and Miounne now offer the guild counters guide (guildleves or retainers) when you talk to them (#665). |
 | 2026-12-13 | [#668](https://github.com/tagban/xivlegacy-server/pull/668) | Hatching-tide eggs now drop from spriggans only while the event runs, not all year (#667). |
+| 2026-12-13 | [#676](https://github.com/tagban/xivlegacy-server/pull/676) | Bsm306: the earplug mold takes two bronze ingots, as the quest says (#673), and you can move again after the Hope's Bourn scenes, with no relog (#675). |
