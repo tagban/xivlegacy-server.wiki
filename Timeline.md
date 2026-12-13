@@ -289,3 +289,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-13 | [#704](https://github.com/tagban/xivlegacy-server/pull/704) | Aurum Vale and Cutter's Cry: leaving no longer pops a client script error; the directors now tell the client which raid it is (#679). |
 | 2026-12-13 | [#707](https://github.com/tagban/xivlegacy-server/pull/707) | Gcg701: the seven Ixal moved out of an unreachable hollow onto Vorsaile's side of the clearing, so the fight can be won on foot (#698). |
 | 2026-12-13 | [#706](https://github.com/tagban/xivlegacy-server/pull/706) | Zones: after leaving a field duty with Return, walking back into that zone across a seam now shows the open zone again instead of an empty duty copy (#705). |
+| 2026-12-13 | [#709](https://github.com/tagban/xivlegacy-server/pull/709) | Grand Company HQs: each hall now has an exit gate at its front door that walks you back out to your city, so you no longer need Teleport or Return to leave (#636). |
