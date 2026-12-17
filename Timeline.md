@@ -325,3 +325,5 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-17 | [#776](https://github.com/tagban/xivlegacy-server/pull/776) | Leves: a battle leve target a player is attacking comes to them from up to 50 yalms, so targets on a rise no longer time the leve out (#775). |
 | 2026-12-17 | [#778](https://github.com/tagban/xivlegacy-server/pull/778) | Diagnostics: the zone-in trace logs bundle counts per opcode and the player's own opcodes, to catch the next Now Loading hang (#777). |
 | 2026-12-17 | #784 | Lightning and water elementals now use their own families, so they drop Lightning and Water crystals (Man304 for lightning characters, #783). |
+| 2026-12-17 | #782 | Finishing Man200 no longer shuts the player inside the Waking Sands: quest-end push circles go back to their default (#781). |
+| 2026-12-17 | #780 | Escort ambush log lines name the monster ("The chinchilla is engaged.") instead of printing it as a speaker (#779). |
