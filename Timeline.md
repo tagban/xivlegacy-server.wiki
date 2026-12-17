@@ -319,3 +319,6 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-16 | [#765](https://github.com/tagban/xivlegacy-server/pull/765) | Quests: Drg0j1 (Dragoon): two level 30 Dreadwolves killed a lone Lancer 30 in seconds; the fight now has one wolf (#764). |
 | 2026-12-16 | [#763](https://github.com/tagban/xivlegacy-server/pull/763) | Quests: Brd0j4 (Bard): the Ixal van's trigger and fight sat in a valley with no way in; they now stand west of the hill east of the lake cave (#762). |
 | 2026-12-16 | [#767](https://github.com/tagban/xivlegacy-server/pull/767) | Quests: Drg0j6 (Dragoon): the Griffin Bridge trigger, fight and drakes sat in a sealed pocket of Coerthas; they now stand on the open slope just east of it (#766). |
+| 2026-12-16 | [#770](https://github.com/tagban/xivlegacy-server/pull/770) | Quests: quest markers on NPCs that streamed in after zone-in only showed after a relog; marker updates now wait until the NPC is on the client, and the stream brings it in with the marker (#768). |
+| 2026-12-16 | [#772](https://github.com/tagban/xivlegacy-server/pull/772) | Tools: the walk-to tool knows Cassiopeia Hollow (zone 132) (#771). |
+| 2026-12-16 | [#773](https://github.com/tagban/xivlegacy-server/pull/773) | Battle: bombs only Self-destruct once down to 25% HP; before that they use their other moves (#769). |
