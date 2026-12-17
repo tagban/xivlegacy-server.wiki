@@ -322,3 +322,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-16 | [#770](https://github.com/tagban/xivlegacy-server/pull/770) | Quests: quest markers on NPCs that streamed in after zone-in only showed after a relog; marker updates now wait until the NPC is on the client, and the stream brings it in with the marker (#768). |
 | 2026-12-16 | [#772](https://github.com/tagban/xivlegacy-server/pull/772) | Tools: the walk-to tool knows Cassiopeia Hollow (zone 132) (#771). |
 | 2026-12-16 | [#773](https://github.com/tagban/xivlegacy-server/pull/773) | Battle: bombs only Self-destruct once down to 25% HP; before that they use their other moves (#769). |
+| 2026-12-17 | [#776](https://github.com/tagban/xivlegacy-server/pull/776) | Leves: a battle leve target a player is attacking comes to them from up to 50 yalms, so targets on a rise no longer time the leve out (#775). |
