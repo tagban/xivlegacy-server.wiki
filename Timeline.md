@@ -327,3 +327,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-17 | #784 | Lightning and water elementals now use their own families, so they drop Lightning and Water crystals (Man304 for lightning characters, #783). |
 | 2026-12-17 | #782 | Finishing Man200 no longer shuts the player inside the Waking Sands: quest-end push circles go back to their default (#781). |
 | 2026-12-17 | #780 | Escort ambush log lines name the monster ("The chinchilla is engaged.") instead of printing it as a speaker (#779). |
+| 2026-12-18 | #786 | Camp masters (Ludovraint and the rest) no longer list two made-up favorite camps, and get the player's level for the fee lines (#785). |
