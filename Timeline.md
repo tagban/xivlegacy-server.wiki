@@ -332,3 +332,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-18 | #790 | Guild and gil shops no longer count a visit's earlier buys twice, so a visit can spend down to the real balance (#789).
 | 2026-12-18 | #792 | Immortal Flames quest Com0u4 (Arms Race): the three Limsa arms dealers stand on the walkway, so all of them can be talked to (#791).
 | 2026-12-18 | #794 | Market Ward entrances: picking a ward no longer freezes the player (the arrival facing used a fractional math.random); a test checks no script does this again (#793).
+| 2026-12-18 | #797 | Linked monsters: an idle monster joins a nearby one of its pool link group that is fighting; the Darkhold primus's four escorts now notice players and fight beside him (#795). Point Allotment works: points earned by class level (30 at 50) save per class and raise STR-PIE, and the guild shop's Undo takes a Keeper's Hymn (#796).
