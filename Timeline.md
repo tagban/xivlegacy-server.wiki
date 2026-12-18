@@ -331,3 +331,4 @@ For what's finished and what's next in table form, see [[Progress]].
 | 2026-12-18 | #788 | Grand Company quest gc105: Raubahn's audiences in the Royal Promenade end with a warp out to the promenade in front of Mumutano, instead of leaving the player on a closed gallery ledge (#787). |
 | 2026-12-18 | #790 | Guild and gil shops no longer count a visit's earlier buys twice, so a visit can spend down to the real balance (#789).
 | 2026-12-18 | #792 | Immortal Flames quest Com0u4 (Arms Race): the three Limsa arms dealers stand on the walkway, so all of them can be talked to (#791).
+| 2026-12-18 | #794 | Market Ward entrances: picking a ward no longer freezes the player (the arrival facing used a fractional math.random); a test checks no script does this again (#793).
